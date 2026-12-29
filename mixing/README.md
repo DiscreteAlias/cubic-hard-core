@@ -4,7 +4,9 @@
 
 The [extension](extension/README.md) adds a band through 0.9784 and a scalar proof through **0.9784215**. It uses the same recursion, walk graph and integer tests. The four original replays below are unchanged.
 
-The [independent audit](audit/direct/README.md) checks all rows of the last direct band and the geometry of the walk construction. A [separate scalar check](audit/scalar/scalar.md) verifies the subsequent extension and improves it to **0.9784223**.
+The [independent audit](audit/direct/README.md) checks all rows of the band through 0.9784 and the geometry of the walk construction. A [separate scalar check](audit/scalar/scalar.md) verifies the subsequent extension and improves it to **0.9784223**.
+
+With a [finer mesh](fine/README.md) the direct band reaches 0.97855 and the scalar argument gives **0.9785564**. The new direct calculation includes an independent row check on 10,589,385,639 cells.
 
 The bound compares two feasible assignments on the same set of pinned sites. Their **disagreement set** $W$ can be far away even when they agree on pins adjacent to the queried site. The bound depends on distance to $W$. This distinction is essential for strong spatial mixing.
 

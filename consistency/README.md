@@ -1,6 +1,6 @@
 # Research state at unit activity
 
-Updated 29 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/audit/scalar/scalar.md) now ends at **0.9784223**. Unit activity is covered in slabs of up to fourteen layers. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
+Updated 29 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/fine/README.md) now ends at **0.9785564**. Unit activity is covered in slabs of up to fourteen layers. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
 
 ## Results and limits
 

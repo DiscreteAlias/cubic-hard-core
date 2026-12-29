@@ -4,7 +4,7 @@
 
 ## Strong spatial mixing
 
-For every uniform activity $0\le\lambda\le0.9784223$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**, even with arbitrary common pins. The [first four intervals](mixing/README.md) reach 0.97770048. A [further integer calculation and scalar proof](mixing/extension/README.md) check 4,749,044 states through 0.9784 and extend the endpoint to 0.9784215. A [truncated correction](mixing/audit/scalar/scalar.md) reaches 0.9784223. An [independent audit](mixing/audit/direct/README.md) checks the last direct band and its walk geometry.
+For every uniform activity $0\le\lambda\le0.9785564$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**, even with arbitrary common pins. The [first four intervals](mixing/README.md) reach 0.97770048. A [further integer calculation and scalar proof](mixing/extension/README.md) check 4,749,044 states through 0.9784 and extend the endpoint to 0.9784215. A [truncated correction](mixing/audit/scalar/scalar.md) reaches 0.9784223. An [independent audit](mixing/audit/direct/README.md) checks the band through 0.9784 and its walk geometry. A [finer mesh and a new scalar calculation](mixing/fine/README.md) extend the direct interval to **0.97855** and the uniform result to **0.9785564**.
 
 At $\lambda=1$ we prove [strong spatial mixing in slabs up to fourteen layers thick](consistency/aggregate/README.md#strong-spatial-mixing-in-slabs), with arbitrary holes and common pins. The horizontal dimensions are unbounded. The full three-dimensional case at one remains open here.
 
