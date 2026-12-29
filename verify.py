@@ -160,10 +160,30 @@ def run(mode, dest):
     print(f"PASS {mode}", flush=True)
 
 
+def verify_consistency():
+    """Small exact replays and proof controls. Large searches have separate commands."""
+    base = ROOT / "consistency"
+    env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", LC_ALL="C", MODE="quick")
+    env.pop("PYTHONOPTIMIZE", None)
+    env.pop("PYTHONPATH", None)
+    env.setdefault("OMP_NUM_THREADS", "2")
+
+    def check(*args):
+        subprocess.run(args, cwd=base, env=env, check=True)
+
+    check("bash", "three/replay.sh", ROOT)
+    check(sys.executable, "-B", "three/reviews/finite/check.py")
+    check(sys.executable, "-B", "three/reviews/gap/height.py")
+    check(sys.executable, "-B", "three/reviews/gap/bounds.py")
+    check("bash", "four/replay.sh", "quick")
+    check("bash", "aggregate/replay.sh", "quick")
+    print("PASS consistency controls", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", nargs="?", default="quick",
-                        choices=["quick", "profiles", "all", "recount", "radii", "endpoints", "mixing", "extract"])
+                        choices=["quick", "profiles", "all", "recount", "radii", "endpoints", "mixing", "consistency", "extract"])
     parser.add_argument("destination", nargs="?", type=Path, help="new directory for extract")
     args = parser.parse_args()
     if sys.version_info < (3, 11) or not __debug__:
@@ -179,6 +199,10 @@ def main():
     elif args.destination is not None:
         parser.error("a destination is only valid with extract")
     else:
+        if args.mode in ("consistency", "all"):
+            verify_consistency()
+            if args.mode == "consistency":
+                return
         with tempfile.TemporaryDirectory(prefix="cubic-hard-core-") as tmp:
             if args.mode == "endpoints":
                 check_endpoints(Path(tmp))

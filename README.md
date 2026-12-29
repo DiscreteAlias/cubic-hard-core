@@ -6,13 +6,17 @@
 
 For every uniform activity $0\le\lambda\le0.97770048$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**. The [proof and reproducible certificate](mixing/README.md) bound the influence of all disagreements, even with arbitrary common pins nearby. Four activity intervals cover the range without gaps. The largest calculation checks 4,749,044 states with a uniform contraction factor of at most 0.99999975.
 
-The remaining results below concern $\lambda=1$, where strong spatial mixing stays open in this work.
+At $\lambda=1$ we prove [strong spatial mixing in slabs up to fourteen layers thick](consistency/aggregate/README.md#strong-spatial-mixing-in-slabs), with arbitrary holes and common pins. The horizontal dimensions are unbounded. The full three-dimensional case at one remains open here.
+
+[Current research state](consistency/README.md) · [Reproduction guide](VERIFICATION.md)
 
 ## How far does consistency reach?
 
 [Three steps of shared-site consistency](consistency/three/README.md) allow two explicit computation trees with persistent probability gaps, at least **0.0660002** and above **0.0605** respectively. The [uncompressed check](consistency/three/reviews/gap/README.md) recovers the first gap even for two finite unpinned trees agreeing through any depth $n$ with at most nine further levels. In this class [root response can grow exponentially](consistency/three/reviews/gap/README.md#stronger-root-response-from-the-raw-margin). An [independent geometry check](consistency/three/reviews/geometry/README.md) identifies where both examples disagree about a single physical site. These are obstructions to this tree method. Neither tree comes from one induced lattice region.
 
 [Local weights using actual occupation probabilities](consistency/three/README.md#geometry-and-the-actual-occupation-probability) leave a specific family of five-child exceptions. The tests include two induced lattice regions that defeat earlier fits.
+
+[Four-step consistency](consistency/four/README.md) eliminates both examples. Four explicit repairs still disagree one step farther out. Their positive gaps through depth 13 leave long-range behavior open. A [general argument](consistency/four/hierarchy.md) separates every finite radius from the next and gives a sufficient aggregate test for all omission policies. On [physical ordered prefixes](consistency/aggregate/README.md#a-physical-prefix-that-defeats-short-unweighted-blocks), independent cut inputs defeat its unweighted form at every length through 14.
 
 ## Unit activity
 

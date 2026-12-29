@@ -1,0 +1,27 @@
+memory 12 extra 1 full diagnostic 0.9975211789248 seed 0.3347669399891 1
+third shell 4363196 / 392562542
+fourth shell rule 1 omissions 3453911 / 678217574 mixed 920942
+upper mask 1 inherited 1632082239
+upper mask 2 inherited 1619184171
+upper mask 3 inherited 1616039860
+upper mask 4 inherited 1615272332
+upper mask 5 inherited 1615029902
+upper mask 6 inherited 1614999157
+upper mask 7 inherited 1614985856
+levels 1 states 6 edges 5
+levels 2 states 31 edges 30
+levels 3 states 144 edges 143
+levels 4 states 657 edges 656
+levels 5 states 2919 edges 2922
+levels 6 states 12689 edges 12927
+levels 7 states 52021 edges 55742
+levels 8 states 195060 edges 227691
+levels 9 states 611702 edges 846418
+levels 10 states 1665202 edges 2623746
+levels 11 states 4166512 edges 7013226
+levels 12 states 9442951 edges 17300230
+levels 13 states 19923545 edges 38172880
+levels 14 states 37725867 edges 78769313
+levels 15 states 66560475 edges 145531199
+levels 16 states 113025963 edges 258884413
+at least 135000000 states by depth 17

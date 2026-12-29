@@ -4,9 +4,13 @@
 
 The proof combines exact geometry, integer branch counts and interval searches. Choose a command according to the part you want to verify. All paths below start at the root of a fresh checkout. No commands need network access after checkout.
 
-## Checks for three-step consistency
+## Shared sites and aggregate contraction
 
-These commands are separate from the legacy verification driver. The [proof note](consistency/three/README.md#what-is-reproducible) explains the replay modes and resource estimates. The first two commands check saved evidence and small controls. The third regenerates the large graphs and certificates. The [independent geometry check](consistency/three/reviews/geometry/README.md) can use a previously generated walk graph.
+Run `python3 verify.py consistency` for small integer replays, proof controls and recorded summaries. The `all` mode includes these checks. They do not regenerate the large tree graphs or slab certificates. The [research state](consistency/README.md) distinguishes the scope of each result.
+
+### Three-step consistency
+
+The [proof note](consistency/three/README.md#what-is-reproducible) explains the replay modes and resource estimates. The first two commands check saved evidence and small controls. The third regenerates the large graphs and certificates. The [independent geometry check](consistency/three/reviews/geometry/README.md) can use a previously generated walk graph.
 
 ~~~sh
 MODE=quick bash consistency/three/replay.sh .
@@ -20,6 +24,16 @@ The [uncompressed check](consistency/three/reviews/gap/README.md) rebuilds all 5
 python3 -B consistency/three/reviews/gap/height.py
 python3 -B consistency/three/reviews/gap/bounds.py
 OMP_NUM_THREADS=5 bash consistency/three/reviews/gap/replay.sh .
+~~~
+
+### Four steps and actual regions
+
+The [four-step replay](consistency/four/README.md) computes every overlap and post-split conflict in the finite tests. The [aggregate replay](consistency/aggregate/README.md#reproduce) covers the tube, the physical block calculation and both slab certificates. Run the large replays separately to limit memory use. The mixing mode below supplies the earlier activity intervals.
+
+~~~sh
+OMP_NUM_THREADS=5 bash consistency/four/replay.sh full
+OMP_NUM_THREADS=5 bash consistency/four/replay.sh project
+OMP_NUM_THREADS=4 bash consistency/aggregate/replay.sh all
 ~~~
 
 ## Recorded evidence
@@ -38,7 +52,8 @@ python3 verify.py all
 | `endpoints` | Independently recount the three full balls and compare occupied and total counts with both certificates |
 | `radii` | Compile and run the [distance-five](radii/five/README.md) and [distance-six](radii/six/README.md) certificates and compare fresh integer counts to the records |
 | `mixing` | Reconstruct and check all four intervals of the [strong spatial mixing bound](mixing/README.md) |
-| `all` | Combine `mixing` and `radii` with the recorded gate, field and profile checks |
+| `consistency` | Check recorded tree summaries, finite controls, physical routes, weight tables and tube arithmetic |
+| `all` | Combine `consistency`, `mixing` and `radii` with the recorded gate, field and profile checks |
 | `recount` | Run the gate and field checks with fresh C++ integer counts, plus the standalone calculations |
 | `extract PATH` | Create and check a persistent, fully decompressed copy at a new path |
 

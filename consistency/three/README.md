@@ -256,11 +256,9 @@ Let $K$ denote the number of exceptional parent rows on a length-$n$ path. Norma
 
 For example, the initial any-order table gives contraction if every long path has at most $n/7+O(1)$ exceptions uniformly, because $0.984^6\,1.093<1$. For the robust chosen-order rule a sufficient condition is $n/10+O(1)$ exceptions, since $0.989^9\,1.100<1$. For the final chosen-order rule the analogous condition is $n/12+O(1)$, by $0.991^{11}\,1.101<1$. The first graph-root step costs a bounded factor. On finite induced graphs at one, $p\ge1/65$ and $p\le1/2$, so the weights are uniformly comparable to a constant. Summing an exponential level bound controls the alternating response. These path frequencies are sufficient conditions, with no universal frequency bound proved here.
 
-## What to test next
+## Subsequent tests
 
-A direct next experiment is to run the adversary with radius four. Each ball then has 129 sites. The overlap is the inner ball of 63 plus 25 fourth-shell sites toward the preceding center, so each edge carries 88 bits and each node can choose 41. Both displayed contradictions would disappear. A new positive gap would close off that further relaxation. Decay of some chosen policies would leave all other choices open.
-
-There is another route that uses more of the graph. For the last chosen-order table, focus on the exceptional five-child rows with several missing third-shell sites. Bound the growth of the weighted path sum using the **same induced exterior** at each split. A viable argument may have to track the distribution of repeated exceptions instead of trying to exclude them one at a time. The ratio bounds above quantify exactly how much compensation is needed.
+The [four-step construction](../four/README.md) restores the missing overlaps in four policies. The [tube test](../aggregate/README.md) rules out the proposed uniform frequency bound for flagged rows. Aggregate contraction still holds in the tube, and a separate slab certificate handles arbitrary induced regions up to fourteen layers thick.
 
 ## What is reproducible
 
