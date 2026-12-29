@@ -18,13 +18,22 @@ python3 verify.py all
 | `quick` | Restore and hash the evidence, check consecutive coverage totals, enumerate low-pin gate tests, verify the ten-field and 51-field obstructions and run two standalone rational calculations |
 | `profiles` | Restore, hash and check coverage, then check the recorded sweeps for the three profiles, including the two standalone calculations |
 | `radii` | Compile and run the [distance-five](radii/five/README.md) and [distance-six](radii/six/README.md) certificates and compare fresh integer counts to the records |
-| `all` | Combine `radii` with the recorded gate, field and profile checks |
+| `mixing` | Reconstruct and check all four intervals of the [strong spatial mixing bound](mixing/README.md) |
+| `all` | Combine `mixing` and `radii` with the recorded gate, field and profile checks |
 | `recount` | Run the gate and field checks with fresh C++ integer counts, plus the standalone calculations |
 | `extract PATH` | Create and check a persistent, fully decompressed copy at a new path |
 
-For `radii`, `all` and `recount`, also install `g++` and `libgmp-dev`. The `radii` command works without expanding the profile archives. It compiles with assertions enabled in a temporary directory.
+For `mixing`, `radii`, `all` and `recount`, also install `g++` and `libgmp-dev`. The `radii` command works without expanding the profile archives. It compiles with assertions enabled in a temporary directory.
 
 The recorded checks compare saved counts, geometric totals, screening traces, rational enclosures and threshold decisions. They do not regenerate each support's numerical intervals. The [numerical method](checks/fork/METHOD.md) explains the error controls, two integer transfers, change of pins and separate eleven-pin example.
+
+## Mixing certificate
+
+Allow several minutes, 4 GiB of RAM and 300 MiB of temporary storage on a 64-bit Linux host with OpenMP. The default is four threads. See [the checker guide](mixing/CHECKER.md) to export the integer certificates and verify them separately. The numerical search may vary by processor. Only the final exact check determines acceptance.
+
+~~~sh
+python3 verify.py mixing
+~~~
 
 ## Fresh counts for the extension results
 

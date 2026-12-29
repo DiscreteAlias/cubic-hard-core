@@ -1,6 +1,14 @@
-# The cubic hard-core model at unit activity
+# The hard-core model on the cubic lattice
 
-**Lunars Research** · Finite comparisons, outward moves and obstructions to extending a boundary law
+**Lunars Research** · Strong spatial mixing, extremal boundary influence and finite exterior laws
+
+## Strong spatial mixing
+
+For every uniform activity $0\le\lambda\le0.97770048$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**. The [proof and reproducible certificate](mixing/README.md) bound the influence of all disagreements, even with arbitrary common pins nearby. Four activity intervals cover the range without gaps. The largest calculation checks 4,749,044 states with a uniform contraction factor of at most 0.99999975.
+
+The remaining results below concern $\lambda=1$, where strong spatial mixing stays open in this work.
+
+## Unit activity
 
 How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.
 
@@ -68,7 +76,8 @@ On Linux with Python 3.11 or newer, Bash and GNU core utilities, run from the re
 ~~~sh
 python3 verify.py quick
 python3 verify.py radii
+python3 verify.py mixing
 python3 verify.py all
 ~~~
 
-`quick` checks restored file digests, gate identification, the ten-field and 51-field certificates and two standalone arithmetic checks. `radii` rebuilds the independent-set counts with GNU C++17 and GMP. `all` includes the radius calculations and checks the recorded scans for all three profiles. These commands do not repeat the exhaustive profile searches. For fresh C++ counts, resource requirements and full sweeps, see [VERIFICATION.md](VERIFICATION.md).
+`quick` checks restored file digests, gate identification, the ten-field and 51-field certificates and two standalone arithmetic checks. `radii` rebuilds the independent-set counts with GNU C++17 and GMP. `mixing` rebuilds the four walk automata and verifies the integer inequalities. `all` includes the mixing and radius calculations and checks the recorded scans for all three profiles. These commands do not repeat the exhaustive profile searches. For fresh C++ counts, resource requirements and full sweeps, see [VERIFICATION.md](VERIFICATION.md).

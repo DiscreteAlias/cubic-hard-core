@@ -120,7 +120,7 @@ def run(mode, dest):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", nargs="?", default="quick",
-                        choices=["quick", "profiles", "all", "recount", "radii", "extract"])
+                        choices=["quick", "profiles", "all", "recount", "radii", "mixing", "extract"])
     parser.add_argument("destination", nargs="?", type=Path, help="new directory for extract")
     args = parser.parse_args()
     if sys.version_info < (3, 11) or not __debug__:
@@ -137,6 +137,15 @@ def main():
         parser.error("a destination is only valid with extract")
     else:
         with tempfile.TemporaryDirectory(prefix="cubic-hard-core-") as tmp:
+            if args.mode in ("mixing", "all"):
+                env = dict(os.environ, LC_ALL="C")
+                for name in ("GRAPH_DIR", "CERT_DIR"):
+                    env.pop(name, None)
+                subprocess.run(["bash", ROOT / "mixing" / "replay.sh"],
+                               cwd=tmp, env=env, check=True)
+                print("PASS mixing", flush=True)
+                if args.mode == "mixing":
+                    return
             if args.mode in ("radii", "all"):
                 verify_radii(Path(tmp))
             if args.mode == "radii":
