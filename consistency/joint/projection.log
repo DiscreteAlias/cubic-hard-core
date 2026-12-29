@@ -1,0 +1,3 @@
+11472 subsets with at least six sites, 288 independent, all full neighborhoods PASS
+48 signed frames, 5 incoming symbols, 8 transverse pairs, bounds by number of prior vacancies {3: 192, 4: 480, 5: 384, 6: 720, 7: 144}
+Attained seven prior vacancies, finite example A=253/1425 two-step flow=572/1275 PASS

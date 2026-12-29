@@ -5,7 +5,7 @@ At unit activity use the [prescribed orders](../../mixing/README.md#which-branch
 1. [The branching probabilities themselves](flow.md) can be required to come from one signed response on the same joint law of occupations. Reordering the neighbors must preserve total flow between two nested vacancy sets. The proof constructs a stationary optimizer with this property if mixing fails.
 2. **Every physical stationary equality law** must encounter many lattice squares and appreciable changes in neighbor occupations under conditioning. This holds irrespective of whether its own steps have been obtained from a signed response.
 
-These results leave open whether any stationary optimizer attains zero.
+[Five-site reduction](projection.md). For the signed optimizer all six necessary tests below use only vacancy moments of sets of at most five sites within radius two. The early-route probability is linear in the signed data when ordinary probabilities are fixed. These results leave open whether any stationary optimizer attains zero.
 
 ## What is forced
 

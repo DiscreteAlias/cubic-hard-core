@@ -1,0 +1,84 @@
+reading weights for 4749044 states
+round 0 tested 4749044 failed 1812158 CPU 106.296
+maximum increase 175232
+round 1 tested 4039655 failed 1424718 CPU 310.421
+maximum increase 68608
+round 2 tested 3743511 failed 1219455 CPU 454.022
+maximum increase 20736
+round 3 tested 3446769 failed 1131708 CPU 568.514
+maximum increase 6144
+round 4 tested 3292320 failed 1070746 CPU 687.22
+maximum increase 1664
+round 5 tested 3150801 failed 1003487 CPU 797.327
+maximum increase 768
+round 6 tested 2967950 failed 914007 CPU 900.173
+maximum increase 512
+round 7 tested 2784431 failed 829818 CPU 993.538
+maximum increase 512
+round 8 tested 2616631 failed 765767 CPU 1083.92
+maximum increase 512
+round 9 tested 2423453 failed 690009 CPU 1170.87
+maximum increase 512
+round 10 tested 2242575 failed 624718 CPU 1249.67
+maximum increase 512
+round 11 tested 2100106 failed 577087 CPU 1319.53
+maximum increase 512
+round 12 tested 1951044 failed 526048 CPU 1381.59
+maximum increase 512
+round 13 tested 1794394 failed 474221 CPU 1442.65
+maximum increase 512
+round 14 tested 1676071 failed 437222 CPU 1492.14
+maximum increase 512
+round 15 tested 1529725 failed 393177 CPU 1540.88
+maximum increase 512
+round 16 tested 1406497 failed 355081 CPU 1588.66
+maximum increase 384
+round 17 tested 1306793 failed 328411 CPU 1627.4
+maximum increase 512
+round 18 tested 1224479 failed 305252 CPU 1662.75
+maximum increase 512
+round 19 tested 1178102 failed 293404 CPU 1696.68
+maximum increase 384
+round 20 tested 1107955 failed 272762 CPU 1729.84
+maximum increase 512
+round 21 tested 1018087 failed 249257 CPU 1762.39
+maximum increase 384
+round 22 tested 946625 failed 230710 CPU 1792.48
+maximum increase 384
+round 23 tested 883552 failed 214096 CPU 1821.01
+maximum increase 384
+round 24 tested 817405 failed 196914 CPU 1847.03
+maximum increase 384
+round 25 tested 739199 failed 175783 CPU 1870.01
+maximum increase 512
+round 26 tested 686787 failed 163132 CPU 1891.9
+maximum increase 384
+round 27 tested 613768 failed 144066 CPU 1910.93
+maximum increase 384
+round 28 tested 564451 failed 131612 CPU 1926.25
+maximum increase 384
+round 29 tested 542517 failed 127239 CPU 1945.2
+maximum increase 384
+round 30 tested 506824 failed 118506 CPU 1963.95
+maximum increase 384
+round 31 tested 479894 failed 113230 CPU 1981.34
+maximum increase 384
+round 32 tested 451800 failed 104937 CPU 1996.68
+maximum increase 384
+round 33 tested 419607 failed 97989 CPU 2010.59
+maximum increase 384
+round 34 tested 383156 failed 88353 CPU 2022.16
+maximum increase 384
+round 35 tested 360368 failed 83304 CPU 2031.65
+maximum increase 384
+round 36 tested 331028 failed 75972 CPU 2040.5
+maximum increase 384
+round 37 tested 311642 failed 71355 CPU 2049.52
+maximum increase 384
+round 38 tested 285982 failed 65261 CPU 2057.63
+maximum increase 384
+round 39 tested 275432 failed 63274 CPU 2065.52
+maximum increase 384
+checking all rows
+rows 4749044 failed 56563 CPU 2183.28 s
+crossing violation row 28 d 4 j 1175 k 14 prev 13
