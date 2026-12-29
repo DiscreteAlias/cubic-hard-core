@@ -79,17 +79,40 @@ def verify_radii(tmp):
         ("six", "local.cpp", "result.txt"),
         ("six", "verify_r6_inner.cpp", "verify_r6_inner.out"),
         ("six", "verify_r6_nonfull.cpp", "verify_r6_nonfull.out"),
+        ("six", "screen.cpp", "remaining.txt"),
+        ("six", "baseline.cpp", "baseline.txt"),
+        ("six", "anchor_counts.cpp", "anchor_counts.txt"),
+        ("six", "exterior.cpp", "exterior.txt"),
+        ("six", "mixed.cpp", "mixed.out"),
     ):
         src = root / tag / source
         exe = tmp / src.stem
         print("Rebuilding", src.relative_to(ROOT), flush=True)
         libs = ["-lgmpxx", "-lgmp"] if tag == "six" else []
+        flags = [] if source == "anchor_counts.cpp" else ["-ftrapv"]
         subprocess.run(["g++", "-O3", "-std=c++17", "-Wall", "-Wextra",
-                        "-ftrapv", src, "-o", exe, *libs], check=True)
-        result = subprocess.check_output([exe], cwd=tmp)
-        if result != (src.parent / record).read_bytes():
+                        *flags, src, "-o", exe, *libs], check=True)
+        inputs = None
+        args = [exe]
+        here = src.parent
+        if source == "anchor_counts.cpp":
+            # Use the checks' sibling modules, never an ambient PYTHONPATH.
+            py = [sys.executable, "-E", "-s", "-B", here / "anchors.py"]
+            args = [*py, exe]
+        elif source == "exterior.cpp":
+            inputs = (here / "anchor.txt").read_bytes()
+        elif source == "mixed.cpp":
+            args += [here / "anchor.txt", here / "exterior.txt"]
+        result = subprocess.check_output(args, cwd=tmp, input=inputs)
+        if result != (here / record).read_bytes():
             raise ValueError(f"regenerated output disagrees with {tag}/{record}")
-        if record != "counts.txt":
+        if source == "anchor_counts.cpp":
+            if subprocess.check_output(py, cwd=tmp) != (here / "anchor.txt").read_bytes():
+                raise ValueError("regenerated anchor inequalities disagree")
+            print("PASS 30 anchors with 942 fourth-shell site orbits", flush=True)
+        elif source == "mixed.cpp":
+            print(result.decode().splitlines()[-1], flush=True)
+        elif record.endswith(".out") or source in ("local.cpp", "verify_r5.cpp"):
             print(result.decode(), end="", flush=True)
     subprocess.run([sys.executable, "-I", "-B", root / "six" / "verify.py"],
                    cwd=tmp, check=True)

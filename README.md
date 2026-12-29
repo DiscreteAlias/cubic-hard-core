@@ -21,9 +21,9 @@ Fix the origin and let the boundary be the retained sites at ambient Manhattan d
 | Distance | Verified domain | Maximum difference |
 |---|---|---:|
 | [Five](radii/five/README.md) | Every induced interior containing the root | $p_4-p_3 = 0.381459828013\ldots$ |
-| [Six](radii/six/README.md) | All outer subsets with the inner radius-three ball intact | $p_4-p_5 = 0.365326397358\ldots$ |
+| [Six](radii/six/README.md) | Every induced interior containing the root | $p_4-p_5 = 0.365326397358\ldots$ |
 
-In each stated domain equality requires a full interior. The retained boundary must cover every site one shell inward, so some boundary deletions can tie. The distance-six calculation includes all $2^{66}$ fourth-shell masks. An [additional proof](radii/six/inner.md) excludes every deletion in the first two shells from a tie or improvement. The unresolved case requires the first two shells intact and 1 to 16 holes in the third. The [coverage record](docs/coverage.md) tracks which earlier claims have been reconstructed.
+In each stated domain equality requires a full interior. The retained boundary must cover every site one shell inward, so some boundary deletions can tie. At distance six, the [inner-shell reduction](radii/six/inner.md) leaves 630 possible third-shell profiles. The [screen](radii/six/screen.md) excludes 530. A [mixed comparison](radii/six/mixed.md) handles the 99 remaining nonempty profiles. With no third-shell holes the proof compares both endpoints under every fourth-shell deletion set. These are results for a fixed ambient sphere. Extremality at larger radii remains open here.
 
 ## A three-pin obstruction
 

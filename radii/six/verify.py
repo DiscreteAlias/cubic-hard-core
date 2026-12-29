@@ -93,6 +93,18 @@ def loss(j,weights,neighbors=None):
 
 def verify():
     check_multiplier()
+    # Uniform incidence constants used by screen.cpp.
+    uniform = [Q(1, 2**len(t)) for t in T]
+    assert p4 > Q(397, 1000)
+    assert Q(801430887759, 25149948757534)+Q(365326397, 10**9)>Q(397,1000)
+    for j in S[3]:
+        gain = p4*Q(397,1000)*loss(j,uniform)
+        floor = Q({300:55000,210:187000,111:445000}[shape(j)],10**9)
+        assert all(gain*b(j,k) >= floor for k in N[j])
+    # Radius-two bound is another input of screen.cpp.
+    occupied = 2**18
+    total = sum(2**(18-len(t)) for t in T)+occupied
+    assert Q(occupied,total) <= Q(450908116,10**9)
     weights=[C['W',m]/C['W',0] for m in range(64)]
     gains={j:loss(j,weights) for j in S[3]}
     cost={400:74,310:405,220:598,211:1009}

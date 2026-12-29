@@ -27,6 +27,21 @@ For `mixing`, `radii`, `all` and `recount`, also install `g++` and `libgmp-dev`.
 
 The recorded checks compare saved counts, geometric totals, screening traces, rational enclosures and threshold decisions. They do not regenerate each support's numerical intervals. The [numerical method](checks/fork/METHOD.md) explains the error controls, two integer transfers, change of pins and separate eleven-pin example.
 
+## Finite extremality certificates
+
+Run `python3 verify.py radii`. This can take several minutes. All counting code compiles in a temporary directory. The workflow regenerates the constants, compares the saved tables byte for byte and checks the inequalities with assertions enabled. By default it uses three simultaneous processes for the most expensive stage. Set `RADIUS_THREADS=1` to limit memory use.
+
+| Step | Evidence checked |
+|---|---|
+| [Distance five](radii/five/README.md) | Count full balls, screen 87 inner orbits and certify the remaining deletion masks with polynomial inequalities |
+| [Distance six](radii/six/README.md) | Rebuild full-ball counts, the fourth-shell tilt bounds and all local odds comparisons |
+| [Inner shells](radii/six/inner.md) | Exclude every candidate missing a first- or second-shell site and cap the third-shell omissions at 16 |
+| [Third-shell screen](radii/six/screen.md) | Regenerate the 100 unresolved profiles among 630 after this step |
+| [Sharper comparison](radii/six/tilt.md) | Regenerate 30 anchor counts, 942 fourth-shell site orbits, the conditional counts and the rounded inequalities |
+| [Final comparison](radii/six/mixed.md) | Recompute exterior counts, rederive the pending set and check every nonempty residual profile |
+
+The [recorded remainders](radii/six/mixed.out) belong to the combined inequality, so they are not differences in occupation probability. These checks are independent of the radius-three pin profiles.
+
 ## Mixing certificate
 
 Allow several minutes, 4 GiB of RAM and 300 MiB of temporary storage on a 64-bit Linux host with OpenMP. The default is four threads. See [the checker guide](mixing/CHECKER.md) to export the integer certificates and verify them separately. The numerical search may vary by processor. Only the final exact check determines acceptance.

@@ -1,4 +1,30 @@
-# Every subset of the fourth shell, with the inner ball present
+# Extremal boundary influence at distance six
+
+Let $S_i$ be the Manhattan sphere of radius $i$ in $\mathbb Z^3$ and $B_i$ its closed ball. Retain any induced interior $0\in H\subseteq B_5$ and any boundary $C\subseteq S_6$. Give all retained vertices activity one. In the [same convention as distance five](../five/README.md), the **largest possible difference** between root occupation probabilities under two assignments on $C$ is
+
+$$
+p_4-p_5 =
+\frac{38720742310318440470717921}{93680892710744329246381921}
+-\frac{25838122265672122154463086309841924194588480}{538299430260151344327134383639215551021991226}
+=0.365326397358\ldots ,
+$$
+
+where $p_i$ is the root probability in the full $B_i$. Equality holds exactly when $H=B_5$ and every site of $S_5$ has a neighbor in $C$. In particular the full interior is the unique maximizer when the whole ambient sphere is required. Allowing boundary omissions creates ties.
+
+## Proof and verification map
+
+Pinning all of $C$ occupied and all of $C$ vacant gives the two extremes by bipartite monotonicity. In the upper endpoint delete all of $S_5$, and in the lower one fill all of $S_5$. Each change can only enlarge the difference. We now compare the resulting fourth- and fifth-ball probabilities with common omissions inside $B_4$.
+
+1. The [inner-shell proof](inner.md) bounds the difference by $0.365326397$ whenever any site in the first two shells is absent. With the first two shells full, it gives the same bound for more than 16 third-shell omissions.
+2. For the remaining cases classify the third-shell omissions by the counts of shapes 300, 210 and 111, where a shape lists the absolute coordinates in decreasing order. The [profile calculation](screen.md) eliminates 530 of 630 profiles with arbitrary fourth-shell omissions.
+3. The 100 remaining profiles include the empty one. The argument below proves strict loss for every nonempty set of fourth-shell omissions when the first three shells are full.
+4. For the 99 nonempty profiles, the [sharper tilt estimate](tilt.md) and the [comparison using subsets of the omissions](mixed.md) combine two lower bounds on the fifth-ball probability. The [integer check](mixed.out) gives a positive remainder for every profile and covers every placement under signed coordinate permutations.
+
+The threshold in steps 1, 2 and 4 is strictly below $p_4-p_5$. Only the full $B_4$ remains. With $B_4$ full, any missing fifth-shell site strictly raises the low probability and failure to cover a fifth-shell site strictly lowers the high one. Both assertions follow by strict influence along a shortest path. This proves the equality statement.
+
+Run `python3 verify.py radii` from the repository root to recompile all programs and regenerate the integer evidence, including the 30 families of counts in the final comparison. The [verification guide](../../VERIFICATION.md) lists dependencies and resource requirements.
+
+## Every subset of the fourth shell with the inner ball present
 
 Let $S_i$ be the $\ell^1$ sphere in $\mathbb Z^3$, and $B_i$ its closed ball. Write $p_i(D)$ for the unit-activity hard-core occupation probability at the origin in $B_i\setminus D$, where $D\subseteq S_4$, and $p_i=p_i(\varnothing)$. If $D$ is nonempty then
 
@@ -106,15 +132,3 @@ g++ -std=c++17 -O3 local.cpp -lgmpxx -lgmp -o local
 ./local > local-output.txt
 cmp local-output.txt result.txt
 ~~~
-
-## Boundary interpretation
-
-Use the [same ambient boundary convention](../five/README.md) at distance six. The high endpoint can be at most $p_4(D)$, by removing every retained fifth-shell vertex, and the low endpoint is at least $p_5(D)$, by including them all. Full coverage by the sixth shell realizes the upper endpoint when pinned occupied. Pinning it vacant realizes the lower one in the full interior. Hence with $B_3$ required, the maximum over all outer shells equals
-
-$$
-\frac{38720742310318440470717921}{93680892710744329246381921}
--\frac{25838122265672122154463086309841924194588480}{538299430260151344327134383639215551021991226}
-=0.365326397358\ldots .
-$$
-
-Equality requires all of $B_5$ and a retained sixth-shell neighbor of every fifth-shell site, by strict influence along a shortest path as in the radius-five proof. The [inner-shell argument](inner.md) also excludes any region missing a site of $S_1$ or $S_2$. After these two steps the remaining problem requires all of $B_2$ and between one and sixteen missing third-shell sites, allowing arbitrary fourth-shell deletions.
