@@ -36,6 +36,13 @@ OMP_NUM_THREADS=5 bash consistency/four/replay.sh project
 OMP_NUM_THREADS=4 bash consistency/aggregate/replay.sh all
 ~~~
 
+The [physical comparison](consistency/physical/README.md) uses two integer counters. The [displacement test](consistency/travel/README.md) uses a signed graph and a separate integer certificate. The consistency mode checks the physical comparison, the signed graph digest and both scalar calculations. Run the second command below for the full displacement calculation.
+
+~~~sh
+bash consistency/physical/replay.sh
+OMP_NUM_THREADS=4 bash consistency/travel/replay.sh
+~~~
+
 ## Recorded evidence
 
 Use Python 3.11 or later with the standard library (including `lzma`), Bash and GNU core utilities on Linux. Keep assertions enabled. Allow about 300 MiB of temporary space for a restored copy. The default command is `quick`.
@@ -51,7 +58,7 @@ python3 verify.py all
 | `profiles` | Restore, hash and check coverage, then check the recorded sweeps for the three profiles, including the two standalone calculations |
 | `endpoints` | Independently recount the three full balls and compare occupied and total counts with both certificates |
 | `radii` | Compile and run the [distance-five](radii/five/README.md) and [distance-six](radii/six/README.md) certificates and compare fresh integer counts to the records |
-| `mixing` | Reconstruct and check all four intervals of the [strong spatial mixing bound](mixing/README.md) |
+| `mixing` | Reconstruct and check the first four intervals of the [strong spatial mixing bound](mixing/README.md) |
 | `consistency` | Check recorded tree summaries, finite controls, physical routes, weight tables and tube arithmetic |
 | `all` | Combine `consistency`, `mixing` and `radii` with the recorded gate, field and profile checks |
 | `recount` | Run the gate and field checks with fresh C++ integer counts, plus the standalone calculations |
@@ -86,7 +93,10 @@ Allow several minutes, 4 GiB of RAM and 300 MiB of temporary storage on a 64-bit
 
 ~~~sh
 python3 verify.py mixing
+OMP_NUM_THREADS=6 bash mixing/extension/replay.sh
 ~~~
+
+The second command is separate from both the mixing and all modes. It checks the [extended bound](mixing/extension/README.md) through 0.9784215, including both 653-cell arithmetic calculations and the additional integer band through 0.9784. To run the redundant band through 0.9782 as well, append the argument **all** to that command.
 
 ## Fresh counts for the extension results
 

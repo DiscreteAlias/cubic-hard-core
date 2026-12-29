@@ -4,7 +4,7 @@
 
 ## Strong spatial mixing
 
-For every uniform activity $0\le\lambda\le0.97770048$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**. The [proof and reproducible certificate](mixing/README.md) bound the influence of all disagreements, even with arbitrary common pins nearby. Four activity intervals cover the range without gaps. The largest calculation checks 4,749,044 states with a uniform contraction factor of at most 0.99999975.
+For every uniform activity $0\le\lambda\le0.9784215$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**, even with arbitrary common pins. The [first four intervals](mixing/README.md) reach 0.97770048. A [further integer calculation and scalar proof](mixing/extension/README.md) check 4,749,044 states through 0.9784 and extend the endpoint to 0.9784215.
 
 At $\lambda=1$ we prove [strong spatial mixing in slabs up to fourteen layers thick](consistency/aggregate/README.md#strong-spatial-mixing-in-slabs), with arbitrary holes and common pins. The horizontal dimensions are unbounded. The full three-dimensional case at one remains open here.
 
@@ -17,6 +17,8 @@ At $\lambda=1$ we prove [strong spatial mixing in slabs up to fourteen layers th
 [Local weights using actual occupation probabilities](consistency/three/README.md#geometry-and-the-actual-occupation-probability) leave a specific family of five-child exceptions. The tests include two induced lattice regions that defeat earlier fits.
 
 [Four-step consistency](consistency/four/README.md) eliminates both examples. Four explicit repairs still disagree one step farther out. Their positive gaps through depth 13 leave long-range behavior open. A [general argument](consistency/four/hierarchy.md) separates every finite radius from the next and gives a sufficient aggregate test for all omission policies. On [physical ordered prefixes](consistency/aggregate/README.md#a-physical-prefix-that-defeats-short-unweighted-blocks), independent cut inputs defeat its unweighted form at every length through 14.
+
+On actual regions at one, the [true derivative sum](consistency/physical/response.md) contracts exponentially on [paths ending at least 30% of their length away](consistency/travel/README.md) in ambient distance, under the specified orders. This also controls paths containing many long segments of that kind. The [sharp upper bounds using only current four-shell geometry](consistency/physical/README.md) force exponential growth on positive coordinate paths in every order. True probabilities on those same paths give exponential decay.
 
 ## Unit activity
 
@@ -88,6 +90,8 @@ python3 verify.py quick
 python3 verify.py radii
 python3 verify.py mixing
 python3 verify.py all
+bash mixing/extension/replay.sh
+bash consistency/travel/replay.sh
 ~~~
 
-`quick` checks restored file digests, gate identification, the ten-field and 51-field certificates and two standalone arithmetic checks. `radii` rebuilds the independent-set counts with GNU C++17 and GMP. `mixing` rebuilds the four walk automata and verifies the integer inequalities. `all` includes the mixing and radius calculations and checks the recorded scans for all three profiles. These commands do not repeat the exhaustive profile searches. For fresh C++ counts, resource requirements and full sweeps, see [VERIFICATION.md](VERIFICATION.md).
+`quick` checks restored file digests, gate identification, the ten-field and 51-field certificates and two standalone arithmetic checks. `radii` rebuilds the independent-set counts with GNU C++17 and GMP. `mixing` rebuilds the four walk automata and verifies the integer inequalities. `all` includes the mixing and radius calculations and checks the recorded scans for all three profiles. The two shell commands regenerate the extra activity band and the displacement certificate separately. These commands do not repeat the exhaustive profile searches. For fresh C++ counts, resource requirements and full sweeps, see [VERIFICATION.md](VERIFICATION.md).

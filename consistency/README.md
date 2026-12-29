@@ -1,6 +1,6 @@
 # Research state at unit activity
 
-Updated 29 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/README.md) still ends at **0.97770048**. The new endpoint at one below applies to slabs. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
+Updated 29 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/extension/README.md) now ends at **0.9784215**. Unit activity is covered in slabs of up to fourteen layers. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
 
 ## Results and limits
 
@@ -14,6 +14,9 @@ Updated 29 December 2026. For the whole cubic lattice the [proved uniform interv
 | Can one bound the number of exceptional rows along every physical path? | The proposed frequency bound fails even in a three-by-three tube. A seven-weight estimate contracts there below 0.951 in every order. | [Exact transfer and rational test](aggregate/README.md) |
 | Is a short, unweighted aggregate test enough? | No through length 14 when the cut messages are independent. | [Physical prefix and derivative calculation](aggregate/README.md#a-physical-prefix-that-defeats-short-unweighted-blocks) |
 | What is proved on actual induced regions? | Strong spatial mixing through activity one in slabs of at most 14 layers, with arbitrary holes and common pins. | [Oriented walk construction and integer checks](aggregate/README.md#strong-spatial-mixing-in-slabs) |
+| Can arbitrary block length rescue the sharp four-shell upper bounds? | No. Even the three positive directions give growth above 1.0738 per level in every order. The true factors give decay below 0.831 on those paths. | [Two exact counts and proof](physical/README.md) |
+| Which paths are controlled at one on arbitrary regions? | For the prescribed orders, the sum for length $n$ paths with displacement at least $3n/10$ decays exponentially. Long segments with this property can also be combined. | [Signed directions and 952,984-row check](travel/README.md) |
+| What would settle the full lattice at one? | A strict level bound at one fixed length using true probabilities for all rooted induced regions would suffice. It is also necessary at some length. | [Response and block equivalence](physical/response.md) |
 
 ## How the tests fit together
 
@@ -21,7 +24,7 @@ A physical ordered prefix records the smaller graph arising from each successive
 
 There is a useful direction in which consistency *does* suffice. Any block of length $N$ inside a radius-$N$ tree is a physical prefix. A strict uniform aggregate derivative bound on all those prefixes with independent cut values would handle every omission policy at that radius. The [block argument](four/hierarchy.md#a-quantitative-alternative-to-looking-for-a-worst-path) gives an endpoint test, together with geometry and probability weights extracted from a successful block.
 
-The current calculations favor two next tests. On actual lattice regions, bound **weighted sums** over descendants while using joint restrictions on the cut values. A single shared exterior imposes conditions that independent cut inputs can violate. On abstract four-step trees, reduce the retained information further before testing an all-depth inequality. An individual conflict, a large state count or a positive gap at depth 13 cannot certify such an inequality.
+The [displacement bound](travel/README.md#many-disjoint-segments) reduces the remaining physical problem to paths with few long segments making substantial progress. The unrestricted level sum has a polynomial bound from the covariance identity. What is missing is a strict block inequality for these paths together with the controlled contribution. A second approach is to keep jointly attainable exterior probabilities in the [finite geometry test](physical/response.md#why-even-radii-can-eventually-suffice). Radius six is the first remaining even radius if one uses the sharp single-mask upper bound. On abstract four-step trees even the sign of the long-term growth rate remains unresolved.
 
 ## Where to restart
 

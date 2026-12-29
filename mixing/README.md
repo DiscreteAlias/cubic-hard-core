@@ -1,6 +1,8 @@
 # Strong spatial mixing on the cubic lattice
 
-**Claim.** At every uniform activity $0\le\lambda\le0.97770048$, the hard-core model on finite induced subgraphs of nearest-neighbor $\mathbb Z^3$ has strong spatial mixing with uniform exponential constants. In particular there is a unique infinite-volume Gibbs measure throughout this interval.
+**Original four intervals.** At every uniform activity $0\le\lambda\le0.97770048$, the hard-core model on finite induced subgraphs of nearest-neighbor $\mathbb Z^3$ has strong spatial mixing with uniform exponential constants. In particular there is a unique infinite-volume Gibbs measure throughout this interval.
+
+The [extension](extension/README.md) adds a band through 0.9784 and a scalar proof through **0.9784215**. It uses the same recursion, walk graph and integer tests. The four original replays below are unchanged.
 
 The bound compares two feasible assignments on the same set of pinned sites. Their **disagreement set** $W$ can be far away even when they agree on pins adjacent to the queried site. The bound depends on distance to $W$. This distinction is essential for strong spatial mixing.
 
