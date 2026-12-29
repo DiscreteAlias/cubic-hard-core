@@ -1,0 +1,9 @@
+B1 masks up to symmetry = 10
+B1,B2 passing p2 - p3 > 365326397/1000000000 = 10668 labeled, 348 orbits
+Slope numerators for (0, 1) 643187 2201809 4275725 0 2151471 4201769 1690731
+case 0 1 size 63750 checks 35812 failed 0
+Slope numerators for (1, 0) 1089111 3757767 7406667 0 2944032 5674850 1500000
+case 1 0 size 127500 checks 10626 failed 0
+Slope numerators for (1, 1) 1079602 3726014 7361305 0 2842142 5533387 1500000
+case 1 1 size 63750 checks 6544 failed 0
+PASS. The three non-full cases have gap <= 0.365326397.

@@ -67,6 +67,7 @@ def check_multiplier():
                     z=(1+l)/(1+C['j',shape(j)])
                 assert exp_upper(sum(b(j,k) for k in A))<=z
     for v in S[2]:
+        assert C['v',shape(v)]<=Q(5,8)
         assert sum(b(j,k) for j in N[v] for k in N[j])<=Q(92,100)
 
 @lru_cache(maxsize=None)

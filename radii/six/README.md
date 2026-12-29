@@ -117,4 +117,4 @@ $$
 =0.365326397358\ldots .
 $$
 
-Equality requires all of $B_5$ and a retained sixth-shell neighbor of every fifth-shell site, by strict influence along a shortest path as in the radius-five proof. This calculation alone does not exclude inner holes.
+Equality requires all of $B_5$ and a retained sixth-shell neighbor of every fifth-shell site, by strict influence along a shortest path as in the radius-five proof. The [inner-shell argument](inner.md) also excludes any region missing a site of $S_1$ or $S_2$. After these two steps the remaining problem requires all of $B_2$ and between one and sixteen missing third-shell sites, allowing arbitrary fourth-shell deletions.

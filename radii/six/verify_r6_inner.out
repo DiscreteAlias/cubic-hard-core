@@ -1,0 +1,9 @@
+B1 masks up to symmetry = 10
+B1,B2 passing p2 - p3 > 365326397/1000000000 = 10668 labeled, 348 orbits
+remaining B2 masks 0, 0 at active cardinalities 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+remaining B2 masks 0, 1 at active cardinalities 0 1 2 3 4 5 6 7 8 9 10 11 12
+subdivide B2 masks 0, 2 at active cardinalities 5 6 7 8 9 10
+remaining B2 masks 1, 0 at active cardinalities 0 1 2 3 4 5 6 7 8 9
+remaining B2 masks 1, 1 at active cardinalities 0 1 2 3 4 5 6 7
+Second pass B2 orbits = 13
+PASS. Only the four listed B2 orbits can exceed 0.365326397.

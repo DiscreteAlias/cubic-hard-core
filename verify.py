@@ -77,6 +77,8 @@ def verify_radii(tmp):
         ("five", "verify_r5.cpp", "expected.txt"),
         ("six", "data.cpp", "counts.txt"),
         ("six", "local.cpp", "result.txt"),
+        ("six", "verify_r6_inner.cpp", "verify_r6_inner.out"),
+        ("six", "verify_r6_nonfull.cpp", "verify_r6_nonfull.out"),
     ):
         src = root / tag / source
         exe = tmp / src.stem
