@@ -1,0 +1,32 @@
+3 steps 60
+5 steps 377
+7 steps 3290
+9 steps 35658
+11 steps 437502
+13 steps 5838633
+15 steps 4815394
+Trie size 20376419
+Reference iteration 10
+Reference iteration 20
+Reference iteration 30
+Reference iteration 40
+Reference iteration 50
+Reference iteration 60
+Expanded 0 of 6
+Expanded 5000000 of 9878035
+Expanded 10000000 of 17764595
+Expanded 15000000 of 22564583
+Expanded 20000000 of 26295811
+Expanded 25000000 of 32802138
+Expanded 30000000 of 37602646
+Expanded 35000000 of 41792379
+Expanded 40000000 of 46665984
+Expanded 45000000 of 50283572
+Expanded 50000000 of 53856009
+Expanded 55000000 of 56621539
+Iteration 0, least proposed slack -0.293, width ratio 1.05951
+Iteration 10, least proposed slack -0.00551605, width ratio 1.00258
+Iteration 20, least proposed slack -0.000403591, width ratio 0.999929
+Iteration 30, least proposed slack -4.77003e-05, width ratio 1.00001
+Iteration 40, least proposed slack -2.92732e-06, width ratio 1.00001
+Iteration 50, least proposed slack -5.02797e-08, width ratio 1.00001

@@ -1,0 +1,56 @@
+parameters 1540 0 0 0
+third shell 4363196 / 392562542
+fourth shell rule 1 omissions 3453911 / 678217574 mixed 920942
+000000102340 kept
+000000104241 kept
+000000102430 kept
+000000103241 kept
+332043 kept
+334303 kept
+prefix length 0 mixed pairs 0
+prefix length 1 mixed pairs 0
+prefix length 2 mixed pairs 0
+length 3 prefix 100 split 0,3,0 target -1,0,-1 keep 10034300 omit 10024300
+prefix length 3 mixed pairs 44
+straight ray repeats after 6 distinct states
+fourth shell rule 2 omissions 2532969 / 678217574 mixed 920942
+000000102340 kept
+000000104241 kept
+000000102430 kept
+000000103241 kept
+332043 kept
+334303 kept
+prefix length 0 mixed pairs 0
+prefix length 1 mixed pairs 0
+prefix length 2 mixed pairs 0
+length 3 prefix 101 split 1,2,0 target -2,1,1 keep 10133300 omit 10123400
+prefix length 3 mixed pairs 36
+straight ray repeats after 6 distinct states
+parameters 1550 600 500 300
+third shell 6166340 / 392562542
+fourth shell rule 1 omissions 6152911 / 678217574 mixed 1245698
+000000102340 kept
+000000104241 kept
+000000102430 kept
+000000103241 kept
+332043 kept
+334303 kept
+prefix length 0 mixed pairs 0
+prefix length 1 mixed pairs 0
+prefix length 2 mixed pairs 0
+length 3 prefix 100 split 0,3,0 target -1,0,-1 keep 10034300 omit 10024300
+prefix length 3 mixed pairs 59
+straight ray repeats after 6 distinct states
+fourth shell rule 2 omissions 4907213 / 678217574 mixed 1245698
+000000102340 kept
+000000104241 kept
+000000102430 kept
+000000103241 kept
+332043 kept
+334303 kept
+prefix length 0 mixed pairs 0
+prefix length 1 mixed pairs 0
+prefix length 2 mixed pairs 0
+length 3 prefix 101 split 1,2,0 target -2,3,-1 keep 10113300 omit 10144300
+prefix length 3 mixed pairs 51
+straight ray repeats after 6 distinct states
