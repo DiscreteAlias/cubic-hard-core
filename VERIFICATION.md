@@ -44,6 +44,19 @@ python3 consistency/physical/stationary.py
 OMP_NUM_THREADS=4 bash consistency/travel/replay.sh
 ~~~
 
+## Independent reviews
+
+Run these commands from the repository root. The first checks the revised [scalar implication through 0.9784223](mixing/audit/scalar/scalar.md). The next checks the [stationary review](consistency/physical/review/README.md) including the optional larger graph. The last two rebuild the [direct upper band and the geometric checks](mixing/audit/direct/README.md). The named output directory must be new. The review scripts are separate from the original modes.
+
+~~~sh
+python3 mixing/audit/scalar/scalar.py
+g++ -std=c++17 -O2 mixing/walks.cpp -o walks
+./walks 8 1 > E2.txt
+python3 consistency/physical/review/stationary_bounds.py E2.txt
+OMP_NUM_THREADS=5 bash mixing/audit/direct/reproduce.sh full . audit-run
+bash mixing/audit/direct/geometry.sh .
+~~~
+
 ## Recorded evidence
 
 Use Python 3.11 or later with the standard library (including `lzma`), Bash and GNU core utilities on Linux. Keep assertions enabled. Allow about 300 MiB of temporary space for a restored copy. The default command is `quick`.

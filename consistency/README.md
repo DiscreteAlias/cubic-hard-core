@@ -1,6 +1,6 @@
 # Research state at unit activity
 
-Updated 29 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/extension/README.md) now ends at **0.9784215**. Unit activity is covered in slabs of up to fourteen layers. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
+Updated 29 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/audit/scalar/scalar.md) now ends at **0.9784223**. Unit activity is covered in slabs of up to fourteen layers. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
 
 ## Results and limits
 
@@ -20,7 +20,7 @@ Updated 29 December 2026. For the whole cubic lattice the [proved uniform interv
 
 ## A stationary target for the remaining paths
 
-The [stationary criterion](physical/stationary.md) makes the remaining question precise. Take limits of actual recursions and choose a random step so that the distribution of the marked tree is unchanged on moving to the child. The greatest possible mean branching entropy minus mean log loss equals the exponential growth rate of the true level sums. It is at most zero. Strong spatial mixing fails exactly when a law attains zero. Such a law must visit five-child rows more than 15.6% of the time, have mean occupation probability at least 0.2 and have mean step of Manhattan norm below 0.292. The existence of an equality law is open.
+The [stationary criterion](physical/stationary.md) makes the remaining question precise. Take limits of actual recursions and choose a random step so that the distribution of the marked tree is unchanged on moving to the child. The greatest possible mean branching entropy minus mean log loss equals the exponential growth rate of the true level sums. It is at most zero. Strong spatial mixing fails exactly when a law attains zero. Such a law must visit five-child rows more than 15.6% of the time, have mean occupation probability at least 0.2 and have mean step of Manhattan norm below 0.292. The [independent review](physical/review/README.md) strengthens these to a five-child frequency strictly between 23.6% and 80%, a mean occupation strictly between 0.229 and 0.2415 and a mean displacement norm below 0.29155. The existence of an equality law is open.
 
 ## How the tests fit together
 

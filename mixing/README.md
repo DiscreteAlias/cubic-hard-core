@@ -4,6 +4,8 @@
 
 The [extension](extension/README.md) adds a band through 0.9784 and a scalar proof through **0.9784215**. It uses the same recursion, walk graph and integer tests. The four original replays below are unchanged.
 
+The [independent audit](audit/direct/README.md) checks all rows of the last direct band and the geometry of the walk construction. A [separate scalar check](audit/scalar/scalar.md) verifies the subsequent extension and improves it to **0.9784223**.
+
 The bound compares two feasible assignments on the same set of pinned sites. Their **disagreement set** $W$ can be far away even when they agree on pins adjacent to the queried site. The bound depends on distance to $W$. This distinction is essential for strong spatial mixing.
 
 This is a fresh computational proof. It does not use the finite-ball or boundary-law results in this repository. For background on dynamic ordered walks and dual contraction, see Lluis Eriksson's [2026 preprint](https://airr.science/papers/ARR-2026-5JPRDT07FR81ETEV/), which reports 0.906 on this lattice. We give the full reductions below. This comparison is specific to that preprint.

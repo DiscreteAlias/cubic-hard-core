@@ -4,7 +4,7 @@
 
 ## Strong spatial mixing
 
-For every uniform activity $0\le\lambda\le0.9784215$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**, even with arbitrary common pins. The [first four intervals](mixing/README.md) reach 0.97770048. A [further integer calculation and scalar proof](mixing/extension/README.md) check 4,749,044 states through 0.9784 and extend the endpoint to 0.9784215.
+For every uniform activity $0\le\lambda\le0.9784223$, the hard-core model on induced subgraphs of $\mathbb Z^3$ has **strong spatial mixing**, even with arbitrary common pins. The [first four intervals](mixing/README.md) reach 0.97770048. A [further integer calculation and scalar proof](mixing/extension/README.md) check 4,749,044 states through 0.9784 and extend the endpoint to 0.9784215. A [truncated correction](mixing/audit/scalar/scalar.md) reaches 0.9784223. An [independent audit](mixing/audit/direct/README.md) checks the last direct band and its walk geometry.
 
 At $\lambda=1$ we prove [strong spatial mixing in slabs up to fourteen layers thick](consistency/aggregate/README.md#strong-spatial-mixing-in-slabs), with arbitrary holes and common pins. The horizontal dimensions are unbounded. The full three-dimensional case at one remains open here.
 
@@ -20,7 +20,7 @@ At $\lambda=1$ we prove [strong spatial mixing in slabs up to fourteen layers th
 
 On actual regions at one, the [true derivative sum](consistency/physical/response.md) contracts exponentially on [paths ending at least 30% of their length away](consistency/travel/README.md) in ambient distance, under the specified orders. This also controls paths containing many long segments of that kind. The [sharp upper bounds using only current four-shell geometry](consistency/physical/README.md) force exponential growth on positive coordinate paths in every order. True probabilities on those same paths give exponential decay.
 
-The [stationary criterion](consistency/physical/stationary.md) gives an equivalent target. Failure of mixing would require a stationary distribution of recursion steps in which branching entropy exactly offsets the loss from multiplying true occupation probabilities.
+The [stationary criterion](consistency/physical/stationary.md) gives an equivalent target. Failure of mixing would require a stationary distribution of recursion steps in which branching entropy exactly offsets the loss from multiplying true occupation probabilities. The [independent review](consistency/physical/review/README.md) bounds the mean occupation probability of any such law strictly between 0.229 and 0.2415.
 
 ## Unit activity
 
