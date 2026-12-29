@@ -20,6 +20,8 @@ At $\lambda=1$ we prove [strong spatial mixing in slabs up to fourteen layers th
 
 On actual regions at one, the [true derivative sum](consistency/physical/response.md) contracts exponentially on [paths ending at least 30% of their length away](consistency/travel/README.md) in ambient distance, under the specified orders. This also controls paths containing many long segments of that kind. The [sharp upper bounds using only current four-shell geometry](consistency/physical/README.md) force exponential growth on positive coordinate paths in every order. True probabilities on those same paths give exponential decay.
 
+The [stationary criterion](consistency/physical/stationary.md) gives an equivalent target. Failure of mixing would require a stationary distribution of recursion steps in which branching entropy exactly offsets the loss from multiplying true occupation probabilities.
+
 ## Unit activity
 
 How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.
