@@ -1,0 +1,11 @@
+memory 12 extra 1 full diagnostic 0.9975211789248 seed 0.3347669399891 1
+slope 1540 0 0 0 0 selections 4363196 / 392562542
+mode 1540 anchor 00000010 target -2 -1 -1 routes 2340 0 and 4241 1 both legal
+mode 1540 reachable 58227567
+overlap verified edges 209920789 site equalities 7976989982
+projected 20022060 stop cache misses 4956275
+VERIFIED 20022060 rows, minimum integer margin 56278, root L=947476427420268/4503599627370496 U=1217692405062498/4503599627370496 gap=270215977642230/4503599627370496
+finite round 0 misses 20022056 minSlack -1082225282249751
+finite round 1 misses 12132 minSlack -138224593042434
+finite round 2 misses 0 minSlack 45036
+UNPINNED FINITE COMPLETIONS VERIFIED, extra height at most 41

@@ -1,0 +1,29 @@
+rho 0.99752117892479 seed 0.33476693998905 1
+conflict A prefix 00000010 (5,0,1) 2231=0 2340=0 4241=1 4330=1
+policy A prefix 00000010 routes 367 targets 60 conflicts 1
+policy A prefix 00000010 suffix 4241 via (5,1,1) to (5,0,1) history 0000104 legal trials 2 vetoes 0 price 1.54 score -0.00016888224827909 retained 1
+policy A prefix 00000010 suffix 2340 via (5,1,1) to (5,0,1) history 00000102 legal trials 2 vetoes 0 price 1.54 score 0.0021331737040807 retained 0
+policy A depth 0 prefixes 1 conflicting prefix-target pairs 0
+policy A depth 1 prefixes 5 conflicting prefix-target pairs 0
+conflict A prefix 20 (1,0,-1) 1241=0 1430=0 3231=1 3330=1
+conflict A prefix 33 (1,0,-1) 2043=1 2414=1 4303=0
+policy A prefix 33 suffix 2043 via (1,1,-1) to (1,0,-1) history 0332 legal trials 2 vetoes 0 price 1.54 score -0.0022729294530097 retained 1
+policy A prefix 33 suffix 4303 via (1,1,-1) to (1,0,-1) history 0334 legal trials 1 vetoes 0 price 1.54 score 0.0044870802922659 retained 0
+conflict A prefix 43 (1,0,1) 2023=1 2043=1 2414=1 4303=0
+policy A depth 2 prefixes 25 conflicting prefix-target pairs 3
+conflict B prefix 00000010 (5,0,-1) 2241=1 2430=1 3241=0 3430=0
+conflict B prefix 00000010 (5,0,1) 2231=0 2340=0 4241=1 4330=1
+conflict B prefix 00000010 (7,0,1) 1231=0 1330=0 4231=1 4430=1
+policy B prefix 00000010 routes 367 targets 60 conflicts 3
+policy B prefix 00000010 suffix 2430 via (5,1,-1) to (5,0,-1) history 00000102 legal trials 2 vetoes 0 price 1.6348882280152 score -5.2484287575323e-05 retained 1
+policy B prefix 00000010 suffix 3241 via (5,1,-1) to (5,0,-1) history 0000103 legal trials 2 vetoes 0 price 1.6673918114388 score 0.00042612573267981 retained 0
+policy B depth 0 prefixes 1 conflicting prefix-target pairs 0
+policy B depth 1 prefixes 5 conflicting prefix-target pairs 0
+conflict B prefix 30 (-1,-1,0) 2231=0 2340=0 4241=1 4330=1
+conflict B prefix 30 (1,-1,0) 1231=0 1330=0 4231=1 4430=1
+conflict B prefix 33 (1,0,-1) 2043=1 2414=1 4303=0
+policy B prefix 33 suffix 2043 via (1,1,-1) to (1,0,-1) history 0332 legal trials 2 vetoes 0 price 1.5503152042122 score -0.0023822796910764 retained 1
+policy B prefix 33 suffix 4303 via (1,1,-1) to (1,0,-1) history 0334 legal trials 1 vetoes 0 price 1.7163914207121 score 0.0036900874368714 retained 0
+policy B depth 2 prefixes 25 conflicting prefix-target pairs 3
+policy B prefix 04201 site (1,-1,-2) history 04201 price 1.9297536479726 score -0.00083108318219862 full-word price 1.6769193528294 full-word score 0.00096781320952434
+mapped words 243450 maximum distinguishing depth 6 eligible trials 69035 minimum absolute score 3.9842038659574e-07
