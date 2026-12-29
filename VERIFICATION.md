@@ -14,6 +14,14 @@ OMP_NUM_THREADS=2 python3 -B consistency/three/reviews/finite/check.py
 OMP_NUM_THREADS=5 bash consistency/three/replay.sh .
 ~~~
 
+The [uncompressed check](consistency/three/reviews/gap/README.md) rebuilds all 58,227,567 labelled masks of policy A. The small commands below check the stopped height and summary constants. The shell script does the full independent computation and needs about 5 GB of available memory.
+
+~~~sh
+python3 -B consistency/three/reviews/gap/height.py
+python3 -B consistency/three/reviews/gap/bounds.py
+OMP_NUM_THREADS=5 bash consistency/three/reviews/gap/replay.sh .
+~~~
+
 ## Recorded evidence
 
 Use Python 3.11 or later with the standard library (including `lzma`), Bash and GNU core utilities on Linux. Keep assertions enabled. Allow about 300 MiB of temporary space for a restored copy. The default command is `quick`.

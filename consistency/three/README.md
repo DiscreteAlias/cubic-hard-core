@@ -10,6 +10,7 @@ Lunars Research · 29 December 2026 · Computational proof and reproducibility n
 
 ## Reproduction and extensions
 
+* The [uncompressed reconstruction](reviews/gap/README.md) strengthens A to **at least 0.0660002** on every cut and on two finite unpinned trees of height at most $n+9$ agreeing through depth $n$ in their paths. Every one of the 58,227,567 labelled rows was checked with exact integer products. The stronger margin also gives a [larger exponential factor](reviews/gap/README.md#stronger-root-response-from-the-raw-margin) for the root response. The original bounds and proof below remain independently replayable.
 * [Finite audit and exponential growth at the root](reviews/finite/README.md) upgrades the maximum-over-nodes estimate below. For each depth, one finite unpinned tree has a lower bound growing exponentially at its root, using the positive row margin. It concerns the prescribed abstract tree class.
 * [Independent geometry replay](reviews/geometry/README.md) uses the public quotient to recover the two reported conflicts and a shorter one common to both policies after prefix 33.
 * The [verification commands](#what-is-reproducible) use the root of this repository as their argument. The review folders contain additional standalone tests.

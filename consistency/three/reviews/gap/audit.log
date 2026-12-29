@@ -1,0 +1,15 @@
+Walk labels 20376419, incoming symbols checked
+Raw iteration 62, rho 0.997521178924786 seed 0.334766939989054 1
+Policy A, eligible 392562542, omitted 4363196, least absolute score 9.96859005064632e-10
+Complete labelled masks 58227567, directed edges 209920789
+Walk edges checked 209920789, overlap equalities 7976989982
+Comparison proposal at step 57, requested half-gap 0.0330001
+Exact comparison pairs 58227567, with L < U 57933256, least scaled slack rounded down 24867
+Root L=20741436144743/100000000000000 U=27341456144743/100000000000000 gap=6600020000000/100000000000000
+Verified gap > 0.066 for vacant versus free cuts at every depth
+Distinct stopped subproblems 3223230, maximum height 6
+Extra steps 0, uncovered 57933256, least margin -24225735629678
+Extra steps 1, uncovered 51973, least margin -3095297314185
+Extra steps 2, uncovered 56, least margin -445238207239
+Extra steps 3, uncovered 0, least margin 20000
+Unpinned continuations verified to height at most 9

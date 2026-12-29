@@ -10,7 +10,7 @@ The remaining results below concern $\lambda=1$, where strong spatial mixing sta
 
 ## How far does consistency reach?
 
-[Three steps of shared-site consistency](consistency/three/README.md) allow two explicit computation trees with persistent probability gaps, above 0.064 and 0.0605. [Finite unpinned continuations](consistency/three/reviews/finite/README.md) even allow exponentially growing root response. An [independent geometry check](consistency/three/reviews/geometry/README.md) identifies where both examples disagree about a single physical site. These are obstructions to this tree method. Neither tree comes from one induced lattice region.
+[Three steps of shared-site consistency](consistency/three/README.md) allow two explicit computation trees with persistent probability gaps, at least **0.0660002** and above **0.0605** respectively. The [uncompressed check](consistency/three/reviews/gap/README.md) recovers the first gap even for two finite unpinned trees agreeing through any depth $n$ with at most nine further levels. In this class [root response can grow exponentially](consistency/three/reviews/gap/README.md#stronger-root-response-from-the-raw-margin). An [independent geometry check](consistency/three/reviews/geometry/README.md) identifies where both examples disagree about a single physical site. These are obstructions to this tree method. Neither tree comes from one induced lattice region.
 
 [Local weights using actual occupation probabilities](consistency/three/README.md#geometry-and-the-actual-occupation-probability) leave a specific family of five-child exceptions. The tests include two induced lattice regions that defeat earlier fits.
 
