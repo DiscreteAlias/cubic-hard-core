@@ -54,7 +54,7 @@ OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
 
 ## Independent reviews
 
-Run these commands from the repository root. The first checks the revised [scalar implication through 0.9784223](mixing/audit/scalar/scalar.md). The next checks the [stationary review](consistency/physical/review/README.md) including the optional larger graph. The last two rebuild the [direct upper band and the geometric checks](mixing/audit/direct/README.md). The named output directory must be new. The review scripts are separate from the original modes.
+Run these commands from the repository root. The first checks the revised [scalar implication through 0.9784223](mixing/audit/scalar/scalar.md). The next checks the [stationary review](consistency/physical/review/README.md) including the optional larger graph. The last two rebuild the [direct band through 0.9784 and the geometric checks](mixing/audit/direct/README.md). The named output directory must be new. The review scripts are separate from the original modes.
 
 ~~~sh
 python3 mixing/audit/scalar/scalar.py
@@ -119,6 +119,12 @@ OMP_NUM_THREADS=6 bash mixing/extension/replay.sh
 ~~~
 
 The second command is separate from both the mixing and all modes. It checks the [extended bound](mixing/extension/README.md) through 0.9784215, including both 653-cell arithmetic calculations and the additional integer band through 0.9784. To run the redundant band through 0.9782 as well, append the argument **all** to that command.
+
+The [finer mesh](mixing/fine/README.md) extends that direct band from 0.9784 to 0.97855, verifies it with two implementations and proves the scalar extension to **0.9785564**. Run this separate replay after the earlier intervals. Allow 1 GiB of working space. Append **quick** for just the source identities and scalar calculation.
+
+~~~sh
+OMP_NUM_THREADS=5 bash mixing/fine/replay.sh
+~~~
 
 ## Fresh counts for the extension results
 
