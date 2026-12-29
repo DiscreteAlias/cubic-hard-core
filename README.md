@@ -8,6 +8,12 @@ For every uniform activity $0\le\lambda\le0.97770048$, the hard-core model on in
 
 The remaining results below concern $\lambda=1$, where strong spatial mixing stays open in this work.
 
+## How far does consistency reach?
+
+[Three steps of shared-site consistency](consistency/three/README.md) allow two explicit computation trees with persistent probability gaps, above 0.064 and 0.0605. [Finite unpinned continuations](consistency/three/reviews/finite/README.md) even allow exponentially growing root response. An [independent geometry check](consistency/three/reviews/geometry/README.md) identifies where both examples disagree about a single physical site. These are obstructions to this tree method. Neither tree comes from one induced lattice region.
+
+[Local weights using actual occupation probabilities](consistency/three/README.md#geometry-and-the-actual-occupation-probability) leave a specific family of five-child exceptions. The tests include two induced lattice regions that defeat earlier fits.
+
 ## Unit activity
 
 How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.

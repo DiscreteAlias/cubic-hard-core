@@ -4,6 +4,16 @@
 
 The proof combines exact geometry, integer branch counts and interval searches. Choose a command according to the part you want to verify. All paths below start at the root of a fresh checkout. No commands need network access after checkout.
 
+## Checks for three-step consistency
+
+These commands are separate from the legacy verification driver. The [proof note](consistency/three/README.md#what-is-reproducible) explains the replay modes and resource estimates. The first two commands check saved evidence and small controls. The third regenerates the large graphs and certificates. The [independent geometry check](consistency/three/reviews/geometry/README.md) can use a previously generated walk graph.
+
+~~~sh
+MODE=quick bash consistency/three/replay.sh .
+OMP_NUM_THREADS=2 python3 -B consistency/three/reviews/finite/check.py
+OMP_NUM_THREADS=5 bash consistency/three/replay.sh .
+~~~
+
 ## Recorded evidence
 
 Use Python 3.11 or later with the standard library (including `lzma`), Bash and GNU core utilities on Linux. Keep assertions enabled. Allow about 300 MiB of temporary space for a restored copy. The default command is `quick`.

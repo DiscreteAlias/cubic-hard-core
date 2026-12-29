@@ -1,0 +1,4 @@
+mode 1540 prefix 00000010 legal suffix 2340 retained 0 absolute coordinates [(6, 2, 0), (5, 2, 0), (5, 2, 1), (5, 1, 1), (5, 0, 1)]
+mode 1540 prefix 00000010 legal suffix 4241 retained 1 absolute coordinates [(6, 2, 0), (6, 2, 1), (6, 1, 1), (5, 1, 1), (5, 0, 1)]
+mode 1550 prefix 00000010 legal suffix 2430 retained 1 absolute coordinates [(6, 2, 0), (5, 2, 0), (5, 2, -1), (5, 1, -1), (5, 0, -1)]
+mode 1550 prefix 00000010 legal suffix 3241 retained 0 absolute coordinates [(6, 2, 0), (6, 2, -1), (6, 1, -1), (5, 1, -1), (5, 0, -1)]

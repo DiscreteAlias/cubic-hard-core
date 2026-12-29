@@ -1,0 +1,19 @@
+verified 0 shapes 25073 directed masks 1129053 need bands 3924 max squared 4933023831177/5472839000000 strictly below 19/20 squared
+verified 150 shapes 25073 directed masks 1129053 need bands 3837 max squared 3077177368143/3091280750000 strictly below 499/500 squared
+integer bounds verified, nonroot templates 25072 subsets 269890 edges 600372 subsets by degree [0, 73255, 96897, 69637, 26093, 4008]
+fixed-order 0.984/1.093, adaptive 0.996/1.068
+integer bounds verified, nonroot templates 25072 subsets 269890 edges 600372 subsets by degree [0, 73255, 96897, 69637, 26093, 4008]
+fixed-order (four holes) 0.991/1.102, adaptive (seven holes) 0.989/1.100
+integer bounds verified, nonroot templates 25072 subsets 269890 edges 600372 subsets by degree [0, 73255, 96897, 69637, 26093, 4008]
+extended to the third-shell condition, fixed 0.9994/1.1108, adaptive 0.991/1.101
+mask 1, S5 orbits 023 and 122, exact p 22013577086353221319359209168833/101549249205329233380573957942177 decimal 0.2167773494990839
+weights0.tsv all 120 orders, minimum ratio >= 1188295430355 / 10^12
+weights150.tsv all 120 orders, minimum ratio >= 1082809076562 / 10^12
+free-2000000.tsv all 120 orders, minimum ratio >= 1086312161025 / 10^12
+free2150000.tsv all 120 orders, minimum ratio >= 1062038349877 / 10^12
+mask 1, S5 orbits 023 and 122, exact p 22013577086353221319359209168833/101549249205329233380573957942177 decimal 0.2167773494990839
+free-2000000.tsv all 120 orders, minimum ratio >= 1086312161025 / 10^12
+free2150000.tsv all 120 orders, minimum ratio >= 1062038349877 / 10^12
+mask 1074272193 shell profile 8 exact p 26364562769255355500927/117655051688274509302731 decimal 0.2240835594472213
+robust-4.tsv all 120 orders, minimum ratio >= 1004817905262 / 10^12
+robust7.tsv all 120 orders, minimum ratio >= 1004112328621 / 10^12
