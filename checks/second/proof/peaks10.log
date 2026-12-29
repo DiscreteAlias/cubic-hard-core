@@ -1,0 +1,20 @@
+domain 10 screened 2472 sources [('forced', 1799), ('new', 648), ('replace', 25)] exact cases 5
+PASS independent integer cross-check 10 classes 5 branch totals 100 controls 10
+candidate 0 replace 48 0.976000357046738757734001335594707303 0.976000357046738757734001335594707304
+candidate 1 new 48 0.972974942371530979507434107875545003 0.972974942371530979507434107875545004
+candidate 2 forced 48 0.977728864555204525285417803042690122 0.977728864555204525285417803042690123
+candidate 3 forced 24 0.977728864555204525285417803042690122 0.977728864555204525285417803042690123
+candidate 4 forced 24 0.977728864555204525285417803042690122 0.977728864555204525285417803042690123
+full maximum 0.977728864555204525285417803042690122 0.977728864555204525285417803042690123 classes 3 labels 96
+full winner 2 forced query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (1, -1, 0), (1, 1, -1), (2, -1, 0), (2, 0, -1), (2, 0, 1))
+full winner 3 forced query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (1, -1, 0), (1, 2, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1))
+full winner 4 forced query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (1, -1, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0))
+full discarded upper below 0.977725349156677747687
+new maximum 0.972974942371530979507434107875545003 0.972974942371530979507434107875545004 classes 1 labels 48
+new winner 1 new query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (1, -1, -1), (1, -1, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1))
+new discarded upper below 0.972971084317684198340
+unforced maximum 0.976000357046738757734001335594707303 0.976000357046738757734001335594707304 classes 1 labels 48
+unforced winner 0 replace query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (0, 2, -1), (1, -1, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1))
+unforced discarded upper below 0.975996370217323327978
+above .99 0 labels 0 by status []
+PASS exact extrema 10

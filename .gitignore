@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.o
+.DS_Store
+/cubic-hard-core-*/
+/cubic-replay/

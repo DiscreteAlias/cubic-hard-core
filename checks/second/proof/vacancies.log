@@ -1,0 +1,4 @@
+groups 119 moments 74870 proved by minimal occupied count Counter({0: 128}) left 0 vacancies 119
+lowest confirmed gain from two vacancies 0.005972582986335240643438270261 0.005972582986335240643438270262 score 0.981269159703711924872504356379 0.981269159703711924872504356380 ((-1, -1, -1), 2, ((0, 0, 3), (0, 3, 0)), ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, -1, 1), (1, 0, 2), (2, 0, 1)))
+lowest confirmed score 0.976152983149905045944225073514 0.976152983149905045944225073515
+PASS each strict obstruction has a two-vacancy improvement

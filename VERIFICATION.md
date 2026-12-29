@@ -1,0 +1,88 @@
+# Reproducing the checks
+
+[Overview](README.md) · [Coverage and earlier inputs](docs/coverage.md)
+
+The proof combines exact geometry, integer branch counts and interval searches. Choose a command according to the part you want to verify. All paths below start at the root of a fresh checkout. No commands need network access after checkout.
+
+## Recorded evidence
+
+Use Python 3.11 or later with the standard library (including `lzma`), Bash and GNU core utilities on Linux. Keep assertions enabled. Allow about 300 MiB of temporary space for a restored copy. The default command is `quick`.
+
+~~~sh
+python3 verify.py quick
+python3 verify.py all
+~~~
+
+| Mode | Work performed |
+|---|---|
+| `quick` | Restore and hash the evidence, check consecutive coverage totals, enumerate low-pin gate tests, verify the ten-field and 51-field obstructions and run two standalone rational calculations |
+| `profiles` | Restore, hash and check coverage, then check the recorded sweeps for the three profiles, including the two standalone calculations |
+| `all` | Combine the recorded gate, field and profile checks |
+| `recount` | Run the gate and field checks with fresh C++ integer counts, plus the standalone calculations |
+| `extract PATH` | Create and check a persistent, fully decompressed copy at a new path |
+
+The recorded checks compare saved counts, geometric totals, screening traces, rational enclosures and threshold decisions. They do not regenerate each support's numerical intervals. The [numerical method](checks/fork/METHOD.md) explains the error controls, two integer transfers, change of pins and separate eleven-pin example.
+
+## Fresh counts for the extension results
+
+Install a C++17 compiler available as `g++` and GMP with its C++ interface, including development headers. On Debian and Ubuntu the relevant packages include `g++` and `libgmp-dev`. This command can take several minutes.
+
+~~~sh
+python3 verify.py recount
+~~~
+
+The [gate calculation](checks/fork/IDENTIFICATION.md) compares direct counts with a reconstruction using only inner data. The [ten-field check](checks/separation/README.md) includes two counts of the 80 key inputs, the leaf example and the projection certificate. The [51-field check](checks/wide/README.md) reconstructs the branch tables by two different lattice transfers and checks rational identities for both bounds. Some compilers warn about a missing return in a renamed, unused entry point in `layers.cpp`. The counters call their own entry points.
+
+## Working with the expanded tables
+
+`checks/` contains the human-readable notes, code, small tables and reference transcripts. The 83 largest data files are stored individually under `tables/` with an added `.xz` suffix. The original relative paths are restored before any check. [SHA256SUMS](checks/SHA256SUMS) covers every restored file except itself. It includes the manifests for the two projection packages. The verification command also rejects missing, extra and duplicate manifest entries.
+
+To inspect the raw evidence or run individual commands, choose a new directory outside the source tree. For example, run the following from the repository root.
+
+~~~sh
+python3 verify.py extract ../cubic-replay
+cd ../cubic-replay
+bash gates.sh
+bash separation/check.sh
+bash wide/check.sh
+bash even.sh short
+bash trident.sh short
+bash fork.sh short
+~~~
+
+The remaining commands assume the expanded directory as the working directory. Use `bash fork.sh short 22` for the three doubly adjacent geometries. Use `bash fork.sh short 35` for all sixteen with at least one adjacency. The default through geometry 51 also checks the final paths and classification. The three scripts with `short` use the following methods.
+
+| Script | Profile | Method | Main output |
+|---|---|---|---|
+| `even.sh` | $(0,2,9)$ | [Second-shell pairs](checks/second/METHOD.md) | [Extrema and 128 obstructions to single moves](checks/second/RESULT.md) |
+| `trident.sh` | $(2,1,8)$ | [Mixed triples](checks/trident/METHOD.md) | [Extrema and a six-site improvement rule](checks/trident/RESULT.md) |
+| `fork.sh` | $(1,2,8)$ | [Outward paths](checks/fork/METHOD.md) | [Extrema and sharp two-step paths](checks/fork/RESULT.md) |
+
+## Rerunning numerical searches
+
+Run these commands separately. The `full` modes can each take hours. Use little-endian Linux x86-64 with AVX2, AVX-512 (F, DQ, BW, VL), BMI2, GCC with C++20, OpenMP, GMP and `zstd`. Some steps use Linux memory-backed files. Allow roughly 12–16 GiB of available RAM and at least 16 GiB of temporary disk for a large run. Native compilation uses the host instruction set. Keep round-to-nearest, gradual underflow, disabled fused contraction and the supplied compiler flags. Do not enable fast math.
+
+~~~sh
+OMP_NUM_THREADS=6 bash even.sh full
+OMP_NUM_THREADS=6 bash trident.sh full
+OMP_NUM_THREADS=6 bash fork.sh full
+~~~
+
+Each run uses a temporary directory that is removed at exit. To retain a run, set `WORK` to a new absolute path outside the evidence tree. Do not reuse it between runs. Thread scheduling may change progress messages and the order of retained records. The checks compare deterministic totals, digests and sorted retained rows as appropriate.
+
+For the latest profile, intermediate commands can check a smaller computation.
+
+| Command | Fresh work |
+|---|---|
+| `bash fork.sh build` | Geometry, earlier coverage exclusions, destination data, indices and error controls |
+| `bash fork.sh paths` | Improving single-step paths from one source and its 32,480 terminal assignments |
+| `bash fork.sh routes` | Terminal integer counts, route checks and 4,060 vacancy-only assignments using saved starting intervals |
+| `bash fork.sh slice` | Eleven-pin example, deletions and two-site extension slice |
+| `bash fork.sh recount` | Geometry and selected integer counts from the archived screening results |
+| `bash fork.sh full` | All blocks of the interval search, threshold checks, selected recounts, paths and totals |
+
+Fresh gate counts are a separate command, `bash gates.sh recount`. Earlier profile traversals and earlier coverage remain inputs to the last sweep. A complete new sweep of a profile therefore has a narrower scope than reconstruction of the entire research history.
+
+## Provenance
+
+The current material combines the second-shell pair, mixed triple, outward-move, gate identification, ten-field projection and 51-field separation calculations. Overlapping numerical records agree byte for byte. The public notes update cross-references and identify incomplete historical packages. The [fixed weights](checks/fork/candidate/weights.txt) have SHA-256 `ad903329aa2b856363143dd9353a4fa86f7bc8a11b03dc4fac23be6203431562`. Intermediate caches, compiled programs and solver search histories are unnecessary for these checks.

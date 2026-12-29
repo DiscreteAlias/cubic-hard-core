@@ -1,0 +1,117 @@
+table 0 low 71719 images 3345616 checked 1291333
+table 1 low 424264 images 3345616 checked 7721236
+table 5 low 422053 images 1676116 checked 5896181
+table 5 low 422053 images 1676116 checked 5896181
+table 18 low 472309 images 942649 checked 5262244
+full supports 24457764 first 8 second 12 third 11 group 2
+scalar 21 supports 26 branches 159744 legal 53848 match
+retain 2377900603251628471 2 56 72057594037928193 0x1.e801d3d6323bcp-1 0x1.e802b429cdc44p-1
+retain 2882303761517124023 2 59 576460752303423489 0x1.ec25bf56323bcp-1 0x1.ec2773a9cdc44p-1
+retain 2882303761517648183 2 59 576460752303948033 0x1.ec8e5596323bcp-1 0x1.ec8f3a29cdc44p-1
+retain 3458764513821071671 2 60 1152921504607371521 0x1.efff2616323bcp-1 0x1.f00006a9cdc44p-1
+retain 2377909399344650551 2 56 72057594037927937 0x1.f101d556323bcp-1 0x1.f1038b29cdc44p-1
+retain 2884555561330809143 2 59 576460752303423489 0x1.f23aa7d6323bcp-1 0x1.f23c5ca9cdc44p-1
+retain 3494793310839511383 2 60 1152921504606846977 0x1.f3314256323bcp-1 0x1.f332f029cdc44p-1
+retain 2884555561330809239 2 59 576460752303423489 0x1.f3aae156323bcp-1 0x1.f3ac9029cdc44p-1
+retain 3494793310839511447 2 60 1152921504606846977 0x1.f4785b56323bcp-1 0x1.f47a0da9cdc44p-1
+retain 3494793310840035607 2 60 1152921504607371521 0x1.f69fa956323bcp-1 0x1.f6a08c29cdc44p-1
+progress 21 0 262144 total 262144 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 3016 zero_x48 550192272 labels 550018344 with9 0 calls 0 prefixes 0
+retain 2884555561599244707 2 59 576460752571860993 0x1.f69fa956323bcp-1 0x1.f6a08c29cdc44p-1
+progress 21 0 524288 total 524288 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 5587 zero_x48 1082240400 labels 1082066472 with9 0 calls 0 prefixes 0
+retain 2884555561599245603 2 59 576460752571860993 0x1.f69fa956323bcp-1 0x1.f6a08c29cdc44p-1
+retain 2884555561599277347 2 59 576460752571860993 0x1.f69fa956323bcp-1 0x1.f6a08c29cdc44p-1
+retain 2884555561607633187 2 59 576460752571860993 0x1.f6a2286e323bcp-1 0x1.f6a31a95cdc44p-1
+progress 21 0 786432 total 786432 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 8067 zero_x48 1527239664 labels 1527065736 with9 0 calls 0 prefixes 0
+progress 21 0 1048576 total 1048576 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 10826 zero_x48 1787104656 labels 1786930728 with9 0 calls 0 prefixes 0
+progress 21 0 1310720 total 1310720 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 13138 zero_x48 2137501008 labels 2137327080 with9 0 calls 0 prefixes 0
+progress 21 0 1572864 total 1572864 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 14816 zero_x48 2669099280 labels 2668925352 with9 0 calls 0 prefixes 0
+progress 21 0 1835008 total 1835008 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 17363 zero_x48 2921629200 labels 2921308992 with9 0 calls 0 prefixes 0
+progress 21 0 2097152 total 2097152 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 19118 zero_x48 3624425616 labels 3623907072 with9 0 calls 0 prefixes 0
+progress 21 0 2359296 total 2359296 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 20655 zero_x48 4219581408 labels 4219062864 with9 0 calls 0 prefixes 0
+progress 21 0 2621440 total 2621440 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 22119 zero_x48 4690522080 labels 4690003536 with9 0 calls 0 prefixes 0
+progress 21 0 2883584 total 2883584 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 23715 zero_x48 5530968000 labels 5530449456 with9 0 calls 0 prefixes 0
+progress 21 0 3145728 total 3145728 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 25052 zero_x48 5651479296 labels 5650937040 with9 0 calls 0 prefixes 0
+progress 21 0 3407872 total 3407872 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 26332 zero_x48 5927220912 labels 5926629744 with9 0 calls 0 prefixes 0
+progress 21 0 3670016 total 3670016 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 27598 zero_x48 6187119840 labels 6186528672 with9 0 calls 0 prefixes 0
+progress 21 0 3932160 total 3932160 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 29117 zero_x48 6309232512 labels 6308591040 with9 0 calls 0 prefixes 0
+progress 21 0 4194304 total 4194304 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 30214 zero_x48 6579277680 labels 6578495232 with9 0 calls 0 prefixes 0
+progress 21 0 4456448 total 4456448 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 31447 zero_x48 6952789248 labels 6951934800 with9 0 calls 0 prefixes 0
+progress 21 0 4718592 total 4718592 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 31955 zero_x48 7208786928 labels 7207859352 with9 0 calls 0 prefixes 0
+progress 21 0 4980736 total 4980736 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 32967 zero_x48 7531183632 labels 7530150624 with9 0 calls 0 prefixes 0
+progress 21 0 5242880 total 5242880 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33124 zero_x48 7819580496 labels 7818442344 with9 0 calls 0 prefixes 0
+progress 21 0 5505024 total 5505024 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33162 zero_x48 8301562128 labels 8300400744 with9 0 calls 0 prefixes 0
+progress 21 0 5767168 total 5767168 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33290 zero_x48 8627220576 labels 8625958152 with9 0 calls 0 prefixes 0
+progress 21 0 6029312 total 6029312 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33383 zero_x48 9146702112 labels 9145377816 with9 0 calls 0 prefixes 0
+progress 21 0 6291456 total 6291456 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33394 zero_x48 10210620720 labels 10209296424 with9 0 calls 0 prefixes 0
+progress 21 0 6553600 total 6553600 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33426 zero_x48 10720498704 labels 10719174408 with9 0 calls 0 prefixes 0
+progress 21 0 6815744 total 6815744 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33453 zero_x48 11270716320 labels 11269392024 with9 0 calls 0 prefixes 0
+progress 21 0 7077888 total 7077888 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33466 zero_x48 12154394880 labels 12153070584 with9 0 calls 0 prefixes 0
+progress 21 0 7340032 total 7340032 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33515 zero_x48 12414856512 labels 12413532216 with9 0 calls 0 prefixes 0
+progress 21 0 7602176 total 7602176 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33541 zero_x48 13026363120 labels 13025038824 with9 0 calls 0 prefixes 0
+progress 21 0 7864320 total 7864320 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33567 zero_x48 13835693328 labels 13834369032 with9 0 calls 0 prefixes 0
+progress 21 0 8126464 total 8126464 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33592 zero_x48 14424867360 labels 14423543064 with9 0 calls 0 prefixes 0
+progress 21 0 8388608 total 8388608 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33649 zero_x48 14715432960 labels 14714108664 with9 0 calls 0 prefixes 0
+progress 21 0 8650752 total 8650752 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33771 zero_x48 15238577424 labels 15237253128 with9 0 calls 0 prefixes 0
+progress 21 0 8912896 total 8912896 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 33901 zero_x48 15624192864 labels 15622868568 with9 0 calls 0 prefixes 0
+progress 21 0 9175040 total 9175040 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 34098 zero_x48 15889973376 labels 15888649080 with9 0 calls 0 prefixes 0
+progress 21 0 9437184 total 9437184 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 34240 zero_x48 16095479472 labels 16094155176 with9 0 calls 0 prefixes 0
+progress 21 0 9699328 total 9699328 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 34348 zero_x48 16415407920 labels 16414083624 with9 0 calls 0 prefixes 0
+progress 21 0 9961472 total 9961472 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 34558 zero_x48 16683818496 labels 16682494200 with9 0 calls 0 prefixes 0
+progress 21 0 10223616 total 10223616 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 34675 zero_x48 17012675856 labels 17011351560 with9 0 calls 0 prefixes 0
+progress 21 0 10485760 total 10485760 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 34721 zero_x48 17561757264 labels 17560432968 with9 0 calls 0 prefixes 0
+progress 21 0 10747904 total 10747904 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 34797 zero_x48 17695298928 labels 17693974632 with9 0 calls 0 prefixes 0
+progress 21 0 11010048 total 11010048 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35030 zero_x48 17952746976 labels 17951422680 with9 0 calls 0 prefixes 0
+progress 21 0 11272192 total 11272192 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35142 zero_x48 18351212544 labels 18349888248 with9 0 calls 0 prefixes 0
+progress 21 0 11534336 total 11534336 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35188 zero_x48 18556300848 labels 18554976552 with9 0 calls 0 prefixes 0
+progress 21 0 11796480 total 11796480 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35280 zero_x48 18681936144 labels 18680611848 with9 0 calls 0 prefixes 0
+progress 21 0 12058624 total 12058624 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35296 zero_x48 19418040624 labels 19416716328 with9 0 calls 0 prefixes 0
+progress 21 0 12320768 total 12320768 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35754 zero_x48 19454177424 labels 19452853128 with9 0 calls 0 prefixes 0
+progress 21 0 12582912 total 12582912 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35877 zero_x48 19527582864 labels 19526258568 with9 0 calls 0 prefixes 0
+progress 21 0 12845056 total 12845056 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35964 zero_x48 20357006064 labels 20355610296 with9 0 calls 0 prefixes 0
+progress 21 0 13107200 total 13107200 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 35973 zero_x48 21745346880 labels 21743690208 with9 0 calls 0 prefixes 0
+progress 21 0 13369344 total 13369344 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36005 zero_x48 22549249344 labels 22547395488 with9 0 calls 0 prefixes 0
+progress 21 0 13631488 total 13631488 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36035 zero_x48 23117829216 labels 23115975360 with9 0 calls 0 prefixes 0
+progress 21 0 13893632 total 13893632 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36050 zero_x48 23749528512 labels 23747674656 with9 0 calls 0 prefixes 0
+progress 21 0 14155776 total 14155776 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36115 zero_x48 24034486320 labels 24032632464 with9 0 calls 0 prefixes 0
+progress 21 0 14417920 total 14417920 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36148 zero_x48 24472848240 labels 24470994384 with9 0 calls 0 prefixes 0
+progress 21 0 14680064 total 14680064 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36158 zero_x48 25218904656 labels 25217050800 with9 0 calls 0 prefixes 0
+progress 21 0 14942208 total 14942208 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36207 zero_x48 25498586208 labels 25496732352 with9 0 calls 0 prefixes 0
+progress 21 0 15204352 total 15204352 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36218 zero_x48 26241807216 labels 26239953360 with9 0 calls 0 prefixes 0
+progress 21 0 15466496 total 15466496 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36242 zero_x48 26637394656 labels 26635540800 with9 0 calls 0 prefixes 0
+progress 21 0 15728640 total 15728640 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36252 zero_x48 27367138944 labels 27365285088 with9 0 calls 0 prefixes 0
+progress 21 0 15990784 total 15990784 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36313 zero_x48 27711463152 labels 27709609296 with9 0 calls 0 prefixes 0
+progress 21 0 16252928 total 16252928 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36327 zero_x48 28325104752 labels 28323250896 with9 0 calls 0 prefixes 0
+progress 21 0 16515072 total 16515072 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36339 zero_x48 29143659552 labels 29141805696 with9 0 calls 0 prefixes 0
+progress 21 0 16777216 total 16777216 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36353 zero_x48 30185167872 labels 30183314016 with9 0 calls 0 prefixes 0
+progress 21 0 17039360 total 17039360 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36376 zero_x48 31027687440 labels 31025833584 with9 0 calls 0 prefixes 0
+progress 21 0 17301504 total 17301504 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36456 zero_x48 31094618736 labels 31092764880 with9 0 calls 0 prefixes 0
+progress 21 0 17563648 total 17563648 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36490 zero_x48 31197220272 labels 31195366416 with9 0 calls 0 prefixes 0
+progress 21 0 17825792 total 17825792 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36611 zero_x48 31202409888 labels 31200554688 with9 0 calls 0 prefixes 0
+progress 21 0 18087936 total 18087936 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 36950 zero_x48 31215862272 labels 31214007072 with9 0 calls 0 prefixes 0
+progress 21 0 18350080 total 18350080 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 37079 zero_x48 31228904496 labels 31227049296 with9 0 calls 0 prefixes 0
+progress 21 0 18612224 total 18612224 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 37174 zero_x48 31241901552 labels 31240046352 with9 0 calls 0 prefixes 0
+progress 21 0 18874368 total 18874368 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 37323 zero_x48 31265330208 labels 31263473184 with9 0 calls 0 prefixes 0
+progress 21 0 19136512 total 19136512 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 37427 zero_x48 31279383312 labels 31277523792 with9 0 calls 0 prefixes 0
+progress 21 0 19398656 total 19398656 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 37478 zero_x48 31308125280 labels 31306265760 with9 0 calls 0 prefixes 0
+progress 21 0 19660800 total 19660800 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 37636 zero_x48 31331592480 labels 31329732960 with9 0 calls 0 prefixes 0
+progress 21 0 19922944 total 19922944 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 37655 zero_x48 31366691808 labels 31364832288 with9 0 calls 0 prefixes 0
+progress 21 0 20185088 total 20185088 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 38390 zero_x48 31423254528 labels 31421395008 with9 0 calls 0 prefixes 0
+progress 21 0 20447232 total 20447232 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 38565 zero_x48 31502707872 labels 31500848352 with9 0 calls 0 prefixes 0
+progress 21 0 20709376 total 20709376 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 38577 zero_x48 31540637904 labels 31538777040 with9 0 calls 0 prefixes 0
+progress 21 0 20971520 total 20971520 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 38687 zero_x48 31562546064 labels 31560685032 with9 0 calls 0 prefixes 0
+progress 21 0 21233664 total 21233664 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 38736 zero_x48 31589322144 labels 31587459336 with9 0 calls 0 prefixes 0
+progress 21 0 21495808 total 21495808 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39119 zero_x48 31645623408 labels 31643742912 with9 0 calls 0 prefixes 0
+progress 21 0 21757952 total 21757952 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39151 zero_x48 31674775104 labels 31672887648 with9 0 calls 0 prefixes 0
+progress 21 0 22020096 total 22020096 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39166 zero_x48 31709233920 labels 31707342240 with9 0 calls 0 prefixes 0
+progress 21 0 22282240 total 22282240 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39176 zero_x48 31743264144 labels 31741372464 with9 0 calls 0 prefixes 0
+progress 21 0 22544384 total 22544384 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39480 zero_x48 31792388064 labels 31790496384 with9 0 calls 0 prefixes 0
+progress 21 0 22806528 total 22806528 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39499 zero_x48 31875902160 labels 31874010480 with9 0 calls 0 prefixes 0
+progress 21 0 23068672 total 23068672 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39504 zero_x48 31947922032 labels 31946026992 with9 0 calls 0 prefixes 0
+progress 21 0 23330816 total 23330816 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39600 zero_x48 32007585552 labels 32005686336 with9 0 calls 0 prefixes 0
+progress 21 0 23592960 total 23592960 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39608 zero_x48 32121965424 labels 32120066208 with9 0 calls 0 prefixes 0
+progress 21 0 23855104 total 23855104 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 39613 zero_x48 32234006976 labels 32232095976 with9 0 calls 0 prefixes 0
+progress 21 0 24117248 total 24117248 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 40138 zero_x48 32377503312 labels 32375575800 with9 0 calls 0 prefixes 0
+progress 21 0 24379392 total 24379392 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 40215 zero_x48 32592014304 labels 32590071144 with9 0 calls 0 prefixes 0
+progress 21 0 24457764 total 24457764 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 40215 zero_x48 32704400256 labels 32702446344 with9 0 calls 0 prefixes 0
+best_lower 0x1.f6a2286e323bcp-1
+completed 21 0 24457764 total 24457764 independent 0 rootopen 0 pending 0 low 0 high 0 fail 0 peaks 40215 zero_x48 32704400256 labels 32702446344 with9 0 calls 0 prefixes 0

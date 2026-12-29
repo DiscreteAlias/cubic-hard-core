@@ -1,0 +1,11 @@
+census irrespective of score [('forced', 3072), ('illegal', 2048), ('legal', 10240), ('proposed', 12288), ('unforced', 7168)] parents 5313 child classes 128
+parent degrees [(1, 4508), (2, 399), (3, 84), (4, 182), (5, 56), (6, 42), (7, 14), (9, 28)]
+old source table 3d2a69af1620fc2946ccbf5ec3fe04de25a1a3e46bdde48812b51ff30a91569e
+type 31 parents 759 meet screen 368 high 1
+type 47 parents 3036 meet screen 430 high 0
+type 48 parents 1518 meet screen 54 high 0
+all evaluated 5313 parents 255024 labels old addressed 128
+high 1 labels 48 old reached 5 escape and arrival [('B', 1), ('any', 1), ('possible to previous', 1), ('strict to previous', 1)]
+arc counts [('high improve', 5), ('improve', 7168)]
+peak 31 0.9711941580982208 0.9712026316909790 ((-1, -1, -1), 2, ((0, 0, 3), (0, 1, 1), (0, 3, 0)), ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 0), (1, 0, 1), (1, 0, 2), (2, 0, 1)))
+PASS first-shell preimages 32

@@ -1,0 +1,6 @@
+rows [(('A', 1), 1), (('T1', 1), 1), (('free', 1), 2), (('gate', -1), 34), (('gate', 1), 11)]
+largest number of other pins for a projected gate 50
+inverse norm below 1000000 and defect below 1/2
+positive terms 341 cyclic coefficients 120 coefficient residual below 1e-30
+cubic monomials 220 maximum ratio below 998409344120371 / 10^15
+PASS projected family bound strictly below 0.99841

@@ -1,0 +1,8 @@
+# Evidence digests cover the original byte streams.
+* -text
+*.xz binary
+*.pdf binary
+*.idx binary
+checks/**/*.log linguist-generated=true
+checks/**/*.txt linguist-generated=true
+tables/** linguist-generated=true

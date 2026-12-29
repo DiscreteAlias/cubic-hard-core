@@ -1,0 +1,55 @@
+layout 1 4072750 8145500 patterns 45073 products 293643424 seconds 0.619772
+step 0 states 94454 cols 45073
+step 1 states 106690 cols 27366
+step 2 states 116041 cols 15466
+step 3 states 132486 cols 9238
+step 4 states 154648 cols 5285
+step 5 states 180482 cols 2912
+step 6 states 198539 cols 1560
+step 7 states 219804 cols 842
+step 8 states 252099 cols 503
+step 9 states 298115 cols 273
+step 10 states 318945 cols 247
+step 11 states 329083 cols 212
+step 27 states 70768 cols 127
+step 45 states 46184 cols 127
+step 70 states 16352 cols 1
+step 85 states 8241 cols 1
+suffix work 704023327 largest 0.373227 GB at 6.61906
+front 11 nodes 508734 GB 0.444556
+front 10 nodes 657747 GB 0.469924
+front 9 nodes 758240 GB 0.458868
+front 8 nodes 788968 GB 0.462266
+front 7 nodes 808385 GB 0.449106
+front 6 nodes 907165 GB 0.489688
+front 5 nodes 1016499 GB 0.531774
+front 4 nodes 1045564 GB 0.522234
+front 3 nodes 1076156 GB 0.516729
+front 2 nodes 1108584 GB 0.514206
+front 1 nodes 1244373 GB 0.55382
+front 0 nodes 1265285 GB 0.529341
+front work 742814003 at 7.27297
+two buffers 1107640848 bytes
+jobs 4072750 products 293643424 seconds 8.08832
+computed halves 0 seconds 11.8522
+field 0 total 14.3072
+computed halves 1 seconds 17.3577
+field 1 total 19.9812
+computed halves 2 seconds 23.4071
+field 2 total 25.7956
+computed halves 3 seconds 28.9705
+field 3 total 31.2912
+computed halves 4 seconds 34.5145
+field 4 total 36.9716
+computed halves 5 seconds 40.1601
+field 5 total 42.3256
+computed halves 6 seconds 46.1165
+field 6 total 48.3223
+computed halves 7 seconds 53.6912
+field 7 total 56.8745
+computed halves 8 seconds 62.1624
+field 8 total 65.2136
+computed halves 37 seconds 70.9592
+field 37 total 74.4916
+max 2690602496253 nonempty 2690602496253
+ready 1 4072750 8145500 time 74.6694

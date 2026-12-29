@@ -1,0 +1,180 @@
+six destinations ((-3, 0, 0), (-2, -1, 0), (-2, 0, 1), (-2, 1, 0), (0, -3, 0), (0, 0, -3))
+six destinations 49/50 classes 0 frames 0 failed 0 uncertain 0
+six destinations 49/50 classes 0 frames 0 failed 0 uncertain 0
+six destinations 97/100 classes 153 frames 310 failed 2 uncertain 0
+six destinations 97/100 classes 123 frames 262 failed 0 uncertain 0
+geometry 20
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 71 frames 142 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 B classes 71 frames 142 no 0 uncertain 0 margin 0.0096500716629028
+trial 97/100 any0 classes 71 frames 142 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 any classes 71 frames 142 no 0 uncertain 0 margin 0.0096500716629028
+geometry 21
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 B classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 any0 classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 any classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+geometry 22
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+trial 97/100 B classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+trial 97/100 any0 classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+trial 97/100 any classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+geometry 23
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 2 frames 8 no 0 uncertain 0 margin 0.0114127002182007
+trial 97/100 B classes 2 frames 8 no 0 uncertain 0 margin 0.0215632520141602
+trial 97/100 any0 classes 2 frames 8 no 0 uncertain 0 margin 0.0114127002182007
+trial 97/100 any classes 2 frames 8 no 0 uncertain 0 margin 0.0215632520141602
+geometry 24
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 5 frames 10 no 0 uncertain 0 margin 0.0028849519314766
+trial 97/100 B classes 5 frames 10 no 0 uncertain 0 margin 0.0145395524325371
+trial 97/100 any0 classes 5 frames 10 no 0 uncertain 0 margin 0.0028849519314766
+trial 97/100 any classes 5 frames 10 no 0 uncertain 0 margin 0.0145395524325371
+geometry 25
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 41 frames 82 no 0 uncertain 0 margin 0.0020452193441391
+trial 97/100 B classes 41 frames 82 no 0 uncertain 0 margin 0.0115185878696442
+trial 97/100 any0 classes 41 frames 82 no 0 uncertain 0 margin 0.0020452193441391
+trial 97/100 any classes 41 frames 82 no 0 uncertain 0 margin 0.0115185878696442
+geometry 26
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 11 frames 26 no 0 uncertain 0 margin 0.0025460101189613
+trial 97/100 B classes 11 frames 26 no 0 uncertain 0 margin 0.0071354485573769
+trial 97/100 any0 classes 11 frames 26 no 0 uncertain 0 margin 0.0065066940608025
+trial 97/100 any classes 11 frames 26 no 0 uncertain 0 margin 0.0104352660002708
+geometry 27
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 1 frames 2 no 0 uncertain 0 margin 0.0118523589792252
+trial 97/100 B classes 1 frames 2 no 0 uncertain 0 margin 0.0223117671432495
+trial 97/100 any0 classes 1 frames 2 no 0 uncertain 0 margin 0.0118523589792252
+trial 97/100 any classes 1 frames 2 no 0 uncertain 0 margin 0.0223117671432495
+geometry 28
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 41 frames 82 no 0 uncertain 0 margin 0.0063725761594772
+trial 97/100 B classes 41 frames 82 no 0 uncertain 0 margin 0.0107554770531654
+trial 97/100 any0 classes 41 frames 82 no 0 uncertain 0 margin 0.0063725761594772
+trial 97/100 any classes 41 frames 82 no 0 uncertain 0 margin 0.0107554770531654
+geometry 29
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 19 frames 38 no 0 uncertain 0 margin 0.0048930920186043
+trial 97/100 B classes 19 frames 38 no 0 uncertain 0 margin 0.0091629154505730
+trial 97/100 any0 classes 19 frames 38 no 0 uncertain 0 margin 0.0048930920186043
+trial 97/100 any classes 19 frames 38 no 0 uncertain 0 margin 0.0091629154505730
+geometry 30
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 1 frames 2 no 0 uncertain 0 margin 0.0112390718879700
+trial 97/100 B classes 1 frames 2 no 0 uncertain 0 margin 0.0141642294349670
+trial 97/100 any0 classes 1 frames 2 no 0 uncertain 0 margin 0.0112390718879700
+trial 97/100 any classes 1 frames 2 no 0 uncertain 0 margin 0.0141642294349670
+geometry 31
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 2 frames 12 no 2 uncertain 0 margin 0.0000000000000000
+strict failure example upper candidate 31 0.973162974020957971 (2323861814645364032, 2, 54, 18014398795218944)
+trial 97/100 B classes 2 frames 12 no 0 uncertain 0 margin 0.0047137341918945
+trial 97/100 any0 classes 2 frames 12 no 0 uncertain 0 margin 0.0081191561641693
+trial 97/100 any classes 2 frames 12 no 0 uncertain 0 margin 0.0081191561641693
+geometry 32
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+geometry 33
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+geometry 34
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+geometry 35
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+all placements
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 F0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 F classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B0clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 276 frames 572 no 2 uncertain 0 margin 0.0000000000000000
+strict failure example upper candidate 31 0.973162974020957971 (2323861814645364032, 2, 54, 18014398795218944)
+trial 97/100 F0 classes 276 frames 572 no 230 uncertain 2 margin 0.0000000000000000
+strict failure example upper candidate 20 0.979807513556003595 (1188954699678093642, 2, 55, 36028797019488256)
+trial 97/100 F classes 276 frames 572 no 221 uncertain 2 margin 0.0000000000000000
+strict failure example upper candidate 20 0.979807513556003595 (1188954699678093642, 2, 55, 36028797019488256)
+trial 97/100 B0clean classes 276 frames 572 no 2 uncertain 0 margin 0.0000000000000000
+strict failure example upper candidate 31 0.973162974020957971 (2323861814645364032, 2, 54, 18014398795218944)
+trial 97/100 any0 classes 276 frames 572 no 0 uncertain 0 margin 0.0010717562856674
+list any0 certified 4 5 possible 4 5 agree True
+prescription any0 ((-2, -1, 0), (-2, 0, -1), (-2, 0, 1), (-2, 1, 0), (0, -2, -1)) 0.000797425908088733
+trial 97/100 B classes 276 frames 572 no 0 uncertain 0 margin 0.0047137341918945
+list B certified 10 5 possible 10 5 agree True
+prescription B ((-3, 0, 0), (-2, 1, 0), (-1, -1, 1), (0, -3, 0), (0, 0, -3)) 0.000667487782478382
+trial 97/100 clean classes 276 frames 572 no 0 uncertain 0 margin 0.0044305078210831
+list clean certified 16 5 possible 16 5 agree True
+prescription clean ((-3, 0, 0), (-2, 1, 0), (-1, -1, -1), (-1, -1, 1), (0, -3, 0)) 0.000821796757221271
+trial 97/100 any classes 276 frames 572 no 0 uncertain 0 margin 0.0059964857521057
+list any certified 16 5 possible 16 5 agree True
+prescription any ((-3, 0, 0), (-2, 1, 0), (-1, -1, -1), (-1, -1, 1), (0, -3, 0)) 0.000821796757221271
+PASS normalized moves through 35

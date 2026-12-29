@@ -1,0 +1,12 @@
+domain 7 screened 724 sources [('forced', 20), ('new', 567), ('replace', 137)] exact cases 2
+PASS independent integer cross-check 7 classes 2 branch totals 40 controls 10
+candidate 0 replace 48 0.978722344456794159431981353172014178 0.978722344456794159431981353172014179
+candidate 1 new 24 0.977987451624735035059491927349311607 0.977987451624735035059491927349311608
+full maximum 0.978722344456794159431981353172014178 0.978722344456794159431981353172014179 classes 1 labels 48
+full winner 0 replace query (-2, -1, 0) root 2 occupied ((0, 3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (0, 1, 0), (0, 2, -1), (1, 0, -1), (1, 2, 0), (2, 0, -1), (2, 0, 1))
+full discarded upper below 0.978716532489776636084
+new maximum 0.977987451624735035059491927349311607 0.977987451624735035059491927349311608 classes 1 labels 24
+new winner 1 new query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 1, 1), (0, 3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 0), (1, 0, 2), (1, 2, 0))
+new discarded upper below 0.977983723184585596045
+above .99 0 labels 0 by status []
+PASS exact extrema 7

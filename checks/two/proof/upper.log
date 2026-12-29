@@ -1,0 +1,15 @@
+domain 2 above 0.98 111 2 labels 96
+domain 2 above 0.98 210 0 labels 0
+domain 2 above 0.98 replace 0 labels 0
+domain 2 above 0.98 spread 0 labels 0
+domain 2 above 0.98 new 2 labels 96
+domain 2 above 0.98 all 2 labels 96
+PASS full threshold census 2
+boundary 3 0.980004363035436091221689373438966713 0.980004363035436091221689373438966714 labels 48 above True
+domain 3 above 0.98 111 104 labels 4848
+domain 3 above 0.98 210 96 labels 4128
+domain 3 above 0.98 replace 28 labels 1104
+domain 3 above 0.98 spread 0 labels 0
+domain 3 above 0.98 new 172 labels 7872
+domain 3 above 0.98 all 200 labels 8976
+PASS full threshold census 3

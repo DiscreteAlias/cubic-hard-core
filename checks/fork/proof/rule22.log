@@ -1,0 +1,64 @@
+six destinations ((-3, 0, 0), (-2, -1, 0), (-2, 0, 1), (-2, 1, 0), (0, -3, 0), (0, 0, -3))
+six destinations 49/50 classes 0 frames 0 failed 0 uncertain 0
+six destinations 49/50 classes 0 frames 0 failed 0 uncertain 0
+six destinations 97/100 classes 153 frames 310 failed 2 uncertain 0
+six destinations 97/100 classes 0 frames 0 failed 0 uncertain 0
+geometry 20
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 71 frames 142 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 B classes 71 frames 142 no 0 uncertain 0 margin 0.0096500716629028
+trial 97/100 any0 classes 71 frames 142 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 any classes 71 frames 142 no 0 uncertain 0 margin 0.0096500716629028
+geometry 21
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 B classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 any0 classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 any classes 65 frames 134 no 0 uncertain 0 margin 0.0059964857521057
+geometry 22
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+trial 97/100 B classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+trial 97/100 any0 classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+trial 97/100 any classes 17 frames 34 no 0 uncertain 0 margin 0.0076276748898029
+all placements
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 F0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 F classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B0clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 97/100 B0 classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+list B0 certified 12 5 possible 13 5 agree False
+prescription B0 ((-2, -1, 0), (-2, 0, -1), (-2, 0, 1), (-2, 1, 0), (-1, -2, 0)) 0.000797425908088733
+trial 97/100 F0 classes 153 frames 310 no 145 uncertain 0 margin 0.0000000000000000
+strict failure example upper candidate 20 0.979807513556003595 (1188954699678093642, 2, 55, 36028797019488256)
+trial 97/100 F classes 153 frames 310 no 141 uncertain 0 margin 0.0000000000000000
+strict failure example upper candidate 20 0.979807513556003595 (1188954699678093642, 2, 55, 36028797019488256)
+trial 97/100 B0clean classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+list B0clean certified 12 5 possible 13 5 agree False
+prescription B0clean ((-2, -1, 0), (-2, 0, -1), (-2, 0, 1), (-2, 1, 0), (-1, -2, 0)) 0.000797425908088733
+trial 97/100 any0 classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+list any0 certified 12 5 possible 13 5 agree False
+prescription any0 ((-2, -1, 0), (-2, 0, -1), (-2, 0, 1), (-2, 1, 0), (-1, -2, 0)) 0.000797425908088733
+trial 97/100 B classes 153 frames 310 no 0 uncertain 0 margin 0.0059964857521057
+list B certified 49 5 possible 51 5 agree False
+prescription B ((-3, 0, 0), (-2, 1, 0), (-1, -1, -1), (-1, -1, 1), (0, -3, 0)) 0.000821796757221271
+trial 97/100 clean classes 153 frames 310 no 0 uncertain 0 margin 0.0044305078210831
+list clean certified 49 5 possible 51 5 agree False
+prescription clean ((-3, 0, 0), (-2, 1, 0), (-1, -1, -1), (-1, -1, 1), (0, -3, 0)) 0.000821796757221271
+trial 97/100 any classes 153 frames 310 no 0 uncertain 0 margin 0.0059964857521057
+list any certified 49 5 possible 51 5 agree False
+prescription any ((-3, 0, 0), (-2, 1, 0), (-1, -1, -1), (-1, -1, 1), (0, -3, 0)) 0.000821796757221271
+PASS normalized moves through 22

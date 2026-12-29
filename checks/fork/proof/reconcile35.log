@@ -1,0 +1,20 @@
+domain 20 supports 24487100 independent 0 blocks 94 separated 544813469 labels 26131876920 retained supports 110849
+domain 21 supports 24457764 independent 0 blocks 94 separated 681341672 labels 32702446344 retained supports 40215
+domain 22 supports 12262196 independent 0 blocks 47 separated 292217919 labels 14007855888 retained supports 6289
+domain 23 supports 24487100 independent 0 blocks 94 separated 451739317 labels 21671299056 retained supports 146463
+domain 24 supports 6134116 independent 0 blocks 24 separated 116572622 labels 5587042050 retained supports 9672
+domain 25 supports 24487100 independent 0 blocks 94 separated 539251544 labels 25863940344 retained supports 76789
+domain 26 supports 24457764 independent 0 blocks 94 separated 436170352 labels 20932940472 retained supports 23673
+domain 27 supports 24487100 independent 0 blocks 94 separated 499848278 labels 23978180016 retained supports 3830
+domain 28 supports 48903492 independent 0 blocks 187 separated 1013647693 labels 48655089264 retained supports 84574
+domain 29 supports 24487100 independent 0 blocks 94 separated 512168742 labels 24567499344 retained supports 12782
+domain 30 supports 24487100 independent 0 blocks 94 separated 529545649 labels 25400712792 retained supports 7830
+domain 31 supports 48903492 independent 0 blocks 187 separated 1116091651 labels 53572399248 retained supports 49178
+domain 32 supports 24487100 independent 0 blocks 94 separated 567056464 labels 27199013328 retained supports 5478
+domain 33 supports 48903492 independent 0 blocks 187 separated 993029255 labels 47665404240 retained supports 2288
+domain 34 supports 48903492 independent 0 blocks 187 separated 1134193786 labels 54441301728 retained supports 1236
+domain 35 supports 24487100 independent 0 blocks 94 separated 565871671 labels 27142358928 retained supports 0
+supports 458822608 independent 0 separated 9993560084 labels 479519359962 retained supports 581146
+classes supports 458822608 residual_supports 458816086 full 6388809129740 prior_or_forced 5390299380644 further_zero 2579395981 independent 0 isolation 7630698723 gain 988299654392 covered 123445809464848 remaining 20457513887357 of 143903323352205 percent 85.78384889882841342439422785
+labels supports 22006571400 residual_supports 22006258872 full 306628277010246 prior_or_forced 258705346070376 further_zero 123771734796 independent 0 isolation 366208192296 gain 47432951012778 covered 5924681808154450 remaining 981829100446282 of 6906510908600732 percent 85.78400709939366707609448745
+PASS trace and disjoint coverage through 35

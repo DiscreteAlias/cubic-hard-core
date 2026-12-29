@@ -1,0 +1,7 @@
+replace0 0 64000 1b0759991a726f1aa850f56ae040a82a7625119d4c3834ed37f4f665c4ccfe1a
+direct total 64000 independent 29206 rootopen 14682 pending 0 low 0 high 0 fail 0 peaks 0 zero_x48 90588288 labels 88330896 with9 0 calls 0 prefixes 0
+replace1 64000 64000 5d8ebaca4a4cc4ed5c46e2f8cbf1861c1d4e07957b78e729134942bb0e10609f
+direct total 64000 independent 30387 rootopen 15335 pending 0 low 0 high 0 fail 0 peaks 0 zero_x48 137671920 labels 132780528 with9 0 calls 0 prefixes 0
+replace2 128000 52263 a765ea78d7b5ec6a410fb1a9cca8646e2d08c6434fc521c5d277dece5460b25f
+direct total 52263 independent 24672 rootopen 12863 pending 0 low 0 high 0 fail 0 peaks 0 zero_x48 70828464 labels 67842528 with9 0 calls 0 prefixes 0
+complete replace Counter({'zero_x48': 299088672, 'labels': 288953952, 'total': 180263, 'independent': 84265, 'rootopen': 42880, 'pending': 0, 'low': 0, 'high': 0, 'fail': 0, 'peaks': 0, 'with9': 0, 'calls': 0, 'prefixes': 0})

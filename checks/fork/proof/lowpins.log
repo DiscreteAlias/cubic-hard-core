@@ -1,0 +1,6 @@
+(2, 1, 1) direction count 24 one direction [('collision0', 1), ('collision1', 253), ('collision2', 31503), ('determined', 4), ('legal0', 1), ('legal1', 253), ('legal2', 31507)]
+(2, 2, 0) direction count 12 one direction [('collision0', 1), ('collision1', 254), ('collision2', 31753), ('legal0', 1), ('legal1', 254), ('legal2', 31753)]
+(3, 1, 0) direction count 24 one direction [('collision0', 1), ('collision1', 254), ('collision2', 31753), ('legal0', 1), ('legal1', 254), ('legal2', 31753)]
+(4, 0, 0) direction count 6 one direction [('collision0', 1), ('collision1', 255), ('collision2', 32000), ('legal0', 1), ('legal1', 255), ('legal2', 32000)]
+all orientations legal 2108088 identified 96 with explicit collisions 2107992
+PASS every assignment up to two other pins anywhere on B4

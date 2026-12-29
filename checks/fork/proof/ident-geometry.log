@@ -1,0 +1,11 @@
+0 query (2, 1, 1) occupied ((0, 1, 2), (0, 2, 1)) private (1, 1, 1) labels 24 pins 2
+1 query (2, 1, 1) occupied ((0, 1, 2), (1, 2, 0)) private (1, 1, 1) labels 48 pins 2
+2 query (2, 1, 1) occupied ((1, 0, 2), (1, 2, 0)) private (1, 1, 1) labels 24 pins 2
+3 query (3, 1, 0) occupied ((1, 1, -1), (1, 1, 1), (1, 2, 0)) private (2, 1, 0) labels 24 pins 3
+4 query (3, 1, 0) occupied ((1, 1, -1), (1, 2, 0), (2, 0, 1)) private (2, 1, 0) labels 48 pins 3
+5 query (3, 1, 0) occupied ((1, 2, 0), (2, 0, -1), (2, 0, 1)) private (2, 1, 0) labels 24 pins 3
+6 query (2, 2, 0) occupied ((0, 2, -1), (0, 2, 1), (0, 3, 0)) private (1, 2, 0) labels 24 pins 3
+7 query (2, 2, 0) occupied ((0, 2, -1), (0, 3, 0), (1, 1, 1)) private (1, 2, 0) labels 48 pins 3
+8 query (2, 2, 0) occupied ((0, 3, 0), (1, 1, -1), (1, 1, 1)) private (1, 2, 0) labels 24 pins 3
+9 query (4, 0, 0) occupied ((2, -1, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0)) private (3, 0, 0) labels 6 pins 4
+PASS minimum identifying sets 10 labels 294

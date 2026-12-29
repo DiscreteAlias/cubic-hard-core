@@ -1,0 +1,45 @@
+top jobs 23809 patterns 667 products 120728960
+step 0 states 94454 cols 667
+step 1 states 106690 cols 423
+step 2 states 116041 cols 371
+step 3 states 132486 cols 277
+step 4 states 154648 cols 172
+step 5 states 180482 cols 118
+step 6 states 198539 cols 92
+step 7 states 219804 cols 75
+step 8 states 252099 cols 50
+step 9 states 298115 cols 34
+step 10 states 318945 cols 34
+step 11 states 329083 cols 34
+step 27 states 70768 cols 34
+step 45 states 46184 cols 34
+step 70 states 16352 cols 1
+step 85 states 8241 cols 1
+suffix work 191144431 largest 0.0999189 GB at 5.94443
+front 11 nodes 329083 GB 0.0895106
+front 10 nodes 318945 GB 0.086753
+front 9 nodes 298115 GB 0.0810873
+front 8 nodes 315889 GB 0.076736
+front 7 nodes 335591 GB 0.0738753
+front 6 nodes 379740 GB 0.0717912
+front 5 nodes 425010 GB 0.0723114
+front 4 nodes 433676 GB 0.0690836
+front 3 nodes 446785 GB 0.0669968
+front 2 nodes 467252 GB 0.0632681
+front 1 nodes 515443 GB 0.0606557
+front 0 nodes 528189 GB 0.0535669
+front work 108204505 at 6.10834
+two buffers 199837856 bytes
+planned 6.11803
+field 0 total 7.86858
+field 1 total 9.2523
+field 2 total 10.8443
+field 3 total 12.2164
+field 4 total 13.5568
+field 5 total 15.0964
+field 6 total 16.5123
+field 7 total 17.8415
+field 8 total 19.3389
+field 37 total 20.4443
+max 1069788681056481 nonempty 1069788681056481
+PASS top 23808

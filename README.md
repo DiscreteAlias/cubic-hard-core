@@ -1,0 +1,62 @@
+# The cubic hard-core model at unit activity
+
+**Lunars Research** · Finite comparisons, outward moves and obstructions to extending a boundary law
+
+How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.
+
+[Seven-page overview](docs/outward-moves.pdf) · [Proof of the identification theorem](checks/fork/IDENTIFICATION.md) · [Numerical results](checks/fork/RESULT.md) · [Verification guide](VERIFICATION.md) · [Coverage record](docs/coverage.md)
+
+## A three-pin obstruction
+
+Write $B_r$ for the ball of graph radius $r$ about the origin, and $L_r$ for its last shell. For a probability law $P$, signed measure $D$ and event $E$ fixing some spins, put $S(E)=D(E)/P(E)$. For a query $q$ with both branches possible, test
+
+$$
+0\le R_q(E)=(-1)^{\|q\|_1}\big[S(E,q=1)-S(E,q=0)\big]\le 1.
+$$
+
+At the [fixed rational pair](checks/fork/candidate/weights.txt), the unpinned root response is one. Occupy $(0,3,0)$ and $(1,1,\pm1)$, leaving the root free. For $x=(1,2,0)$ these pins block all neighbors except $q=(2,2,0)$. A unit-activity flip at $x$ gives equal masses to $(x,q)=(0,0)$ and $(1,0)$, for each of the two measures. Thus the inner data determine both branches at $q$. The resulting response is **1.123450933261…**.
+
+[The proof and minimality check](checks/fork/IDENTIFICATION.md) show that three other pins are necessary to force an individual fourth-shell violation in this sense at this pair. The general theorem also gives a sharp count for *identifying* a query, whether or not it violates the test. For $d,r\ge 2$, with $s(q)$ the number of nonzero coordinates of $q\in L_{r+1}$, this count is
+
+$$
+k(q)=2d-1-\min\{s(q),r\}.
+$$
+
+The identification theorem allows arbitrary weights on the next shell and assumes local hard-core flip identities inside the ball.
+
+## What can a change of exterior repair?
+
+These bounds use different assumptions. Each rules out a root response of one under its own list of comparisons. The links give the normalization, required extensions, branch conditions and rational certificates.
+
+| Positive law | Signed direction | Required tests | Upper bound on root response |
+|---|---|---|---:|
+| [Any mixture of the ten active fields](checks/separation/README.md) | Any real combination of those ten | 49 | $<0.99841$ |
+| [Fixed reference law](checks/wide/README.md) | Centered direction in the span of all 51 fields | 50 | $<0.899029$ |
+| [Each of 102 branch masses within 0.3% of its reference value](checks/wide/README.md) | Same centered span | 50 and stipulated successive pin tests | $<0.994126$ |
+
+The last row allows positive laws outside the field family. Its tolerance applies individually to branch probabilities.
+
+## Inside the radius-three ball
+
+A profile $(a,b,c)$ gives the number of nonroot sites in shells one, two and three. A nonroot query uses one of the eleven sites. Pin the other ten and leave the origin free, vacant or occupied. A root query fixes all eleven sites. Classes identify signed coordinate permutations, including reflections. The following three profiles satisfy $0\le R<1$ throughout at the fixed pair.
+
+| Profile | Support orbits | Legal comparison classes | Maximum $R$ (truncated) |
+|---|---:|---:|---:|
+| [(0, 2, 9)](checks/second/RESULT.md) | 519,936,740 | 10,579,162,281,030 | 0.9947673911… |
+| [(2, 1, 8)](checks/trident/RESULT.md) | 275,352,044 | 4,813,955,358,411 | 0.9879922316… |
+| [(1, 2, 8)](checks/fork/RESULT.md) | 935,906,112 | 14,550,081,196,229 | 0.9910845021… |
+
+**Outward moves.** In $(1,2,8)$ there are 281 classes above $0.97$ with no vacancy forced by a fixed occupation. Every one can strictly increase its response by moving one inner pin out, then the other two together, keeping the query and original outer pins fixed. Each increase can exceed $0.001$. [Explicit examples](checks/fork/RESULT.md) show why some steps must move two pins and why a new occupied site can be necessary.
+
+**Limits.** The [cumulative record](docs/coverage.md) credits 126,210,747,426,541 of 143,903,323,352,205 tenth-layer classes, including earlier calculations. It leaves 17,692,575,925,664 open. A separate [eleven-additional-pin example](checks/fork/proof/next7.log) has negative response with the root occupied. These finite results leave general exteriors and strong spatial mixing on $\mathbb Z^3$ at $\lambda=1$ open.
+
+## Verify locally
+
+On Linux with Python 3.11 or newer, Bash and GNU core utilities, run from the repository root.
+
+~~~sh
+python3 verify.py quick
+python3 verify.py all
+~~~
+
+`quick` checks restored file digests, gate identification, the ten-field and 51-field certificates and two standalone arithmetic checks. `all` also checks the recorded scans for all three profiles. Neither command repeats the exhaustive searches. For fresh C++ counts, resource requirements and full sweeps, see [VERIFICATION.md](VERIFICATION.md).

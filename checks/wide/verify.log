@@ -1,0 +1,15 @@
+PASS 153 exact integers from two transfers
+tests 50 gates 49 max other pins 51
+rank 50, norm residual below 10^-45
+exact identity, coefficient vector error in 1-norm below 10^-40
+positive sum at most 0.8990285716196052602994648 absolute sum at most 68.82133117256955956600
+fixed branch masses, root strictly below 0.899028571619605260299465
+tests 50 gates 49 max other pins 52
+rank 50, norm residual below 10^-45
+exact identity, coefficient vector error in 1-norm below 10^-40
+positive sum at most 0.9058487313357460929798785 absolute sum at most 1.25362061318903905567
+score envelope, weighted sum strictly below 13.7627569106863314608843
+relative changes at most 3/1000 root strictly below 0.994125194577604132421388
+relative radius 0 defect above 0.09415126866425390702 distance lower bound 0.04177778110177246356
+relative radius 3/1000 defect above 0.00585718100612867997 distance lower bound 0.00259900933273783722
+PASS both obstructions with the full 51-dimensional dictionary

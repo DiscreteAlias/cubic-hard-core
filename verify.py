@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Restore the evidence in a clean directory, verify it and run selected checks."""
+import argparse
+import hashlib
+import lzma
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parent
+GATES = ("gates.sh", "separation/check.sh", "wide/check.sh")
+PROFILES = ("even.sh", "trident.sh", "fork.sh")
+
+
+def check_coverage(dest):
+    """Check disjoint arithmetic in both coordinate systems from the mixed pair on."""
+    records = (
+        "pair/proof/reconcile.log",
+        "second/proof/reconcile.log",
+        "trident/proof/reconcile21.log",
+        "fork/proof/reconcile51.log",
+    )
+    totals = {"classes": 143_903_323_352_205, "labels": 6_906_510_908_600_732}
+    previous = {"classes": 113_174_403_168_359, "labels": 5_431_696_788_928_162}
+    for record in records:
+        lines = (dest / record).read_text(encoding="utf-8").splitlines()
+        for unit, total in totals.items():
+            row, = [line for line in lines if line.startswith(unit + " ")]
+            words = row.split()[1:]
+            data = {k: int(v) for k, v in zip(words[::2], words[1::2], strict=True)
+                    if k != "percent"}
+            isolated = data.get("isolation", 0) + data.get("further_isolated", 0)
+            gain = data["full"] - data["prior_or_forced"] - data["further_zero"] - isolated
+            assert gain == data["gain"], (record, unit, "gain")
+            assert previous[unit] + gain == data["covered"], (record, unit, "covered")
+            assert data["covered"] + data["remaining"] == data["of"] == total
+            previous[unit] = data["covered"]
+    assert previous == {"classes": 126_210_747_426_541, "labels": 6_057_388_467_432_166}
+    print("PASS consecutive coverage totals for classes and labelled comparisons", flush=True)
+
+
+def restore(dest):
+    """Use only checked-in relative paths. Never merge with an existing directory."""
+    shutil.copytree(ROOT / "checks", dest)
+    for source in sorted((ROOT / "tables").rglob("*.xz")):
+        target = dest / source.relative_to(ROOT / "tables").with_suffix("")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with lzma.open(source, "rb") as reader, target.open("xb") as writer:
+            shutil.copyfileobj(reader, writer)
+    expected = {}
+    for line in (dest / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
+        digest, name = line.split("  ", 1)
+        if name in expected:
+            raise ValueError(f"duplicate manifest entry for {name}")
+        expected[name] = digest
+    actual = {
+        p.relative_to(dest).as_posix()
+        for p in dest.rglob("*") if p.is_file() and p != dest / "SHA256SUMS"
+    }
+    if set(expected) != actual:
+        raise ValueError(f"unexpected or missing files: {sorted(actual ^ set(expected))}")
+    for name, digest in expected.items():
+        with (dest / name).open("rb") as stream:
+            if hashlib.file_digest(stream, "sha256").hexdigest() != digest:
+                raise ValueError(f"SHA-256 mismatch for {name}")
+    print(f"PASS {len(actual)} checksums in the restored tree", flush=True)
+    check_coverage(dest)
+
+
+def run(mode, dest):
+    env = dict(os.environ, LC_ALL="C", PYTHONDONTWRITEBYTECODE="1")
+    for key in ("PYTHONOPTIMIZE", "PYTHONPATH", "WORK", "CHECK4", "SAVE_BLOCK", "MIXED_RAM"):
+        env.pop(key, None)
+
+    def check(*args):
+        print("+", *args, flush=True)
+        subprocess.run(args, cwd=dest, env=env, check=True)
+
+    if mode in ("quick", "all", "recount"):
+        for script in GATES:
+            check("bash", script, *(["recount"] if mode == "recount" else []))
+    if mode in ("quick", "recount"):
+        for example in sorted(dest.glob("Lunars-Cubic-*-Arithmetic.py")):
+            check(sys.executable, "-B", example.name)
+    if mode in ("profiles", "all"):
+        for script in PROFILES:
+            check("bash", script, "short")
+    print(f"PASS {mode}", flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", nargs="?", default="quick",
+                        choices=["quick", "profiles", "all", "recount", "extract"])
+    parser.add_argument("destination", nargs="?", type=Path, help="new directory for extract")
+    args = parser.parse_args()
+    if sys.version_info < (3, 11) or not __debug__:
+        parser.error("use Python 3.11 or later with assertions enabled")
+    if args.mode == "extract":
+        if args.destination is None or args.destination.exists():
+            parser.error("extract requires a new destination path")
+        dest = args.destination.resolve()
+        if any(dest.is_relative_to(ROOT / name) for name in ("checks", "tables")):
+            parser.error("choose a destination outside checks/ and tables/")
+        restore(dest)
+        print("Ready:", dest)
+    elif args.destination is not None:
+        parser.error("a destination is only valid with extract")
+    else:
+        with tempfile.TemporaryDirectory(prefix="cubic-hard-core-") as tmp:
+            dest = Path(tmp) / "checks"
+            restore(dest)
+            run(args.mode, dest)
+
+
+if __name__ == "__main__":
+    main()

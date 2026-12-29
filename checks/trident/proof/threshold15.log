@@ -1,0 +1,22 @@
+size 15 98 117 5232
+size 15 clean98 0 0
+size 15 new98 0 0
+size 15 ray 0 0
+size 15 cleanray 0 0
+size 15 outside 0 0
+size 15 97 76 3528
+size 15 new97 76 3528
+size 15 blocked97 0 0
+size 15 blocked98 0 0
+size 15 noProvenVacancy97 0 0
+size 15 noProvenVacancy98 0 0
+size 15 noProvenClean97 0 0
+size 15 noProvenClean98 0 0
+size 15 noProvenF97 0 0
+size 15 noProvenF98 0 0
+size 15 noProvenB97 0 0
+size 15 noProvenB98 0 0
+shapes 15 97 [((2, (1, 1, 1), 0, 0, 1, 0), 47), ((2, (1, 1, 1), 0, 0, 2, 0), 11), ((2, (2, 1, 0), 0, 0, 1, 0), 13), ((2, (2, 1, 0), 0, 0, 2, 0), 5)]
+minima 15 97 strict 10 gain 0.008632098835945178 target 0.978736805519580865
+shapes 15 98 []
+PASS thresholds 15

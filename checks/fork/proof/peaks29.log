@@ -1,0 +1,15 @@
+domain 29 screened 15318 sources [('forced', 9235), ('new', 6083)] exact cases 2
+PASS independent integer cross-check 29 classes 2 branch totals 40 controls 10
+candidate 0 forced 48 0.977346418006704037003207541020551122 0.977346418006704037003207541020551123
+candidate 1 new 24 0.974279039493852744976925867384511271 0.974279039493852744976925867384511272
+full maximum 0.977346418006704037003207541020551122 0.977346418006704037003207541020551123 classes 1 labels 48
+full winner 0 forced query (-2, -1, 0) root 2 occupied ((0, -3, 0), (0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (0, -2, 0), (1, 0, 0), (2, -1, 0), (2, 0, -1))
+full discarded upper below 0.977343152067184472998
+new maximum 0.974279039493852744976925867384511271 0.974279039493852744976925867384511272 classes 1 labels 24
+new winner 1 new query (-2, -1, 0) root 2 occupied ((3, 0, 0),) vacant ((-3, 0, 0), (-1, -2, 0), (0, -2, 0), (1, 0, 0), (1, 1, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0))
+new discarded upper below 0.974272708198547388037
+unforced maximum 0.974279039493852744976925867384511271 0.974279039493852744976925867384511272 classes 1 labels 24
+unforced winner 1 new query (-2, -1, 0) root 2 occupied ((3, 0, 0),) vacant ((-3, 0, 0), (-1, -2, 0), (0, -2, 0), (1, 0, 0), (1, 1, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0))
+unforced discarded upper below 0.974272708198547388037
+above .99 0 labels 0 by status []
+PASS exact extrema 29

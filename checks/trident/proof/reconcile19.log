@@ -1,0 +1,14 @@
+domain 10 supports 12247528 independent 0 blocks 47 separated 832619884 labels 39937389708 retained supports 10499
+domain 11 supports 24487100 independent 0 blocks 94 separated 1378775110 labels 66134438328 retained supports 438
+domain 12 supports 24487100 independent 0 blocks 94 separated 2080366599 labels 99786137880 retained supports 819
+domain 13 supports 48903492 independent 0 blocks 187 separated 4454770596 labels 213828988608 retained supports 6138
+domain 14 supports 6134116 independent 0 blocks 24 separated 317405953 labels 15211448736 retained supports 1540
+domain 15 supports 24487100 independent 0 blocks 94 separated 1958347008 labels 93938184888 retained supports 22044
+domain 16 supports 12262196 independent 3480368 blocks 47 separated 671681497 labels 32217524172 retained supports 2711
+domain 17 supports 24457764 independent 6944626 blocks 94 separated 2158577065 labels 103611347352 retained supports 8875
+domain 18 supports 24487100 independent 6950952 blocks 94 separated 2225561811 labels 106756535712 retained supports 2665
+domain 19 supports 12247528 independent 4547401 blocks 47 separated 643976846 labels 30905129700 retained supports 60
+supports 214201024 independent 21923347 separated 16722082369 labels 802327125084 retained supports 55789
+classes supports 214201024 residual_supports 214196361 full 3594631411449 prior_or_forced 2207020364846 further_zero 7096089457 independent 21923347 gain 1380514957146 covered 121716092480903 remaining 22187230871302 of 143903323352205 percent 84.58184956785292354196963932
+labels supports 10269733320 residual_supports 10269510048 full 172514032335744 prior_or_forced 105919108747392 further_zero 340495157580 independent 1050923808 gain 66254428430772 covered 5841662566481476 remaining 1064848342119256 of 6906510908600732 percent 84.58196394371589221504544747
+PASS trace and disjoint coverage through 19

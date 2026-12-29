@@ -1,0 +1,12 @@
+domain 5 anchor 3 group 4 compatible 28 support_orbits 40794568 moments 2931660
+size 0 joint 1 unrestricted 1
+size 1 joint 10 unrestricted 14
+size 2 joint 111 unrestricted 208
+size 3 joint 862 unrestricted 2232
+size 4 joint 5259 unrestricted 18948
+size 5 joint 24848 unrestricted 126894
+size 6 joint 94854 unrestricted 694261
+size 7 joint 297088 unrestricted 3164448
+size 8 joint 779097 unrestricted 12247528
+size 9 joint 1729530 unrestricted 40794568
+PASS prefix census 5

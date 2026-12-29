@@ -1,0 +1,44 @@
+type 0 status 0 classes supports 0 all 282399642936 kept 282399642936 separated 443698570 retained_separated 443698570
+type 0 status 0 labels supports 0 all 13554222252032 kept 13554222252032 separated 21292598976 retained_separated 21292598976
+type 0 status 1 classes supports 0 all 282399642936 kept 282399642936 separated 444186503 retained_separated 444186503
+type 0 status 1 labels supports 0 all 13554222252032 kept 13554222252032 separated 21316014168 retained_separated 21316014168
+type 0 status 2 classes supports 0 all 282399642936 kept 282399642936 separated 443696266 retained_separated 443696266
+type 0 status 2 labels supports 0 all 13554222252032 kept 13554222252032 separated 21292488576 retained_separated 21292488576
+type 0 status 3 classes supports 25107562 all 51349826032 kept 51349826032 separated 293359 retained_separated 293359
+type 0 status 3 labels supports 1203322288 all 2464404045824 kept 2464404045824 separated 14043644 retained_separated 14043644
+type 0 all classes supports 25107562 all 898548754840 kept 898548754840 separated 1331874698 retained_separated 1331874698
+type 0 all labels supports 1203322288 all 43127070801920 kept 43127070801920 separated 63915145364 retained_separated 63915145364
+type 0 recursion nodes 11546455
+type 1 status 0 classes supports 0 all 665676793544 kept 665676793544 separated 3125361466 retained_separated 3125361466
+type 1 status 0 labels supports 0 all 31949238165504 kept 31949238165504 separated 149968722792 retained_separated 149968722792
+type 1 status 1 classes supports 0 all 302577658448 kept 0 separated 313572400 retained_separated 0
+type 1 status 1 labels supports 0 all 14522380984320 kept 0 separated 15046460352 retained_separated 0
+type 1 status 2 classes supports 0 all 665676793544 kept 665676793544 separated 750765595 retained_separated 750765595
+type 1 status 2 labels supports 0 all 31949238165504 kept 31949238165504 separated 36026713164 retained_separated 36026713164
+type 1 status 3 classes supports 59170384 all 60521476648 kept 60521476648 separated 236916 retained_separated 236916
+type 1 status 3 labels supports 2836402536 all 2904476196864 kept 2904476196864 separated 11332356 retained_separated 11332356
+type 1 all classes supports 59170384 all 1694452722184 kept 1391875063736 separated 4189936377 retained_separated 3876363977
+type 1 all labels supports 2836402536 all 81325333512192 kept 66802952527872 separated 201053228664 retained_separated 186006768312
+type 1 recursion nodes 7992138
+type 2 status 0 classes supports 0 all 467028660019 kept 247157424853 separated 422779320 retained_separated 174135804
+type 2 status 0 labels supports 0 all 22415310542592 kept 11862478586112 separated 20286975312 retained_separated 8356426872
+type 2 status 1 classes supports 0 all 467028660019 kept 247157424853 separated 424017839 retained_separated 175224119
+type 2 status 1 labels supports 0 all 22415310542592 kept 11862478586112 separated 20346056448 retained_separated 8408299776
+type 2 status 2 classes supports 0 all 467028660019 kept 247157424853 separated 422767890 retained_separated 174124623
+type 2 status 2 labels supports 0 all 22415310542592 kept 11862478586112 separated 20286438336 retained_separated 8355901824
+type 2 status 3 classes supports 59170384 all 89887693354 kept 41215828850 separated 416501 retained_separated 333714
+type 2 status 3 labels supports 2836402536 all 4313803946496 kept 1978022779392 separated 19923204 retained_separated 15965148
+type 2 all classes supports 59170384 all 1490973673411 kept 782688103409 separated 1269981550 retained_separated 523818260
+type 2 all labels supports 2836402536 all 71559735574272 kept 37565458537728 separated 60939393300 retained_separated 25136593620
+type 2 recursion nodes 6734258
+type 3 status 0 classes supports 0 all 992307260918 kept 597984809474 separated 999335675 retained_separated 578121739
+type 3 status 0 labels supports 0 all 47628451774464 kept 28701843726336 separated 47960553204 retained_separated 27745850484
+type 3 status 1 classes supports 0 all 992307260918 kept 597984809474 separated 1022742367 retained_separated 601154213
+type 3 status 1 labels supports 0 all 47628451774464 kept 28701843726336 separated 49082108148 retained_separated 28849443492
+type 3 status 2 classes supports 0 all 992307260918 kept 597984809474 separated 999252081 retained_separated 578053287
+type 3 status 2 labels supports 0 all 47628451774464 kept 28701843726336 separated 47956543704 retained_separated 27742567800
+type 3 status 3 classes supports 118263548 all 189143868430 kept 101684257406 separated 1597331 retained_separated 1260015
+type 3 status 3 labels supports 5672805072 all 9078037444608 kept 4880387635200 separated 76542120 retained_separated 60383232
+type 3 all classes supports 118263548 all 3166065651184 kept 1895638685828 separated 3022927454 retained_separated 1758589254
+type 3 all labels supports 5672805072 all 151963392768000 kept 90985918814208 separated 145075747176 retained_separated 84398245008
+type 3 recursion nodes 7765625

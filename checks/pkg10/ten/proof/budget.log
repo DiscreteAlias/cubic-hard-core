@@ -1,0 +1,30 @@
+root bracket 0.17900466119288862916394815777073 0.17900466119392667472277712554060 max component cap < 66.9900000000080885
+root bracket 0.17900466119340698937406472664806 0.17900466119340698937406472664807 max component cap < 66.9900000000080885
+One contact | window empty, scaled by 2^38 >= 73143.584755219455292811
+Nonempty block | window empty >= 0.999999984649750389
+All 48 orientations, each 32768 masks, tight masks per orientation 27
+Slack (14) after clearing reference >= 0.000000000000007332396144372535036869867530916 in reference units >= 48.443044400855664205
+Support labels 597619 classes 14180 independent including empty 10038 6815
+Direction 1 root 0 edges 505 prefix keys 15
+Direction 1 root 1 edges 505 prefix keys 15
+Direction 1 root 2 edges 505 prefix keys 15
+Direction -1 root 0 edges 505 prefix keys 15
+Direction -1 root 1 edges 505 prefix keys 15
+Direction -1 root 2 edges 505 prefix keys 15
+Strict reductions by direction and root {(1, 0): 1230, (-1, 0): 4959, (1, 1): 114, (-1, 1): 9685, (1, 2): 721, (-1, 2): 4921} total 21630
+PASS regenerated exposure table
+Global bound on 1 * D/P <= 3.56730470607595767585
+Global bound on -1 * D/P <= 3.90046167762251594246
+PASS keys 149 coordinates 7599 positive multipliers 1536 distinct edges 43
+Minimum used coefficient >= 0.000000000000000000518472827773 (-1, 1, 5, 0) field 9 active diagonal bound >= 0.02261524545440713447
+Minimum used coefficient >= 0.000000000000000001384275061148 (-1, 0, 1, 4) field 13 active diagonal bound >= 1.19594125026055916320
+Minimum used coefficient >= 0.000000000000000001473520642575 (1, 2, 1, 0) field 13 active diagonal bound >= 0.34008218933756328658
+Global bound on 1 * D/P <= 3.56730315753501287089
+Global bound on -1 * D/P <= 3.90046012703179217963
+PASS keys 149 coordinates 7599 positive multipliers 1536 distinct edges 43
+Minimum used coefficient >= 0.000000000000000000518472827773 (-1, 1, 5, 0) field 9 active diagonal bound >= 0.02261679604513089729
+Minimum used coefficient >= 0.000000000000000001384275061148 (-1, 0, 1, 4) field 13 active diagonal bound >= 1.19594280084143593814
+Minimum used coefficient >= 0.000000000000000001473520642575 (1, 2, 1, 0) field 13 active diagonal bound >= 0.34008373787850809154
+PASS all linear budgets
+directed active slack at least 0.00001194162969155804272477 (1, 0, 0, 7) field 2
+integer active slack at least 0.00001349017063636300188045 (1, 0, 0, 7) field 2

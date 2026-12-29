@@ -1,0 +1,21 @@
+size 40 98 0 0
+size 40 clean98 0 0
+size 40 new98 0 0
+size 40 ray 0 0
+size 40 cleanray 0 0
+size 40 outside 0 0
+size 40 97 0 0
+size 40 new97 0 0
+size 40 blocked97 0 0
+size 40 blocked98 0 0
+size 40 noProvenVacancy97 0 0
+size 40 noProvenVacancy98 0 0
+size 40 noProvenClean97 0 0
+size 40 noProvenClean98 0 0
+size 40 noProvenF97 0 0
+size 40 noProvenF98 0 0
+size 40 noProvenB97 0 0
+size 40 noProvenB98 0 0
+shapes 40 97 []
+shapes 40 98 []
+PASS thresholds 40

@@ -1,0 +1,24 @@
+PASS independent integer cross-check 21 classes 1 branch totals 20 controls 10
+boundary 21 0 0.970001624823232158524904039607278186 0.970001624823232158524904039607278187 ((-2, -1, 0), 2, ((3, 0, 0),), ((-3, 0, 0), (-1, -2, 0), (1, 0, -1), (1, 0, 0), (1, 1, -1), (1, 1, 0), (1, 2, 0), (2, -1, 0), (2, 0, 1)))
+size 21 98 32 1536
+size 21 clean98 0 0
+size 21 new98 0 0
+size 21 ray 0 0
+size 21 cleanray 0 0
+size 21 outside 0 0
+size 21 97 65 3096
+size 21 new97 65 3096
+size 21 blocked97 0 0
+size 21 blocked98 0 0
+size 21 noProvenVacancy97 0 0
+size 21 noProvenVacancy98 0 0
+size 21 noProvenClean97 0 0
+size 21 noProvenClean98 0 0
+size 21 noProvenF97 65 3096
+size 21 noProvenF98 0 0
+size 21 noProvenB97 0 0
+size 21 noProvenB98 0 0
+shapes 21 97 [((2, (1, 1, 1), 0, 0, 1, 0), 1), ((2, (2, 1, 0), 0, 0, 1, 0), 64)]
+minima 21 97 strict 7 gain 0.005996485752105762 target 0.976872767111778284
+shapes 21 98 []
+PASS thresholds 21

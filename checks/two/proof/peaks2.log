@@ -1,0 +1,11 @@
+PASS independent integer cross-check 2 classes 1 branch totals 20 controls 10
+domain 2 screened rows [('new', 4382), ('replace', 154)] distinct contenders including cutoff checks 1
+event 0 new labels 48 0.980837360351619510387720630173099693 0.980837360351619510387720630173099694
+complete maximum 0.980837360351619510387720630173099693 0.980837360351619510387720630173099694 classes 1 labels 48
+complete orbit new 48 query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 3, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, -1, 0), (0, 0, -3), (0, 1, 0), (0, 1, 2), (1, 0, 2), (1, 2, 0))
+complete discarded upper strictly below 0.980830113193511987645 0.980830113193511987646
+new maximum 0.980837360351619510387720630173099693 0.980837360351619510387720630173099694 classes 1 labels 48
+new orbit new 48 query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 3, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, -1, 0), (0, 0, -3), (0, 1, 0), (0, 1, 2), (1, 0, 2), (1, 2, 0))
+new discarded upper strictly below 0.980830113193511987645 0.980830113193511987646
+new above 0.98 2 labels 96 cutoff recounts 0
+PASS exact extrema 2

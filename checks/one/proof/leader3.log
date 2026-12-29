@@ -1,0 +1,6 @@
+domain 3 reported 3 final candidates 1 classes 1
+event 0 images 48 0.98670366635613745941609227905080 0.98670366635613745941609227905081
+maximum 0.986703666356137459416092279050809402 0.986703666356137459416092279050809403 classes 1
+orbit 48 on chosen support 1 query (-2, -1, 0) root 2 occupied ((3, 0, 0),) vacant ((-3, 0, 0), (-1, -2, 0), (1, 1, -1), (1, 1, 0), (1, 2, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0))
+discarded upper threshold strictly below 0.98669701327991488071 0.98669701327991488072
+PASS exact maximum 3

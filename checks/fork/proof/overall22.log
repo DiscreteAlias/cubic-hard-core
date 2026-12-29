@@ -1,0 +1,52 @@
+previous six ((-3, 0, 0), (-2, -1, 0), (-2, 0, 1), (-2, 1, 0), (0, -3, 0), (0, 0, -3)) adjacency five ((-2, -1, 0), (-2, 0, -1), (-2, 0, 1), (-2, 1, 0), (-1, -2, 0))
+group both [20, 21, 22]
+rule 49/50 6 B classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+rule 49/50 5 B0clean classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+rule 49/50 5 B classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+rule 49/50 5 any classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+trial 49/50 B0clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 F classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+excluded 20 ((2, 1, 0), 2, ((-3, 0, 0),), ((-2, -1, 0), (-2, 0, 1), (-2, 1, 0), (-1, 0, 1), (-1, 0, 2), (0, 0, 1), (0, 0, 2), (1, 2, 0), (3, 0, 0))) 0.9731646653027534 0.9731770057468415
+excluded 21 ((2, 1, 0), 2, ((-3, 0, 0),), ((-2, -1, 0), (-2, 0, 1), (-2, 1, 0), (-1, 0, 0), (-1, 0, 1), (-1, 1, 0), (-1, 1, 1), (1, 2, 0), (3, 0, 0))) 0.9711215745420456 0.9711344588785172
+rule 97/100 6 B classes 153 labels 6936 frames 310 missed classes 2 uncertain classes 0 missed frames 2 uncertain frames 0 min certified margin among successful frames 0.00066748778247838
+rule 97/100 5 B0clean classes 153 labels 6936 frames 310 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames 0.00079742590808873
+rule 97/100 5 B classes 153 labels 6936 frames 310 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames 0.00079742590808873
+rule 97/100 5 any classes 153 labels 6936 frames 310 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames 0.00079742590808873
+trial 97/100 B0clean classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 B0 classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 B classes 153 frames 310 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 F classes 153 frames 310 no 141 uncertain 0 margin 0.0000000000000000
+strict failure example upper candidate 20 0.979807513556003595 (1188954699678093642, 2, 55, 36028797019488256)
+trial 97/100 any0 classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 clean classes 153 frames 310 no 0 uncertain 0 margin 0.0044305078210831
+trial 97/100 any classes 153 frames 310 no 0 uncertain 0 margin 0.0059964857521057
+group combined [20, 21, 22]
+rule 49/50 6 B classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+rule 49/50 5 B0clean classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+rule 49/50 5 B classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+rule 49/50 5 any classes 0 labels 0 frames 0 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames -
+trial 49/50 B0clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 B classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 F classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any0 classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 clean classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+trial 49/50 any classes 0 frames 0 no 0 uncertain 0 margin 1.0000000000000000
+rule 97/100 6 B classes 153 labels 6936 frames 310 missed classes 2 uncertain classes 0 missed frames 2 uncertain frames 0 min certified margin among successful frames 0.00066748778247838
+rule 97/100 5 B0clean classes 153 labels 6936 frames 310 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames 0.00079742590808873
+rule 97/100 5 B classes 153 labels 6936 frames 310 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames 0.00079742590808873
+rule 97/100 5 any classes 153 labels 6936 frames 310 missed classes 0 uncertain classes 0 missed frames 0 uncertain frames 0 min certified margin among successful frames 0.00079742590808873
+trial 97/100 B0clean classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 B0 classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 B classes 153 frames 310 no 0 uncertain 0 margin 0.0059964857521057
+trial 97/100 F classes 153 frames 310 no 141 uncertain 0 margin 0.0000000000000000
+strict failure example upper candidate 20 0.979807513556003595 (1188954699678093642, 2, 55, 36028797019488256)
+trial 97/100 any0 classes 153 frames 310 no 0 uncertain 0 margin 0.0010717562856674
+trial 97/100 clean classes 153 frames 310 no 0 uncertain 0 margin 0.0044305078210831
+trial 97/100 any classes 153 frames 310 no 0 uncertain 0 margin 0.0059964857521057
+PASS common lists [20, 21, 22]

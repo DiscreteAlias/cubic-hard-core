@@ -1,0 +1,8 @@
+type 2 unforced above .98 14 new 13 labels 648
+type 3 unforced above .98 117 new 70 labels 5064
+type 4 unforced above .98 0 new 0 labels 0
+type 5 unforced above .98 4 new 3 labels 168
+type 6 unforced above .98 0 new 0 labels 0
+type 7 unforced above .98 0 new 0 labels 0
+all unforced 135 labels 5880 new 86 new labels 3984
+PASS independent high family census

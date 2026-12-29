@@ -1,0 +1,49 @@
+two 2 rows 2 upper on pattern 0.0 outside 0.9808446068553924 possible99 0 unresolved99 0
+two 3 rows 200 upper on pattern 0.9907561589269638 outside 0.9839350406317711 possible99 2 unresolved99 0
+pair 2 rows 1736 upper on pattern 0.993808855512619 outside 0.9887026150016784 possible99 61 unresolved99 0
+pair 3 rows 421 upper on pattern 0.0 outside 0.986987372138977 possible99 0 unresolved99 0
+pair 4 rows 27 upper on pattern 0.0 outside 0.985589479306221 possible99 0 unresolved99 0
+pair 5 rows 2159 upper on pattern 0.993808855512619 outside 0.9876390148191452 possible99 61 unresolved99 0
+pair 6 rows 0 upper on pattern 0.0 outside 0.0 possible99 0 unresolved99 0
+pair 7 rows 0 upper on pattern 0.0 outside 0.0 possible99 0 unresolved99 0
+second 4 rows 1 upper on pattern 0.0 outside 0.9805658359317779 possible99 0 unresolved99 0
+second 5 rows 1041 upper on pattern 0.9947714705257416 outside 0.9869810391454696 possible99 33 unresolved99 0
+second 6 rows 370 upper on pattern 0.0 outside 0.9871296791597008 possible99 0 unresolved99 0
+second 7 rows 0 upper on pattern 0.0 outside 0.0 possible99 0 unresolved99 0
+second 8 rows 4 upper on pattern 0.0 outside 0.981492896774292 possible99 0 unresolved99 0
+second 9 rows 0 upper on pattern 0.0 outside 0.0 possible99 0 unresolved99 0
+second 10 rows 0 upper on pattern 0.0 outside 0.0 possible99 0 unresolved99 0
+second 11 rows 0 upper on pattern 0.0 outside 0.0 possible99 0 unresolved99 0
+second 12 rows 70 upper on pattern 0.0 outside 0.9817131336084306 possible99 0 unresolved99 0
+PASS independent integer cross-check 13 classes 8 branch totals 160 controls 10
+ray candidate 0 0.990115571933947739992026741791606127 0.990115571933947739992026741791606128 query (-2, -1, 0) root 2 occupied ((0, -3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (0, -2, 0), (1, 0, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0))
+ray candidate 1 0.990115571933947739992026741791606127 0.990115571933947739992026741791606128 query (-2, -1, 0) root 2 occupied ((0, -3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (1, 0, 0), (2, -1, 0), (2, 0, -1), (2, 0, 0), (2, 0, 1), (2, 1, 0))
+ray candidate 2 0.988693030923222380429057781567734175 0.988693030923222380429057781567734176 query (-2, -1, 0) root 2 occupied ((0, 3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (-1, 2, 0), (0, 2, -1), (0, 2, 0), (0, 2, 1), (1, 0, 0), (2, 1, 0))
+ray candidate 3 0.988693030923222380429057781567734175 0.988693030923222380429057781567734176 query (-2, -1, 0) root 2 occupied ((0, 3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (-1, 2, 0), (0, 2, -1), (0, 2, 1), (1, 0, 0), (2, 0, 0), (2, 1, 0))
+ray candidate 4 0.994767391108508750453403257703422683 0.994767391108508750453403257703422684 query (-2, -1, 0) root 2 occupied ((0, 3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (-1, 2, 0), (0, 2, 0), (1, 2, 0), (2, 0, -1), (2, 0, 0), (2, 0, 1))
+ray candidate 5 0.988695979637994911727866548917943298 0.988695979637994911727866548917943299 query (-1, -1, -1) root 2 occupied ((0, 0, 3),) vacant ((-3, 0, 0), (-1, 0, 2), (0, -3, 0), (0, -1, 2), (0, 0, -3), (0, 0, 1), (0, 0, 2), (0, 1, 2), (1, 0, 2))
+ray candidate 6 0.990748961166422907035727576500015847 0.990748961166422907035727576500015848 query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 3, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (0, 0, 1), (0, 1, 0), (0, 1, 2), (1, 0, 2), (1, 2, 0))
+ray candidate 7 0.999752245136690423280429298740746250 0.999752245136690423280429298740746251 query (2, 1, 0) root 2 occupied ((-3, 0, 0), (0, -3, 0)) vacant ((-2, -1, 0), (-2, 0, -1), (-2, 0, 1), (-1, -2, 0), (0, -2, -1), (0, -2, 1), (1, 2, 0), (3, 0, 0))
+all two-interior comparisons through 12 classes and labels 19403909040262 931313415472746
+two-ray comparisons in full sector 87727620 4207230720
+all max 0.994767391108508750453403257703422683 0.994767391108508750453403257703422684 cases and labels 1 24 indices [4]
+all margin below T1 0.004984854028181672827026 0.004984854028181672827027
+all discarded edge below 0.994763265153884912450622
+unforced max 0.990748961166422907035727576500015847 0.990748961166422907035727576500015848 cases and labels 1 48 indices [6]
+unforced margin below T1 0.009003283970267516244701 0.009003283970267516244702
+unforced discarded edge below 0.990741754672050500829528
+outside max 0.988695979637994911727866548917943298 0.988695979637994911727866548917943299 cases and labels 1 24 indices [5]
+outside margin below T1 0.011056265498695511552562 0.011056265498695511552563
+outside discarded edge below 0.988689313432693506200622
+above sharp boundary 267 11496 reduced 162 6960 tied 1 24
+two above sharp boundary 2 96
+pair above sharp boundary 210 9072
+second above sharp boundary 55 2328
+at most two interior sites classes and labels 26653949841881 1279288948129130
+two above 0.99 2 96 unforced 2 96
+pair above 0.99 122 5040 unforced 0 0
+second above 0.99 33 1368 unforced 0 0
+all above 0.99 157 6504 reduced 96 3984 multiplicity [(1, 35), (2, 61)]
+unforced above 0.99 2 96
+nonnegative query projection 2 48 indices [0, 1] reduced 1 24
+PASS ray census and sharp boundary through 12

@@ -1,0 +1,31 @@
+PASS independent integer cross-check 10 classes 1 branch totals 20 controls 10
+boundary 10 0 0.970004807217018242692420082698712471 0.970004807217018242692420082698712472 ((-2, -1, 0), 2, ((0, 3, 0), (3, 0, 0)), ((-3, 0, 0), (-1, -2, 0), (0, 0, -1), (1, 0, -2), (1, 0, -1), (1, 0, 0), (2, 0, -1), (2, 1, 0)))
+high 10 1188954699706405191 2 55 36028797019488257 status new proven 16 vacant 16 clean 16 F 9
+high 10 1188954699706405315 2 55 36028797019488257 status new proven 13 vacant 13 clean 13 F 7
+high 10 1188954699711648003 2 55 36028797019488257 status new proven 17 vacant 17 clean 17 F 8
+high 10 2310351007190094147 2 52 4503599627894785 status new proven 13 vacant 13 clean 13 F 0
+high 10 3494793310873588039 2 60 1152921504607371265 status new proven 14 vacant 14 clean 14 F 6
+high 10 3494793310873588067 2 60 1152921504607371265 status new proven 19 vacant 19 clean 19 F 10
+size 10 98 105 4584
+size 10 clean98 6 216
+size 10 new98 6 216
+size 10 ray 0 0
+size 10 cleanray 0 0
+size 10 outside 0 0
+size 10 97 289 12840
+size 10 new97 289 12840
+size 10 blocked97 0 0
+size 10 blocked98 0 0
+size 10 noProvenVacancy97 0 0
+size 10 noProvenVacancy98 0 0
+size 10 noProvenClean97 0 0
+size 10 noProvenClean98 0 0
+size 10 noProvenF97 20 888
+size 10 noProvenF98 1 24
+size 10 noProvenB97 0 0
+size 10 noProvenB98 0 0
+shapes 10 97 [((2, (1, 1, 1), 0, 0, 1, 0), 44), ((2, (1, 1, 1), 0, 0, 2, 0), 26), ((2, (2, 1, 0), 0, 0, 1, 0), 22), ((2, (2, 1, 0), 0, 0, 2, 0), 197)]
+minima 10 97 strict 2 gain 0.003865858119964649 target 0.974993559321880365
+shapes 10 98 [((2, (1, 1, 1), 0, 0, 2, 0), 1), ((2, (2, 1, 0), 0, 0, 2, 0), 5)]
+minima 10 98 strict 13 gain 0.004533012908935596 target 0.985492418310165430
+PASS thresholds 10

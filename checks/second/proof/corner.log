@@ -1,0 +1,20 @@
+unforced classes 482 single failures 128 prescribed moves tested 410
+moments 23808 outer targets 242
+no applicable pair by number of occupations [(1, 62), (3, 14)]
+occupations 3 single failure 0 strict gain 1 placements 258
+occupations 3 single failure 1 strict gain 1 placements 128
+occupations 4 single failure 0 strict gain 0 placements 9
+occupations 4 single failure 0 strict gain 1 placements 7
+occupations 5 single failure 0 strict gain 0 placements 8
+three occupations with prescribed form 386 labels 18408 distinct targets 219
+single failures distinct targets 119
+PASS independent integer cross-check 19 classes 4 branch totals 80 controls 10
+corner candidate 0 0.970079693219053727474366887473089963 0.970079693219053727474366887473089964 query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (0, -3, 0), (1, -1, -1), (1, 0, -2), (1, 0, -1), (2, -1, 0), (2, 0, -1))
+corner candidate 1 0.973189858490565475961159480784779143 0.973189858490565475961159480784779144 query (-2, -1, 0) root 2 occupied ((0, 3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (0, -3, 0), (1, -1, -1), (1, 0, -2), (1, 2, 0), (2, -1, 0), (2, 0, -1), (2, 1, 0))
+corner candidate 2 0.975292330963897743343739932569799113 0.975292330963897743343739932569799114 query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 1, 1), (0, 3, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, -1, 1), (1, 0, 1), (1, 0, 2), (2, 0, 1))
+corner candidate 3 0.977936102629540695923657850799746186 0.977936102629540695923657850799746187 query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 3, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (0, 1, 2), (0, 2, 1), (1, -1, 1), (1, 0, 2), (2, 0, 1))
+stuck minimum gain 0.002643771665642952579917918229947073 0.002643771665642952579917918229947074 tested 1 cases 1 indices [(2, 3)]
+stuck minimum score 0.973189858490565475961159480784779143 0.973189858490565475961159480784779144 tested 1 cases 1 indices [(0, 1)]
+three minimum gain 0.002643771665642952579917918229947073 0.002643771665642952579917918229947074 tested 1 cases 1 indices [(2, 3)]
+three minimum score 0.973189858490565475961159480784779143 0.973189858490565475961159480784779144 tested 1 cases 1 indices [(0, 1)]
+PASS prescribed vacancies and single or double improvement

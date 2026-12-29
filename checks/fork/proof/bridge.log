@@ -1,0 +1,10 @@
+refined difference -0.00000655543878948564283 -0.00000655543878948564282 ((-1, -1, -1), 2, ((0, 0, 3), (0, 1, 1), (0, 3, 0)), ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 1), (1, 0, 2), (2, 0, -1), (2, 0, 1)))
+pair tests 386 labels 18408 different endpoints 219
+least certified second gain 0.00263607497021147
+parents 14912 labels 713832 high 3 edges labelled [('down', 192), ('high down', 192), ('high up', 1128), ('old up', 344064), ('up', 1030656)]
+common classes 3 labels 120 union 15190 labels 726144
+old parents 5313 parents without a strict path 0
+exceptions ((-1, -1, -1), 2, ((0, 0, 3), (0, 1, 1), (0, 3, 0)), ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 0), (1, 0, 1), (1, 0, 2), (1, 2, 0))) [('down', 96), ('high down', 96), ('high up', 432), ('up', 432)]
+exceptions ((-1, -1, -1), 2, ((0, 0, 3), (0, 1, 1), (0, 3, 0)), ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 0), (1, 0, 1), (1, 0, 2), (2, 0, 1))) [('down', 48), ('high down', 48), ('high up', 480), ('old up', 240), ('up', 480)]
+exceptions ((-1, -1, -1), 2, ((0, 0, 3), (0, 1, 1), (0, 3, 0)), ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 0), (1, 0, 2), (1, 2, 0), (2, 0, 0))) [('down', 48), ('high down', 48), ('high up', 216), ('up', 216)]
+PASS lifted two-vacancy move

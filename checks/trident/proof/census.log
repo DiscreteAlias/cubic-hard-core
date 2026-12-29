@@ -1,0 +1,33 @@
+kind 10 classes supports 12247528 residual_supports 12247232 full 171244254484 prior_or_forced 140429915003 further_zero 139441686 independent 0 gain 30674897795
+kind 10 labels supports 586841904 residual_supports 586827696 full 8217660988416 prior_or_forced 6739002435072 further_zero 6688483632 independent 0 gain 1471970069712
+kind 11 classes supports 24487100 residual_supports 24486628 full 388279933816 prior_or_forced 276959582916 further_zero 520189909 independent 0 gain 110800160991
+kind 11 labels supports 1173683808 residual_supports 1173661152 full 18632876562432 prior_or_forced 13290936623616 further_zero 24952479528 independent 0 gain 5316987459288
+kind 12 classes supports 24487100 residual_supports 24486948 full 388279933816 prior_or_forced 276958997700 further_zero 693984683 independent 0 gain 110626951433
+kind 12 labels supports 1173683808 residual_supports 1173676512 full 18632876562432 prior_or_forced 13290908533248 further_zero 33286816752 independent 0 gain 5308681212432
+kind 13 classes supports 48903492 residual_supports 48903217 full 776369856768 prior_or_forced 553787722880 further_zero 1683376212 independent 0 gain 220898757676
+kind 13 labels supports 2347367616 residual_supports 2347354416 full 37265753124864 prior_or_forced 26581810698240 further_zero 80802058176 independent 0 gain 10603140368448
+kind 14 classes supports 6134116 residual_supports 6133972 full 93863862769 prior_or_forced 68869219568 further_zero 103330853 independent 0 gain 24891312348
+kind 14 labels supports 293420952 residual_supports 293414088 full 4503177647232 prior_or_forced 3304079534976 further_zero 4953514044 independent 0 gain 1194144598212
+kind 15 classes supports 24487100 residual_supports 24486791 full 375353841484 prior_or_forced 275403453708 further_zero 575057256 independent 0 gain 99375330520
+kind 15 labels supports 1173683808 residual_supports 1173669024 full 18012710588928 prior_or_forced 13216267590144 further_zero 27587030760 independent 0 gain 4768855968024
+kind 16 classes supports 12262196 residual_supports 12261761 full 231511392460 prior_or_forced 103966294320 further_zero 400002803 independent 3480368 gain 127145095337
+kind 16 labels supports 586841904 residual_supports 586821240 full 11108812061952 prior_or_forced 4988462271744 further_zero 19189382328 independent 166609872 gain 6101160407880
+kind 17 classes supports 24457764 residual_supports 24457037 full 462870175314 prior_or_forced 207848094756 further_zero 1255060861 independent 6944626 gain 253767019697
+kind 17 labels supports 1173683808 residual_supports 1173648960 full 22217624123904 prior_or_forced 9976652017152 further_zero 60242765448 independent 333219744 gain 12180729341304
+kind 18 classes supports 24487100 residual_supports 24486215 full 462976165044 prior_or_forced 207907507940 further_zero 1362876304 independent 6950952 gain 253705780800
+kind 18 labels supports 1173683808 residual_supports 1173641520 full 22217624123904 prior_or_forced 9976926489600 further_zero 65382611424 independent 333219744 gain 12175315022880
+kind 19 classes supports 12247528 residual_supports 12246560 full 243881995494 prior_or_forced 94889576055 further_zero 362768890 independent 4547401 gain 148629650549
+kind 19 labels supports 586841904 residual_supports 586795440 full 11704916551680 prior_or_forced 4554062553600 further_zero 17410015488 independent 217874448 gain 7133443982592
+kind 20 classes supports 12247528 residual_supports 12247442 full 243914234322 prior_or_forced 94889224639 further_zero 827415852 independent 4547401 gain 148197593831
+kind 20 labels supports 586841904 residual_supports 586837776 full 11704916551680 prior_or_forced 4553483039232 further_zero 39690166908 independent 217874448 gain 7111743345540
+kind 21 classes supports 48903492 residual_supports 48903016 full 975409712640 prior_or_forced 379457780448 further_zero 2732196470 independent 18156204 gain 593219735722
+kind 21 labels supports 2347367616 residual_supports 2347344768 full 46819666206720 prior_or_forced 18213973461504 further_zero 131145430560 independent 871497792 gain 28474547314656
+conditional through 10 classes gross 171244254484 gain 30674897795 covered 120366252421552 remaining 23537070930653 of 143903323352205
+conditional through 15 classes gross 2193391683137 gain 597267410763 covered 120932844934520 remaining 22970478417685 of 143903323352205
+conditional through 18 classes gross 3350749415955 gain 1231885306597 covered 121567462830354 remaining 22335860521851 of 143903323352205
+conditional through 21 classes gross 4813955358411 gain 2121932286699 covered 122457509810456 remaining 21445813541749 of 143903323352205
+conditional through 10 labels gross 8217660988416 gain 1471970069712 covered 5776880108120416 remaining 1129630800480316 of 6906510908600732
+conditional through 15 labels gross 105265055474304 gain 28663779676116 covered 5804071917726820 remaining 1102438990873912 of 6906510908600732
+conditional through 18 labels gross 160809115784064 gain 59120984448180 covered 5834529122498884 remaining 1071981786101848 of 6906510908600732
+conditional through 21 labels gross 231038615094144 gain 101840719090968 covered 5877248857141672 remaining 1029262051459060 of 6906510908600732
+PASS mixed census and prior overlap

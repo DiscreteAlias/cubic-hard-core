@@ -1,0 +1,11 @@
+exact candidates 14 integer branch counts per counter 280
+full type 2 local 0 origin forced images 24 reduced ((-2, -1, 0), 2, ((0, 3, 0), (3, 0, 0)), ((-3, 0, 0), (-1, -2, 0), (0, 1, 0), (1, 2, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0)))
+full type 5 local 0 origin forced images 24 reduced ((-2, -1, 0), 2, ((0, 3, 0), (3, 0, 0)), ((-3, 0, 0), (-1, -2, 0), (0, 1, 0), (1, 2, 0), (2, 0, -1), (2, 0, 1), (2, 1, 0)))
+full maximum 0.993803982385392709592501081395451017 0.993803982385392709592501081395451018 classes 2 images 48 reduced classes 1 reduced labels 24
+full margin to one 0.006196017614607290407498 0.006196017614607290407499
+new type 3 local 2 origin new images 48 reduced ((-1, -1, -1), 2, ((0, 0, 3),), ((-3, 0, 0), (-1, 0, 2), (0, -3, 0), (0, 0, -3), (0, 0, 1), (0, 1, 1), (0, 1, 2), (0, 2, 1), (1, 0, 2)))
+new maximum 0.985181319510112195618716896612344634 0.985181319510112195618716896612344635 classes 1 images 48 reduced classes 1 reduced labels 48
+new margin to one 0.014818680489887804381283 0.014818680489887804381284
+screened 56125
+above 0.99 122 classes 5040 labels
+PASS combined maxima 7

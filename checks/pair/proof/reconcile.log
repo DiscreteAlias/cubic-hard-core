@@ -1,0 +1,11 @@
+paired and ordinary axial prefix 1048576 high supports 5194 enclosures 5610 match
+domain 2 supports 20418896 independent 0 blocks 78 separated 717810473 labels 34431836628 retained supports 16099
+domain 3 supports 81577716 independent 0 blocks 312 separated 3240623459 labels 155499988320 retained supports 8124
+domain 4 supports 20418896 independent 4831227 blocks 78 separated 733197023 labels 35168929974 retained supports 1644
+domain 5 supports 81577716 independent 19299392 blocks 312 separated 2820807035 labels 135357864480 retained supports 26743
+domain 6 supports 81577716 independent 26250344 blocks 312 separated 3180290671 labels 152605890744 retained supports 61
+domain 7 supports 81517240 independent 26229268 blocks 311 separated 2893996095 labels 138906169584 retained supports 724
+supports 367088180 independent 76610231 separated 13586724756 labels 651970679730 retained supports 53395
+classes supports 367088180 residual_supports 367056440 full 7533506231976 prior_or_forced 4240301923220 further_zero 6738262219 further_isolated 27559174052 gain 3258906872485 covered 116433310040844 remaining 27470013311361 of 143903323352205 percent 80.91078602533185844463086371
+labels supports 17605257120 residual_supports 17603801952 full 361574858489856 prior_or_forced 203514562915584 further_zero 323355842328 further_isolated 1322655956004 gain 156414283775940 covered 5588111072704102 remaining 1318399835896630 of 6906510908600732 percent 80.91076878985572320236063134
+PASS trace and disjoint coverage through 7

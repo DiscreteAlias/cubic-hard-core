@@ -1,0 +1,12 @@
+domain 6 anchor 3 group 2 compatible 30 support_orbits 81577716 moments 11498754
+size 0 joint 1 unrestricted 1
+size 1 joint 19 unrestricted 25
+size 2 joint 237 unrestricted 391
+size 3 joint 2102 unrestricted 4406
+size 4 joint 13919 unrestricted 37623
+size 5 joint 71809 unrestricted 253265
+size 6 joint 298139 unrestricted 1386737
+size 7 joint 1020412 unrestricted 6325968
+size 8 joint 2931017 unrestricted 24487100
+size 9 joint 7161099 unrestricted 81577716
+PASS prefix census 6

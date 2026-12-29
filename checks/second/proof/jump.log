@@ -1,0 +1,44 @@
+source class intervals including threshold overlaps 18796 one-interior intervals after stabilizer 70124
+PASS independent integer cross-check 14 classes 5 branch totals 100 controls 10
+jump candidate 0 0.969999815181268097509134831222636646 0.969999815181268097509134831222636647 query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (0, -2, 0), (1, -2, 0), (2, -1, 0), (2, 0, -1), (2, 0, 1))
+jump candidate 1 0.980423344802741134582890734340224363 0.980423344802741134582890734340224364 query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (0, 2, -1), (1, 0, -1), (2, -1, 0), (2, 0, -1), (2, 0, 1))
+jump candidate 2 0.969998718156655918181452392709689113 0.969998718156655918181452392709689114 query (-2, -1, 0) root 2 occupied ((3, 0, 0),) vacant ((-3, 0, 0), (-1, -2, 0), (0, 2, -1), (0, 2, 0), (1, 1, 0), (1, 1, 1), (2, -1, 0), (2, 0, 1), (2, 1, 0))
+jump candidate 3 0.981294833711907169529459356844573170 0.981294833711907169529459356844573171 query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 1, 1), (0, 3, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1))
+jump candidate 4 0.979999022975366416578717062893877210 0.979999022975366416578717062893877211 query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 1, 1), (0, 3, 0), (3, 0, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, -1, 2), (0, 0, -3), (2, 0, 1), (2, 1, 0))
+above 0.97 unforced classes and labels 482 22584 shapes [((2, 3, (2, 2, 3, 3, 3), ()), 4), ((2, 3, (2, 3, 3), (2,)), 400), ((2, 3, (2, 3, 3, 3), (2,)), 16), ((2, 3, (3,), (2, 2)), 62)]
+domain 4 above 0.97 16 600 new 7 288
+domain 5 above 0.97 6 288 new 3 144
+domain 6 above 0.97 44 1896 new 33 1488
+domain 7 above 0.97 9 360 new 4 192
+domain 8 above 0.97 38 1800 new 29 1368
+domain 9 above 0.97 0 0 new 0 0
+domain 10 above 0.97 14 624 new 11 504
+domain 11 above 0.97 0 0 new 0 0
+domain 12 above 0.97 355 17016 new 335 16056
+source above 0.98 all 2 96 new 1 48
+source above 0.98 cannot improve 1 48 new 0 0
+source above 0.98 tie possible 0 0 new 0 0
+source98 12 new improve True tie as best False query (-1, -1, -1) root 2 occupied ((0, 0, 3), (0, 1, 1), (0, 3, 0)) vacant ((-3, 0, 0), (0, -3, 0), (0, 0, -3), (1, 0, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1))
+source98 12 replace improve False tie as best False query (-2, -1, 0) root 2 occupied ((0, 3, 0), (1, 1, 0), (3, 0, 0)) vacant ((-3, 0, 0), (-1, -2, 0), (0, 2, -1), (1, 0, -1), (2, -1, 0), (2, 0, -1), (2, 0, 1))
+any above 0.97 failed 386 18456 out of 482 22584
+any largest failure 0.980423344802741134582890734340224363 0.980423344802741134582890734340224364 classes and labels 1 48 candidates [1]
+any discarded edge below 0.980419347784042383153747
+outer query above 0.97 failed 386 18456 out of 482 22584
+outer query largest failure 0.980423344802741134582890734340224363 0.980423344802741134582890734340224364 classes and labels 1 48 candidates [1]
+outer query discarded edge below 0.980419347784042383153747
+axial extension above 0.97 failed 421 20064 out of 482 22584
+axial extension largest failure 0.981294833711907169529459356844573170 0.981294833711907169529459356844573171 classes and labels 1 48 candidates [3]
+axial extension discarded edge below 0.981290514370918298681091
+axial extension with outer query above 0.97 failed 421 20064 out of 482 22584
+axial extension with outer query largest failure 0.981294833711907169529459356844573170 0.981294833711907169529459356844573171 classes and labels 1 48 candidates [3]
+axial extension with outer query discarded edge below 0.981290514370918298681091
+any occupied tip above 0.97 failed 397 18912 out of 482 22584
+any occupied tip largest failure 0.980423344802741134582890734340224363 0.980423344802741134582890734340224364 classes and labels 1 48 candidates [1]
+any occupied tip discarded edge below 0.980419347784042383153747
+vacancy above 0.97 failed 423 20088 out of 482 22584
+vacancy largest failure 0.981294833711907169529459356844573170 0.981294833711907169529459356844573171 classes and labels 1 48 candidates [3]
+vacancy discarded edge below 0.981290514370918298681091
+unforced target above 0.97 failed 393 18744 out of 482 22584
+unforced target largest failure 0.980423344802741134582890734340224363 0.980423344802741134582890734340224364 classes and labels 1 48 candidates [1]
+unforced target discarded edge below 0.980419347784042383153747
+PASS outward jump and sharp cutoffs through 12
