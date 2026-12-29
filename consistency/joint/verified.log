@@ -1,0 +1,5 @@
+degree caps, two frequency cutoffs, affine minorant and occupation bounds PASS
+128 rooted cube masks, 256 orders, 288 square comparisons, 4734 conditional score checks and sharp four-cycle PASS
+squares t=24/25 Q=87987/100000 rows=29254 reachable degree/grandchild tests=1451850 PASS
+routes b=10/10 t=42/100 Q=83867/100000 rows=119123 nonempty subset/flag tests=28971504 PASS
+routes b=11/10 t=50/100 Q=133032/100000 rows=119123 nonempty subset/flag tests=28971504 PASS

@@ -22,6 +22,8 @@ On actual regions at one, the [true derivative sum](consistency/physical/respons
 
 The [stationary criterion](consistency/physical/stationary.md) gives an equivalent target. Failure of mixing would require a stationary distribution of recursion steps in which branching entropy exactly offsets the loss from multiplying true occupation probabilities. The [independent review](consistency/physical/review/README.md) bounds the mean occupation probability of any such law strictly between 0.229 and 0.2415.
 
+The [joint occupation test](consistency/joint/README.md) shows that such a law would encounter more than 3.135 intact squares per step on average. It would take the earlier route around a square on more than 20.28% of consecutive step pairs. The [signed response construction](consistency/joint/flow.md) also recovers branching probabilities from one joint law and its response across all orders of the same neighbors.
+
 ## Unit activity
 
 How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.
