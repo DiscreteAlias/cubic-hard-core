@@ -17,13 +17,14 @@ python3 verify.py all
 |---|---|
 | `quick` | Restore and hash the evidence, check consecutive coverage totals, enumerate low-pin gate tests, verify the ten-field and 51-field obstructions and run two standalone rational calculations |
 | `profiles` | Restore, hash and check coverage, then check the recorded sweeps for the three profiles, including the two standalone calculations |
+| `endpoints` | Independently recount the three full balls and compare occupied and total counts with both certificates |
 | `radii` | Compile and run the [distance-five](radii/five/README.md) and [distance-six](radii/six/README.md) certificates and compare fresh integer counts to the records |
 | `mixing` | Reconstruct and check all four intervals of the [strong spatial mixing bound](mixing/README.md) |
 | `all` | Combine `mixing` and `radii` with the recorded gate, field and profile checks |
 | `recount` | Run the gate and field checks with fresh C++ integer counts, plus the standalone calculations |
 | `extract PATH` | Create and check a persistent, fully decompressed copy at a new path |
 
-For `mixing`, `radii`, `all` and `recount`, also install `g++` and `libgmp-dev`. The `radii` command works without expanding the profile archives. It compiles with assertions enabled in a temporary directory.
+For `endpoints`, `mixing`, `radii`, `all` and `recount`, also install `g++` and `libgmp-dev`. The `radii` command works without expanding the profile archives. It compiles with assertions enabled in a temporary directory.
 
 The recorded checks compare saved counts, geometric totals, screening traces, rational enclosures and threshold decisions. They do not regenerate each support's numerical intervals. The [numerical method](checks/fork/METHOD.md) explains the error controls, two integer transfers, change of pins and separate eleven-pin example.
 
@@ -41,6 +42,10 @@ Run `python3 verify.py radii`. This can take several minutes. All counting code 
 | [Final comparison](radii/six/mixed.md) | Recompute exterior counts, rederive the pending set and check every nonempty residual profile |
 
 The [recorded remainders](radii/six/mixed.out) belong to the combined inequality, so they are not differences in occupation probability. These checks are independent of the radius-three pin profiles.
+
+### Independent endpoint check
+
+The short command `python3 verify.py endpoints` also runs within `radii`. It checks the three full-ball probabilities used in both theorems. The [second counter](radii/crosscheck.cpp) fixes each root value separately, visits **odd** sites in increasing coordinate sum, and keeps only the even sites whose neighborhoods cross the current cut. Each bit records whether an earlier occupied odd neighbor has forced that even site vacant. On the final encounter, every still-unblocked even site contributes two choices. Sorting and summing equal states uses arbitrary-precision integers. The primary distance-six transfer visits **even** sites and tracks odd sites. The two counts must agree exactly for both root values. This short check covers the claimed values of the maxima. To check extremality, use `radii`.
 
 ## Mixing certificate
 

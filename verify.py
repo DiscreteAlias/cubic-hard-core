@@ -5,6 +5,7 @@ import hashlib
 import lzma
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -70,6 +71,24 @@ def restore(dest):
     check_coverage(dest)
 
 
+def check_endpoints(tmp):
+    """Compare an opposite-parity transfer to both finite certificates."""
+    root = ROOT / "radii"
+    exe = tmp / "crosscheck"
+    subprocess.run(["g++", "-O3", "-std=c++17", "-Wall", "-Wextra", "-ftrapv",
+                    root / "crosscheck.cpp", "-lgmpxx", "-lgmp", "-o", exe], check=True)
+    rows = subprocess.check_output([exe], cwd=tmp, text=True).splitlines()
+    fresh = [tuple(map(int, row.split())) for row in rows]
+    five = (root / "five" / "expected.txt").read_text().splitlines()
+    six = (root / "six" / "counts.txt").read_text().splitlines()
+    first = [tuple(map(int, re.findall(r"\d+", line))) for line in five
+             if line.startswith(("B3 (", "B4 ("))]
+    second = [tuple(map(int, line.split()[1:])) for line in six if line.startswith("p ")]
+    assert [r for r, _, _ in fresh] == [3, 4, 5]
+    assert fresh[:2] == first and fresh[1:] == second, "opposite-parity count mismatch"
+    print("PASS independent occupied and total counts for B3, B4 and B5", flush=True)
+
+
 def verify_radii(tmp):
     """Rebuild the independent-set transfers without using the saved tables."""
     root = ROOT / "radii"
@@ -116,6 +135,7 @@ def verify_radii(tmp):
             print(result.decode(), end="", flush=True)
     subprocess.run([sys.executable, "-I", "-B", root / "six" / "verify.py"],
                    cwd=tmp, check=True)
+    check_endpoints(tmp)
     print("PASS radii", flush=True)
 
 
@@ -143,7 +163,7 @@ def run(mode, dest):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", nargs="?", default="quick",
-                        choices=["quick", "profiles", "all", "recount", "radii", "mixing", "extract"])
+                        choices=["quick", "profiles", "all", "recount", "radii", "endpoints", "mixing", "extract"])
     parser.add_argument("destination", nargs="?", type=Path, help="new directory for extract")
     args = parser.parse_args()
     if sys.version_info < (3, 11) or not __debug__:
@@ -160,6 +180,9 @@ def main():
         parser.error("a destination is only valid with extract")
     else:
         with tempfile.TemporaryDirectory(prefix="cubic-hard-core-") as tmp:
+            if args.mode == "endpoints":
+                check_endpoints(Path(tmp))
+                return
             if args.mode in ("mixing", "all"):
                 env = dict(os.environ, LC_ALL="C")
                 for name in ("GRAPH_DIR", "CERT_DIR"):
