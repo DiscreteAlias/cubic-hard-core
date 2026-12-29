@@ -18,6 +18,10 @@ Updated 29 December 2026. For the whole cubic lattice the [proved uniform interv
 | Which paths are controlled at one on arbitrary regions? | For the prescribed orders, the sum for length $n$ paths with displacement at least $3n/10$ decays exponentially. Long segments with this property can also be combined. | [Signed directions and 952,984-row check](travel/README.md) |
 | What would settle the full lattice at one? | A strict level bound at one fixed length using true probabilities for all rooted induced regions would suffice. It is also necessary at some length. | [Response and block equivalence](physical/response.md) |
 
+## A stationary target for the remaining paths
+
+The [stationary criterion](physical/stationary.md) makes the remaining question precise. Take limits of actual recursions and choose a random step so that the distribution of the marked tree is unchanged on moving to the child. The greatest possible mean branching entropy minus mean log loss equals the exponential growth rate of the true level sums. It is at most zero. Strong spatial mixing fails exactly when a law attains zero. Such a law must visit five-child rows more than 15.6% of the time, have mean occupation probability at least 0.2 and have mean step of Manhattan norm below 0.292. The existence of an equality law is open.
+
 ## How the tests fit together
 
 A physical ordered prefix records the smaller graph arising from each successive deletion. The same lattice site can have different probabilities in different smaller graphs. Availability must agree wherever the deletion histories require it. An abstract radius-$r$ tree copies all the availability information on consecutive ball intersections, yet can assign conflicting values to a site after it leaves the ball. A failure on such trees can therefore be a failure of the proof method alone.

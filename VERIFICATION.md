@@ -36,10 +36,11 @@ OMP_NUM_THREADS=5 bash consistency/four/replay.sh project
 OMP_NUM_THREADS=4 bash consistency/aggregate/replay.sh all
 ~~~
 
-The [physical comparison](consistency/physical/README.md) uses two integer counters. The [displacement test](consistency/travel/README.md) uses a signed graph and a separate integer certificate. The consistency mode checks the physical comparison, the signed graph digest and both scalar calculations. Run the second command below for the full displacement calculation.
+The [physical comparison](consistency/physical/README.md) uses two integer counters. The [displacement test](consistency/travel/README.md) uses a signed graph and a separate integer certificate. The consistency mode checks the physical comparison, the signed graph digest and both scalar calculations. The second command checks the [stationary criterion](consistency/physical/stationary.md) constants. Run the last command below for the full displacement calculation.
 
 ~~~sh
 bash consistency/physical/replay.sh
+python3 consistency/physical/stationary.py
 OMP_NUM_THREADS=4 bash consistency/travel/replay.sh
 ~~~
 
