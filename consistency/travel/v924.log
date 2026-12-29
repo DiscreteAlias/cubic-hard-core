@@ -1,0 +1,10 @@
+reading weights for 952984 states
+round 0 tested 952984 failed 25155 CPU 15.4822
+maximum increase 10624
+round 1 tested 96281 failed 1092 CPU 19.5267
+maximum increase 384
+round 2 tested 3194 failed 4 CPU 19.641
+maximum increase 256
+round 3 tested 4 failed 0 CPU 19.6413
+checking all rows
+rows 952984 failed 0 CPU 32.3583 s

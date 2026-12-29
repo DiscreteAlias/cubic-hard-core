@@ -177,6 +177,9 @@ def verify_consistency():
     check(sys.executable, "-B", "three/reviews/gap/bounds.py")
     check("bash", "four/replay.sh", "quick")
     check("bash", "aggregate/replay.sh", "quick")
+    check("bash", "physical/replay.sh")
+    check("bash", "travel/replay.sh", "graph")
+    check("bash", ROOT / "mixing" / "extension" / "replay.sh", "quick")
     print("PASS consistency controls", flush=True)
 
 

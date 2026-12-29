@@ -1,0 +1,38 @@
+reading weights for 4749044 states
+round 0 tested 4749044 failed 1562912 CPU 69.5101
+maximum increase 315392
+round 1 tested 3655111 failed 1166583 CPU 186.927
+maximum increase 81792
+round 2 tested 3211921 failed 515118 CPU 252.942
+maximum increase 21504
+round 3 tested 1929041 failed 225800 CPU 291.794
+maximum increase 3840
+round 4 tested 967837 failed 101293 CPU 310.242
+maximum increase 1152
+round 5 tested 441850 failed 42667 CPU 318.815
+maximum increase 384
+round 6 tested 190102 failed 17912 CPU 323.585
+maximum increase 384
+round 7 tested 88826 failed 8473 CPU 326.021
+maximum increase 384
+round 8 tested 43980 failed 4060 CPU 326.81
+maximum increase 256
+round 9 tested 19682 failed 1903 CPU 327.243
+maximum increase 256
+round 10 tested 8126 failed 808 CPU 327.459
+maximum increase 256
+round 11 tested 3041 failed 282 CPU 327.578
+maximum increase 256
+round 12 tested 934 failed 81 CPU 327.667
+maximum increase 256
+round 13 tested 542 failed 42 CPU 327.718
+maximum increase 256
+round 14 tested 305 failed 35 CPU 327.739
+maximum increase 256
+round 15 tested 333 failed 29 CPU 327.785
+maximum increase 256
+round 16 tested 37 failed 2 CPU 327.787
+maximum increase 256
+round 17 tested 3 failed 0 CPU 327.808
+checking all rows
+rows 4749044 failed 0 CPU 395.741 s
