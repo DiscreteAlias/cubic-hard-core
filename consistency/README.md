@@ -26,7 +26,7 @@ The [stationary criterion](physical/stationary.md) makes the remaining question 
 
 The [joint occupation bounds](joint/README.md) require more than 3.135 intact squares on average and an early square route on more than 20.28% of consecutive step pairs. After vacating the current vertex, compare the probability all its neighbors are vacant with the product of their individual vacancy probabilities. The mean log ratio must exceed 0.00232. Physical path weight outside these bounds decays exponentially.
 
-If mixing fails, one can also [recover the step probabilities from signed cylinder masses](joint/flow.md). One collection of vacancy scores supplies increments for every ordering of the neighbors. Equation (2) there transports the signed masses between parent and child without dividing by a small step probability. The next finite test can impose this transport and the two ordinary occupation tests together. A unit cap from a single maximizing vertex need not persist after rerooting.
+If mixing fails, one can also [recover the step probabilities from signed cylinder masses](joint/flow.md). One collection of vacancy scores supplies increments for every ordering of the neighbors. Equation (2) there transports the signed masses between parent and child without dividing by a small step probability. The [five-site reduction](joint/projection.md) extracts both the early-route probability and the occupation products from radius-two moments on sets of at most five sites. A finite test can now impose these constraints together with the signed transport equation. A unit cap from a single maximizing vertex need not persist after rerooting.
 
 ## How the tests fit together
 

@@ -30,6 +30,8 @@ The [separate row checker](../audit/direct/README.md) uses an independently roun
 
 The graph is fixed. A different floating-point proposal is acceptable if both exact checks pass. Higher proposed endpoints of 0.97865 and 0.97870 did not pass their initial checks on this mesh. Those repair runs were stopped. This concerns two proposals only.
 
+A separate [search](trial65-search.log) on $[0.97855,0.97865]$ used the same 256-sample generator and 30 iterations. With the very same proposal on a finer checker mesh of $1/4000$, [40 repair rounds and a full pass](trial65-check.log) left **56,563 failing rows**. The first reported crossing failure was row 28 at right index 1175. The unsuccessful run used the positive branch with ceiling 97870000 and grid guards 120 and 2732. Its endpoints as checker inputs were 97855000 and 97865000. The unrepaired proposal's SHA-256 was `9bda219cf184f17b08ffea127c697e170e0f3c1605aa934f7d3d257769b32416`. These diagnostics provide a starting point for a longer repair attempt. They give no upper bound on mixing or on the method.
+
 ## Scalar implication
 
 Use the [selected-chord argument](../audit/scalar/scalar.md#transfer-to-larger-activities) with

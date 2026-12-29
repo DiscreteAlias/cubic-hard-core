@@ -6,6 +6,9 @@ trap 'rm -rf -- "$out"' EXIT
 export TMPDIR=$out OMP_NUM_THREADS=${OMP_NUM_THREADS:-3}
 unset PYTHONOPTIMIZE
 python3 -B check.py
+python3 -B projection.py > "$out/projection.log"
+cmp projection.log "$out/projection.log"
+cat "$out/projection.log" >&2
 src=../../mixing/walks.cpp
 echo "f13e142ce1549aac71ca6f1bacd6c956e4d360b2ab2d6ecea87a4945cc7779fc  $src" | sha256sum --quiet -c -
 flags=(-std=c++17 -O3 -Wall -fopenmp)
