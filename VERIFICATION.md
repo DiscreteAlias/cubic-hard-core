@@ -44,6 +44,14 @@ python3 consistency/physical/stationary.py
 OMP_NUM_THREADS=4 bash consistency/travel/replay.sh
 ~~~
 
+### Shared exteriors at stationarity
+
+Run the [joint occupation checks](consistency/joint/README.md#reproduce) separately. This regenerates the memory-eight graph, tests every count and both marked route inequalities, and checks the rational implications and small finite examples.
+
+~~~sh
+OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
+~~~
+
 ## Independent reviews
 
 Run these commands from the repository root. The first checks the revised [scalar implication through 0.9784223](mixing/audit/scalar/scalar.md). The next checks the [stationary review](consistency/physical/review/README.md) including the optional larger graph. The last two rebuild the [direct upper band and the geometric checks](mixing/audit/direct/README.md). The named output directory must be new. The review scripts are separate from the original modes.

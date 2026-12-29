@@ -22,6 +22,12 @@ Updated 29 December 2026. For the whole cubic lattice the [proved uniform interv
 
 The [stationary criterion](physical/stationary.md) makes the remaining question precise. Take limits of actual recursions and choose a random step so that the distribution of the marked tree is unchanged on moving to the child. The greatest possible mean branching entropy minus mean log loss equals the exponential growth rate of the true level sums. It is at most zero. Strong spatial mixing fails exactly when a law attains zero. Such a law must visit five-child rows more than 15.6% of the time, have mean occupation probability at least 0.2 and have mean step of Manhattan norm below 0.292. The [independent review](physical/review/README.md) strengthens these to a five-child frequency strictly between 23.6% and 80%, a mean occupation strictly between 0.229 and 0.2415 and a mean displacement norm below 0.29155. The existence of an equality law is open.
 
+### Joint laws and stationary flow
+
+The [joint occupation bounds](joint/README.md) require more than 3.135 intact squares on average and an early square route on more than 20.28% of consecutive step pairs. After vacating the current vertex, compare the probability all its neighbors are vacant with the product of their individual vacancy probabilities. The mean log ratio must exceed 0.00232. Physical path weight outside these bounds decays exponentially.
+
+If mixing fails, one can also [recover the step probabilities from signed cylinder masses](joint/flow.md). One collection of vacancy scores supplies increments for every ordering of the neighbors. Equation (2) there transports the signed masses between parent and child without dividing by a small step probability. The next finite test can impose this transport and the two ordinary occupation tests together. A unit cap from a single maximizing vertex need not persist after rerooting.
+
 ## How the tests fit together
 
 A physical ordered prefix records the smaller graph arising from each successive deletion. The same lattice site can have different probabilities in different smaller graphs. Availability must agree wherever the deletion histories require it. An abstract radius-$r$ tree copies all the availability information on consecutive ball intersections, yet can assign conflicting values to a site after it leaves the ball. A failure on such trees can therefore be a failure of the proof method alone.
