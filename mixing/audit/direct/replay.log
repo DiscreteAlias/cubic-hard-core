@@ -1,0 +1,71 @@
+reading weights for 4749044 states
+1 max 1.000626087 minsl -0.2194786072
+2 max 0.9535048008 minsl -0.1052695215
+3 max 1.130920887 minsl -0.1324150562
+4 max 1.021192551 minsl -0.136743784
+5 max 1.031008244 minsl -0.05708545446
+6 max 1.021102667 minsl -0.05364775658
+7 max 0.9982180595 minsl -0.02637887001
+8 max 1.011212945 minsl -0.01869046688
+9 max 1.002319574 minsl -0.01405763626
+10 max 1.003388643 minsl -0.006668373942
+11 max 1.004849672 minsl -0.00734937191
+12 max 1.000602841 minsl -0.005783438683
+13 max 1.001475692 minsl -0.002274781466
+14 max 0.9996135235 minsl -0.004012584686
+15 max 0.9983615875 minsl -0.001544103026
+16 max 0.9999744296 minsl -0.001580953598
+17 max 0.9996968508 minsl -0.001662969589
+18 max 0.9998849034 minsl -0.002623796463
+19 max 0.9999930859 minsl -0.002099871635
+20 max 0.999776125 minsl -0.001974105835
+21 max 0.9998850822 minsl -0.001062631607
+22 max 0.9998545051 minsl -0.002023935318
+23 max 0.9998492599 minsl -0.00182890892
+24 max 0.9998878837 minsl -0.0008971691132
+25 max 0.9998657703 minsl -0.001463770866
+26 max 0.9998753071 minsl -0.003983736038
+27 max 0.9998756051 minsl -0.002011537552
+28 max 0.9998684525 minsl -0.001426696777
+round 0 tested 4749044 failed 1562912
+maximum increase 315392
+round 1 tested 3655111 failed 1166583
+maximum increase 81792
+round 2 tested 3211921 failed 515118
+maximum increase 21504
+round 3 tested 1929041 failed 225800
+maximum increase 3840
+round 4 tested 967837 failed 101293
+maximum increase 1152
+round 5 tested 441850 failed 42667
+maximum increase 384
+round 6 tested 190102 failed 17912
+maximum increase 384
+round 7 tested 88826 failed 8473
+maximum increase 384
+round 8 tested 43980 failed 4060
+maximum increase 256
+round 9 tested 19682 failed 1903
+maximum increase 256
+round 10 tested 8126 failed 808
+maximum increase 256
+round 11 tested 3041 failed 282
+maximum increase 256
+round 12 tested 934 failed 81
+maximum increase 256
+round 13 tested 542 failed 42
+maximum increase 256
+round 14 tested 305 failed 35
+maximum increase 256
+round 15 tested 333 failed 29
+maximum increase 256
+round 16 tested 37 failed 2
+maximum increase 256
+round 17 tested 3 failed 0
+checking all rows
+rows 4749044 failed 0
+reading weights for 4749044 states
+checking all rows
+rows 4749044 failed 0
+VERIFIED 4749044 rows on [97770048,97840000] / 100000000
+VERIFIED 4749044 rows on [97770048,97840000] / 100000000

@@ -1,0 +1,11 @@
+Band [97770048,97840000] / 100000000
+Degree counts 0..5 1 84857 452108 1148121 1567737 1496220
+Coefficient range [-255039024,146572256] / 100000000
+Largest absolute corrected intercept 761159891 / 100000000
+Minimum leaf lower bound 4583 / 100000000
+Endpoint tests 5314319392
+Cells 5304906163
+Reselections 136731976
+Two-line overlap tests 16643415
+Chord slack at least 2370 / 100000000
+PASS 4749044 rows

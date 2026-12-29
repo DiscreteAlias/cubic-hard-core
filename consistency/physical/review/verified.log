@@ -1,0 +1,4 @@
+Original scalar implications pass. Signed threshold < 0.29155 (conditional on signed rows).
+Mean occupation < 0.2415. Bernstein intervals: 1 1 5 1 2
+770 rows. Mean occupation > 0.2263. 0.205 < five-child frequency < 0.821.
+29254 rows. Mean occupation > 0.229. 0.236 < five-child frequency < 0.800.

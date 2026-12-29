@@ -1,0 +1,12 @@
+one child -> accepted
+same child twice -> rejected (endpoint violation row 0 d 2)
+missing highest intercept -> rejected (weight length)
+trailing certificate byte -> rejected (trailing weight data)
+trailing graph field -> rejected (trailing graph data)
+out-of-range child -> rejected (ERROR child)
+above activity guard -> rejected (lambda range)
+out-of-range coefficient -> rejected (coefficient range)
+leaf below minimum -> rejected (leaf violation row 1 k 9)
+proper subset -> rejected (endpoint violation row 0 d 1)
+line crossing -> rejected (crossing violation row 0 d 1 j 467)
+line crossing after raising the parent -> accepted

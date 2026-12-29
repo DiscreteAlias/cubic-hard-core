@@ -1,0 +1,16 @@
+Frames 24 proper, 24 reflected
+Affine frame checks 1200, last-choice set checks 240
+Forbidden words of length 4: 60
+Forbidden words of length 6: 377
+Forbidden words of length 8: 3290
+Forbidden words of length 10: 35658
+Forbidden words of length 12: 437502
+Forbidden words of length 14: 5838633
+Forbidden words of length 15: 4815394
+Direct rejections 11130914
+Inherited rejections 17282482
+Allowed transitions 73468699
+Initial class 1
+PASS 20376419 prefixes, 4749044 classes
+forbid three straight steps -> rejected (invalid first-deletion rejection)
+duplicate one quotient edge -> rejected (child multiset mismatch)
