@@ -6,6 +6,17 @@ How much can a small window tell us about the hard-core model just outside it? I
 
 [Seven-page overview](docs/outward-moves.pdf) · [Proof of the identification theorem](checks/fork/IDENTIFICATION.md) · [Numerical results](checks/fork/RESULT.md) · [Verification guide](VERIFICATION.md) · [Coverage record](docs/coverage.md)
 
+## Extremal boundary influence
+
+Fix the origin and let the boundary be the retained sites at ambient Manhattan distance $r$. At unit activity, how far apart can two assignments there push the root occupation probability? Interior holes are deletions. Write $p_i$ for the full radius-$i$ ball's root probability.
+
+| Distance | Verified domain | Maximum difference |
+|---|---|---:|
+| [Five](radii/five/README.md) | Every induced interior containing the root | $p_4-p_3 = 0.381459828013\ldots$ |
+| [Six](radii/six/README.md) | All outer subsets with the inner radius-three ball intact | $p_4-p_5 = 0.365326397358\ldots$ |
+
+In each stated domain equality requires a full interior. The retained boundary must cover every site one shell inward, so some boundary deletions can tie. The distance-six calculation includes all $2^{66}$ fourth-shell masks. Mixed interior deletions at distance six remain outside this certificate. The [coverage record](docs/coverage.md) tracks which earlier claims have been reconstructed.
+
 ## A three-pin obstruction
 
 Write $B_r$ for the ball of graph radius $r$ about the origin, and $L_r$ for its last shell. For a probability law $P$, signed measure $D$ and event $E$ fixing some spins, put $S(E)=D(E)/P(E)$. For a query $q$ with both branches possible, test
@@ -56,7 +67,8 @@ On Linux with Python 3.11 or newer, Bash and GNU core utilities, run from the re
 
 ~~~sh
 python3 verify.py quick
+python3 verify.py radii
 python3 verify.py all
 ~~~
 
-`quick` checks restored file digests, gate identification, the ten-field and 51-field certificates and two standalone arithmetic checks. `all` also checks the recorded scans for all three profiles. Neither command repeats the exhaustive searches. For fresh C++ counts, resource requirements and full sweeps, see [VERIFICATION.md](VERIFICATION.md).
+`quick` checks restored file digests, gate identification, the ten-field and 51-field certificates and two standalone arithmetic checks. `radii` rebuilds the independent-set counts with GNU C++17 and GMP. `all` includes the radius calculations and checks the recorded scans for all three profiles. These commands do not repeat the exhaustive profile searches. For fresh C++ counts, resource requirements and full sweeps, see [VERIFICATION.md](VERIFICATION.md).

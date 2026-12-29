@@ -1,0 +1,8 @@
+B1 masks up to symmetry = 10
+B1,B2 passing p2 - p3 > 381459828/1000000000 = 2187 labeled, 87 orbits
+B3 (root, total) = (801430887759, 25149948757534)
+B4 (root, total) = (38720742310318440470717921, 93680892710744329246381921)
+Full gap lies in [381459828012, 381459828014] / 10^12
+Active cardinalities checked = 3232
+Intervals = 3515, base 664, pairs 2753, triples 98, maximum depth 5
+PASS. Every proper inner mask has gap <= 381459828/1000000000.

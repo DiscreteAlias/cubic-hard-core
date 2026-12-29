@@ -1,0 +1,5 @@
+400 profiles 1 loss below 74/1000000
+310 profiles 128 loss below 405/1000000
+220 profiles 64 loss below 598/1000000
+211 profiles 256 loss below 1009/1000000
+PASS five-ball deletion costs

@@ -70,6 +70,30 @@ def restore(dest):
     check_coverage(dest)
 
 
+def verify_radii(tmp):
+    """Rebuild the independent-set transfers without using the saved tables."""
+    root = ROOT / "radii"
+    for tag, source, record in (
+        ("five", "verify_r5.cpp", "expected.txt"),
+        ("six", "data.cpp", "counts.txt"),
+        ("six", "local.cpp", "result.txt"),
+    ):
+        src = root / tag / source
+        exe = tmp / src.stem
+        print("Rebuilding", src.relative_to(ROOT), flush=True)
+        libs = ["-lgmpxx", "-lgmp"] if tag == "six" else []
+        subprocess.run(["g++", "-O3", "-std=c++17", "-Wall", "-Wextra",
+                        "-ftrapv", src, "-o", exe, *libs], check=True)
+        result = subprocess.check_output([exe], cwd=tmp)
+        if result != (src.parent / record).read_bytes():
+            raise ValueError(f"regenerated output disagrees with {tag}/{record}")
+        if record != "counts.txt":
+            print(result.decode(), end="", flush=True)
+    subprocess.run([sys.executable, "-I", "-B", root / "six" / "verify.py"],
+                   cwd=tmp, check=True)
+    print("PASS radii", flush=True)
+
+
 def run(mode, dest):
     env = dict(os.environ, LC_ALL="C", PYTHONDONTWRITEBYTECODE="1")
     for key in ("PYTHONOPTIMIZE", "PYTHONPATH", "WORK", "CHECK4", "SAVE_BLOCK", "MIXED_RAM"):
@@ -94,7 +118,7 @@ def run(mode, dest):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", nargs="?", default="quick",
-                        choices=["quick", "profiles", "all", "recount", "extract"])
+                        choices=["quick", "profiles", "all", "recount", "radii", "extract"])
     parser.add_argument("destination", nargs="?", type=Path, help="new directory for extract")
     args = parser.parse_args()
     if sys.version_info < (3, 11) or not __debug__:
@@ -111,6 +135,10 @@ def main():
         parser.error("a destination is only valid with extract")
     else:
         with tempfile.TemporaryDirectory(prefix="cubic-hard-core-") as tmp:
+            if args.mode in ("radii", "all"):
+                verify_radii(Path(tmp))
+            if args.mode == "radii":
+                return
             dest = Path(tmp) / "checks"
             restore(dest)
             run(args.mode, dest)
