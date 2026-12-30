@@ -1,0 +1,5 @@
+Exceptional cases by (d_k,d_m) [((3, 2), 10), ((3, 3), 18), ((4, 2), 6)]
+(3, 3) c 320/63 C 27/2 A 173 discriminant -116/169
+(3, 2) c 32/7 C 26 A 103 discriminant -95/16
+(4, 2) c 576/65 C 26 A 174 discriminant -95/16
+Named intervening-arm checks PASS
