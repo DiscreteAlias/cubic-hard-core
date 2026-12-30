@@ -12,6 +12,8 @@ The last condition holds when the entire allowed fourteen-site shell is present.
 
 [An obstruction to averaging](mixture.md) uses two nested physical regions with the same radius-three neighborhood. Their mixture passes the earlier odds checks but a three-site test one shell farther out excludes it.
 
+The [independent reconstruction](audit/README.md) excludes the same mixture using only single and pair probabilities within radius two. It also tightens the three upper bounds above to 0.24667751, 0.246485353 and 0.246324125, respectively, by computing the tangent corrections exactly.
+
 ## A finite conditional relaxation
 
 Use coordinates in the **destination** frame. Write $A=Y$ and $B=Z$. The order in symbols is $(2,0,4,3,1)$, with $A$ last. The four inaccessible offsets at distance two are $-2X,-X-Y,-X+Y,-X+Z$ as in the [turn calculation](../turn2.md). The back-axis site $-2X$ is outside the visible shell even if present. Of the fourteen remaining offsets, precisely

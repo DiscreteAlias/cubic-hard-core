@@ -53,10 +53,11 @@ OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
 bash consistency/feasibility/replay.sh
 ~~~
 
-The [direct jump bound](consistency/reversals/jumps/README.md) uses GNU C++17 with OpenMP, Python 3.11 or later, Bash and GNU core utilities. This runs two integer checkers on the regenerated weights, including individual mask checks on a finer grid and the two destination restrictions.
+The [direct jump bound](consistency/reversals/jumps/README.md) uses GNU C++17 with OpenMP, Python 3.11 or later, Bash and GNU core utilities. The first script runs two integer checkers on the regenerated weights, including individual mask checks on a finer grid and the two destination restrictions. The [independent audit](consistency/reversals/jumps/audit/README.md) verifies the walk by deleted-site witnesses and the inequalities in the parent variable.
 
 ~~~sh
 bash consistency/reversals/jumps/replay.sh
+bash consistency/reversals/jumps/audit/replay.sh
 ~~~
 
 To replay the three [zero-score crossing bounds](consistency/reversals/README.md), including the [exclusion of confinement to full two-balls](consistency/reversals/outside.md), use GNU C++17, Bash, GNU core utilities and Python 3.11 or later. The final checks are integer comparisons on both bit values of every nonempty subrow.
@@ -112,6 +113,13 @@ Check the [two-region mixture and the next conditional exclusion](consistency/re
 ~~~sh
 python3 -B consistency/reversals/odds/mixture.py
 python3 -B consistency/reversals/odds/eliminate.py
+~~~
+
+A [separate reconstruction](consistency/reversals/odds/audit/README.md) checks the radius-two pair exclusion and the sharper tangent bounds with Python 3.11 or later.
+
+~~~sh
+python3 -B consistency/reversals/odds/audit/verify.py
+python3 -B consistency/reversals/odds/audit/tangent.py
 ~~~
 
 For [physical one-hole examples](consistency/reversals/holes/witness.md), including the extension by a ray and the conditional odds checks, use Python 3.10 or later.
