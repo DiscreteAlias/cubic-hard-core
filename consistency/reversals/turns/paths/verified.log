@@ -1,0 +1,10 @@
+412340 rejected exits, 6177646 absence requirements, width 28, radius 7
+21882352 pullbacks, 4084872 immediate deletions, no initial condition beyond the missing back neighbor
+22430 core rows, lower 208669504/1600000000, global cap 64574371/100000000
+166913 four-child candidates, slack 9662320/1600000000, line 32 cap 39278735/100000000
+Full sweep 359225 rows, 166913 sources, degree sum at most 8
+One-step Q=999300/1000000, two-step cap 997000/1000000 PASS
+Cell enclosures and rewards pass. Zero-score frequency exceeds 1/5268.
+17664 free profiles x 4 incoming symbols, 384 profiles containing the core at (Y,3)
+Excess at core 41214 minimum expected charge 165425/4
+Potential at most -184600 PASS
