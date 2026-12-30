@@ -52,6 +52,16 @@ A [conditional occupation bound](reversals/outside.md) now rules out confinement
 
 [A four-site test at turn 2](reversals/turn2.md) excludes a local law with positive potential and $p\sum_i p_i>0.245697$. This law survives even positive association under arbitrary pins. The conditional odds at a shell-two site reveal the inconsistency when one neighbor is vacant and two remote sites are occupied.
 
+### What is forced on consecutive turns?
+
+The [independent audit](reversals/jumps/audit/README.md) verifies all three jump frequencies. The [geometry calculation](reversals/turns/geometry/README.md) gives the sharp rise on each turn with arbitrarily long past and future. In every stationary equality law a direct jump from four children to at most four occurs with probability above $1/765$. The expected positive variation on these jumps exceeds 240.9059.
+
+A [memory-ten calculation](reversals/turns/README.md) forces the actual path through a shared square after a turning jump from four children to at most three. Requiring a source with $V\le-184320$ [still gives frequency above $1/6147$](reversals/turns/outside.md). The [local minimum](reversals/turns/geometry/square.md) over all continued square events lies slightly lower at 184319.11684210…. Close to this minimum two routes carry the signed mass to one exterior component in an exact proportion.
+
+The [joint response comparison](reversals/turns/response.md) works across arbitrary earlier vacancy sets on both arms. A late route forces the earlier branch to carry at least $17/642$ of the late route's mass. For an early route via a child with at most three exits, the intervening branches through the later one collectively carry at least $149/2176$ of the early route's mass. This applies to the signed optimizer constructed under failure of mixing. A remote perturbation illustrates why the second comparison uses a sum.
+
+In the [five-child odds example](reversals/odds/mixture.md) the two physical components agree through radius three. Their mixture satisfies the elementary odds comparisons through radius two, but [two different pins on a common geometry](reversals/odds/audit/README.md) exclude it using just singles and pairs on seven sites within that same two-ball.
+
 ## How the tests fit together
 
 A physical ordered prefix records the smaller graph arising from each successive deletion. The same lattice site can have different probabilities in different smaller graphs. Availability must agree wherever the deletion histories require it. An abstract radius-$r$ tree copies all the availability information on consecutive ball intersections, yet can assign conflicting values to a site after it leaves the ball. A failure on such trees can therefore be a failure of the proof method alone.

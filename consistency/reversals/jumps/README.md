@@ -102,3 +102,5 @@ A [second derivation and checker](audit/README.md) certifies all three frequenci
 ## Sharp rises with continuation
 
 The [full local geometry and conditional counts](../turns/geometry/README.md) give the minimum rise separately on each turning symbol. The same computation bounds the source potential by $-184293.023$ on all of $L$ with arbitrarily long past and future. In a stationary equality law the expected positive variation on $J$ therefore exceeds 240.9059.
+
+A [further restriction](../turns/README.md) requires the path to take a shared square exit immediately after the jump on consecutive turns. A memory-ten calculation gives frequency above $1/6147$ on this smaller event and [outside both near-minimum cores](../turns/outside.md).
