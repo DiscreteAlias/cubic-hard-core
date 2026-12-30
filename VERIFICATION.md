@@ -70,6 +70,7 @@ python3 -B consistency/reversals/turns/geometry/verify.py
 python3 -B consistency/reversals/turns/geometry/sharp.py
 python3 -B consistency/reversals/turns/geometry/square.py
 python3 -B consistency/reversals/turns/geometry/single.py
+python3 -IB consistency/reversals/turns/cores/check.py
 ~~~
 
 To replay the three [zero-score crossing bounds](consistency/reversals/README.md), including the [exclusion of confinement to full two-balls](consistency/reversals/outside.md), use GNU C++17, Bash, GNU core utilities and Python 3.11 or later. The final checks are integer comparisons on both bit values of every nonempty subrow.
