@@ -20,6 +20,8 @@ A [third passage calculation](outside.md) forces upward crossings at each level 
 
 The analogous implication at [the other turn](turn2.md) is obstructed by a mixture that satisfies the interior flips and conditional positive association. A four-site conditional odds test excludes it.
 
+Two independent reconstructions strengthen these results. The [walk audit](audit/balls/README.md) gives probability greater than $1/13844$ throughout $[-6247,0]$. The [occupation audit](audit/four/README.md) excludes the mixture using just two joint probabilities on three sites, even after averaging over exteriors.
+
 ## Two sets of rows
 
 Let $l$ be the previous symbol, $y$ the set of present children and $d=|y|$. Use symbols $0,1,2,3,4$ in order for $+X,+Y,-Y,+Z,-Z$ in the incoming frame. Write $H$ for the union of the following conditions.

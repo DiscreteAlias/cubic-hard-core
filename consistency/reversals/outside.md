@@ -1,5 +1,7 @@
 # Reversals cannot be confined to full two-balls
 
+[An independent walk construction sharpens the frequency and level range.](audit/balls/README.md)
+
 Fix unit activity, the prescribed moving-frame orders and the [ordinary potential](../feasibility/ordinary.md) $V$. A state is **full** when it has all five forward neighbors and all seventeen visible second-shell sites. There are no conditions on its exterior. In particular the number of exterior sites touching the core can be any value.
 
 **Theorem.** Under every physical stationary zero-score law carrying the ordinary occupations, for each $-4000\le h\le0$,
