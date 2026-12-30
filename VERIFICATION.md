@@ -53,6 +53,13 @@ OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
 bash consistency/feasibility/replay.sh
 ~~~
 
+The independent [joint optimization check](consistency/feasibility/audit/pool.md) and [ordinary pair classification](consistency/feasibility/audit/drift.md) reconstruct the measurements from the original input files. Both need only standard Python 3.11 or later, with assertions enabled.
+
+~~~sh
+python3 -B consistency/feasibility/audit/pool.py
+python3 -B consistency/feasibility/audit/check_drift.py
+~~~
+
 ## Independent reviews
 
 Run these commands from the repository root. The first checks the revised [scalar implication through 0.9784223](mixing/audit/scalar/scalar.md). The next checks the [stationary review](consistency/physical/review/README.md) including the optional larger graph. The last two rebuild the [direct band through 0.9784 and the geometric checks](mixing/audit/direct/README.md). The named output directory must be new. The review scripts are separate from the original modes.

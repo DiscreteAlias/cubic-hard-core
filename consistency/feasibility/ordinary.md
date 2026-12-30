@@ -2,6 +2,8 @@
 
 Keep the 795 [ordinary radius-two templates](README.md#geometry-and-additional-equations), with the incoming symbol and order. Allow any step distribution, even one unrelated to a signed response. We now use one-site and two-site occupations grouped by **both** the number of available children and the incoming symbol. These tests rule out every mixture of the templates and an explicit neighborhood of them.
 
+The [independent audit](audit/drift.md) verifies every edge by a second calculation and proves that exactly four pairs suffice in this family of linear tests.
+
 ## Edge measurements
 
 At a state $x$ let $l$ be the previous symbol and $d$ the number of children. For a bit mask $S$ put $m_S=P(H_S)$, the probability that all selected neighbors are occupied. Bits 0 through 4 represent $+X,+Y,-Y,+Z,-Z$ in the current frame. The empty mask has value one. A missing neighbor selected in $S$ makes $m_S=0$.
