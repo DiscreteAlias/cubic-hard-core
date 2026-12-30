@@ -161,6 +161,7 @@ void extras(const vector<Node>& walk,const vector<Heights>& H) {
     cout<<four<<" four-child candidates, slack "<<delta<<"/1600000000, line 32 cap "<<second<<"/100000000\n";
     assert(near==22430 && four==166913 && low>=160000000 && delta>=0 && upper<=65000000 && second<=40000000);
 }
+#ifndef TURNS_VERIFY_LIBRARY
 int main(int argc,char** argv) {
     assert(argc==4 || argc==5);
     auto g=read_table(argv[1]);
@@ -229,3 +230,4 @@ int main(int argc,char** argv) {
     }
     abort();
 }
+#endif
