@@ -100,6 +100,12 @@ bash consistency/reversals/holes/peaks.sh
 python3 -B consistency/reversals/holes/attain.py consistency/reversals/holes/peaks.log
 ~~~
 
+For [physical one-hole examples](consistency/reversals/holes/witness.md), including the extension by a ray and the conditional odds checks, use Python 3.10 or later.
+
+~~~sh
+python3 -B consistency/reversals/holes/witness.py
+~~~
+
 The [two-field obstruction at turn 2](consistency/reversals/turn2.md) needs only the Python standard library.
 
 ~~~sh
