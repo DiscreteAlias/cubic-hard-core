@@ -94,3 +94,7 @@ The [rational grid](../gates/grid.py) and [error estimates](../gates/weights.md#
 ## Replay
 
 Use `bash consistency/reversals/jumps/replay.sh` with GNU C++17, OpenMP, Python 3.11 or later, Bash and GNU core utilities. The script runs both integer tests, including the tighter pass for $J$ and the two restricted events. See the [recorded output](verified.log). A different floating-point proposal must still pass all exact comparisons.
+
+## Independent verification
+
+A [second derivation and checker](audit/README.md) certifies all three frequencies by a separate verification of the walk and a different grid in the parent occupation variable. On the four-child sources alone the conditional star calculation strengthens the bound to $V\le-1594073/9$. This gives expected positive variation above $93769/405$ on $J$ at zero score.
