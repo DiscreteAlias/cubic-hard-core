@@ -4,7 +4,7 @@ Consider a four-child source with a one-exit arm $i$, whose exit $x$ is shared w
 
 With two visible sites, [joint exterior odds](named.md) force $a_k\ge a_i/7$ for any order. With one visible site the two $x$ arms have no other exits. The same arm formulas, with the second site absent and odds $R$ at $x$ after removing the arms, give earlier-to-later ratio $2(1+R)/(4+R)$ whenever either mass is positive. The response in the second step through $k$ is a different quantity. It [can already vanish at two sites](named.md#a-cutoff-on-the-second-step).
 
-The [earlier example](../response.md#why-the-interval-of-competitors-matters) gives the sharp failure at three sites. Here we vary the fourth arm to obtain one family with three, four and five sites. At five sites it gives **nine paths of length two and $a_i>1/40$** with $a_k=0$. This is a local obstruction to a comparison of two specified branches. The example gives no stationary law or divergent response.
+The [earlier example](../response.md#why-the-interval-of-competitors-matters) gives the sharp failure at three sites. Here we vary the fourth arm to obtain one family with three, four and five sites. At five sites it gives **nine paths of length two and $a_i>1/40$** with $a_k=0$. This is a local obstruction to a comparison of two specified branches. The example gives no stationary law or divergent response. The [full classification](five.md) treats all 366 labeled five-site cases at nine paths.
 
 ## Induced geometry
 
