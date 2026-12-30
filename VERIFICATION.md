@@ -100,6 +100,13 @@ bash consistency/reversals/holes/peaks.sh
 python3 -B consistency/reversals/holes/attain.py consistency/reversals/holes/peaks.log
 ~~~
 
+Check the [turn-2 tangent inequalities and conditional combinations](consistency/reversals/odds/README.md) with Python 3.11 or later.
+
+~~~sh
+python3 -B consistency/reversals/odds/checkcap.py
+python3 -B consistency/reversals/odds/lower.py
+~~~
+
 For [physical one-hole examples](consistency/reversals/holes/witness.md), including the extension by a ray and the conditional odds checks, use Python 3.10 or later.
 
 ~~~sh

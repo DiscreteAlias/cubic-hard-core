@@ -26,6 +26,8 @@ Two independent reconstructions strengthen these results. The [walk audit](audit
 
 With [exactly one missing visible second-shell site](holes/holes.md), there are 29 possible hole and exit pairs for crossing zero. Each can occur with arbitrarily deep continuation. At the last turn $(1,5)$ only **18** sets of present shell sites can give $V\ge0$, even allowing arbitrary exteriors.
 
+At a five-child destination reached by $(0,2)$ with $V\ge0$, [conditional odds and a tangent inequality](odds/README.md) give $p\sum_i p_i<0.246486$. A [physical one-hole construction](holes/witness.md) gives a lower bound above 0.2452236.
+
 ## Two sets of rows
 
 Let $l$ be the previous symbol, $y$ the set of present children and $d=|y|$. Use symbols $0,1,2,3,4$ in order for $+X,+Y,-Y,+Z,-Z$ in the incoming frame. Write $H$ for the union of the following conditions.
