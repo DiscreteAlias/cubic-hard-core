@@ -1,5 +1,7 @@
 # A four-site test at the other turn
 
+[An independent enumeration also gives a linear exclusion on three sites.](audit/four/README.md)
+
 The [crossing proof](outside.md) uses the implication $V\ge-4000\Rightarrow p\sum_i p_i\le0.2332$ at a five-child row with incoming symbol 1. Could the same local strategy handle the original turn, symbol 2? There is an obstruction even on the precise geometry reached after the pair $(0,2)$.
 
 **Result.** A positive mixture of conditional radius-two laws on this geometry has

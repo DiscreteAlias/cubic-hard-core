@@ -59,6 +59,13 @@ To replay the three [zero-score crossing bounds](consistency/reversals/README.md
 bash consistency/reversals/replay.sh
 ~~~
 
+For the [independent walk audit](consistency/reversals/audit/balls/README.md) and the [three-site inequality](consistency/reversals/audit/four/README.md), use Python 3.10 or later and GNU C++17.
+
+~~~sh
+bash consistency/reversals/audit/balls/replay.sh .
+python3 -B consistency/reversals/audit/four/verify_turn2.py
+~~~
+
 The [two-edge distance and turn counts](consistency/reversals/match.md) use the same tools and Python 3.11 or later. For the star comparisons alone use the second command.
 
 ~~~sh
