@@ -1,0 +1,7 @@
+atoms ordinary laws=167, exits=769
+refit ordinary laws=209, exits=941
+third ordinary laws=209, exits=937
+fourth ordinary laws=210, exits=949
+All 3596 transitions PASS, minimum drift > 99883973/10^5
+Mean distance and finite segment bounds PASS
+Full two-ball control, symbol 2 drift = -228310119837131/855608057

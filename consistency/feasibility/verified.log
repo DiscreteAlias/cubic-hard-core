@@ -1,0 +1,181 @@
+atoms.txt, 22 labels after the seed
+167 equations, 167 joint atoms
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 30141429/10^12
+p in [2366292, 2366293] / 10^7
+logp in [-14705900, -14705899] / 10^7
+five in [5737203, 5737204] / 10^7
+squares in [67211611, 67211612] / 10^7
+A in [2791525, 2791526] / 10^7
+theta in [3035245, 3035246] / 10^7
+B in [8153654, 8153655] / 10^7
+gap in [1735091, 1735092] / 10^7
+L in [2265974, 2265975] / 10^7
+low-degree excess in [280428, 280429] / 10^7
+square excess in [214053, 214054] / 10^7
+Exact zero score, positive mixture, angular and signed transport PASS
+refit.txt, 32 labels after the seed
+209 equations, 209 joint atoms
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 157120/10^12
+p in [2371128, 2371129] / 10^7
+logp in [-14663333, -14663332] / 10^7
+five in [5703348, 5703349] / 10^7
+squares in [66135510, 66135511] / 10^7
+A in [2754390, 2754391] / 10^7
+theta in [2966950, 2966951] / 10^7
+B in [7871481, 7871482] / 10^7
+gap in [1688045, 1688046] / 10^7
+L in [2206403, 2206404] / 10^7
+J in [731157, 731158] / 10^7
+low in [243378, 243379] / 10^7
+low-degree excess in [113537, 113538] / 10^7
+square excess in [94450, 94451] / 10^7
+Exact zero score, positive mixture, angular and signed transport PASS
+third.txt, 32 labels after the seed
+209 equations, 209 joint atoms
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 15185440/10^12
+p in [2372390, 2372391] / 10^7
+logp in [-14680439, -14680438] / 10^7
+five in [5723524, 5723525] / 10^7
+squares in [64285152, 64285153] / 10^7
+A in [2687871, 2687872] / 10^7
+theta in [2957479, 2957480] / 10^7
+B in [7873323, 7873324] / 10^7
+gap in [1703455, 1703456] / 10^7
+L in [2232500, 2232501] / 10^7
+J in [1858024, 1858025] / 10^7
+low in [707077, 707078] / 10^7
+low-degree excess in [-106227, -106226] / 10^7
+square excess in [-7171, -7170] / 10^7
+Exact zero score, positive mixture, angular and signed transport PASS
+All 585 columns have priced excess > 0.000644255
+Absolute sum of coefficients including cost < 4538
+tight 66 equations on 66 columns
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 178607160/10^12
+p in [2372122, 2372123] / 10^7
+logp in [-14673530, -14673529] / 10^7
+five in [5608429, 5608430] / 10^7
+squares in [64415302, 64415303] / 10^7
+A in [2685871, 2685872] / 10^7
+theta in [2941231, 2941232] / 10^7
+B in [7874248, 7874249] / 10^7
+gap in [1708040, 1708041] / 10^7
+L in [2237717, 2237718] / 10^7
+J in [1663250, 1663251] / 10^7
+low in [538182, 538183] / 10^7
+low-degree excess in [-26859, -26858] / 10^7
+square excess in [6442, 6443] / 10^7
+no-square 66 equations on 66 columns
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 245455808/10^12
+p in [2372007, 2372008] / 10^7
+logp in [-14673069, -14673068] / 10^7
+five in [5641166, 5641167] / 10^7
+squares in [64515291, 64515292] / 10^7
+A in [2686685, 2686686] / 10^7
+theta in [2944555, 2944556] / 10^7
+B in [7862005, 7862006] / 10^7
+gap in [1707346, 1707347] / 10^7
+L in [2236650, 2236651] / 10^7
+J in [1565101, 1565102] / 10^7
+low in [567343, 567344] / 10^7
+low-degree excess in [-42216, -42215] / 10^7
+square excess in [16322, 16323] / 10^7
+no-ordinary 65 equations on 65 columns
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 139382581/10^12
+p in [2372517, 2372518] / 10^7
+logp in [-14664708, -14664707] / 10^7
+five in [5592979, 5592980] / 10^7
+squares in [64471064, 64471065] / 10^7
+A in [2681844, 2681845] / 10^7
+theta in [2945901, 2945902] / 10^7
+B in [7867428, 7867429] / 10^7
+gap in [1702356, 1702357] / 10^7
+L in [2230562, 2230563] / 10^7
+J in [1648635, 1648636] / 10^7
+low in [479937, 479938] / 10^7
+low-degree excess in [-5928, -5927] / 10^7
+square excess in [-840, -839] / 10^7
+omitted residual in [3468793, 3468794] / 10^10
+no-signed 65 equations on 65 columns
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 147963780/10^12
+p in [2373257, 2373258] / 10^7
+logp in [-14664087, -14664086] / 10^7
+five in [5616104, 5616105] / 10^7
+squares in [64477061, 64477062] / 10^7
+A in [2686931, 2686932] / 10^7
+theta in [2942871, 2942872] / 10^7
+B in [7866613, 7866614] / 10^7
+gap in [1714303, 1714304] / 10^7
+L in [2245822, 2245823] / 10^7
+J in [1671515, 1671516] / 10^7
+low in [495440, 495441] / 10^7
+low-degree excess in [-14469, -14468] / 10^7
+square excess in [-3872, -3871] / 10^7
+omitted residual in [-1984754, -1984753] / 10^10
+no-degree-pair 65 equations on 65 columns
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 16974943/10^12
+p in [2373281, 2373282] / 10^7
+logp in [-14658286, -14658285] / 10^7
+five in [5663231, 5663232] / 10^7
+squares in [63857505, 63857506] / 10^7
+A in [2686292, 2686293] / 10^7
+theta in [2929000, 2929001] / 10^7
+B in [7814505, 7814506] / 10^7
+gap in [1703993, 1703994] / 10^7
+L in [2233120, 2233121] / 10^7
+J in [2138152, 2138153] / 10^7
+low in [749606, 749607] / 10^7
+low-degree excess in [-150104, -150103] / 10^7
+square excess in [-58839, -58838] / 10^7
+omitted residual in [18250593, 18250594] / 10^10
+no-log-transport 65 equations on 65 columns
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 158942345/10^12
+p in [2375383, 2375384] / 10^7
+logp in [-14631845, -14631844] / 10^7
+five in [5506326, 5506327] / 10^7
+squares in [64167330, 64167331] / 10^7
+A in [2674806, 2674807] / 10^7
+theta in [2938013, 2938014] / 10^7
+B in [7829673, 7829674] / 10^7
+gap in [1692614, 1692615] / 10^7
+L in [2217949, 2217950] / 10^7
+J in [1686727, 1686728] / 10^7
+low in [498266, 498267] / 10^7
+low-degree excess in [-48154, -48153] / 10^7
+square excess in [-37717, -37716] / 10^7
+omitted residual in [20244239, 20244240] / 10^10
+Pooled separation and five deletion controls PASS
+Single coefficient replacement 116106883/1000000, 66 columns
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 168735599/10^12
+p in [2372131, 2372132] / 10^7
+logp in [-14672368, -14672367] / 10^7
+five in [5599579, 5599580] / 10^7
+squares in [64321637, 64321638] / 10^7
+A in [2685199, 2685200] / 10^7
+theta in [2938758, 2938759] / 10^7
+B in [7875846, 7875847] / 10^7
+gap in [1711834, 1711835] / 10^7
+L in [2243250, 2243251] / 10^7
+J in [1713369, 1713370] / 10^7
+low in [547440, 547441] / 10^7
+low-degree excess in [-32750, -32749] / 10^7
+square excess in [-1, 0] / 10^7
+Replacement square excess strictly between -28 and -26 times 10^-12
+All original columns and the entire ray from 116.106884 have excess > 5/10^12
+fourth.txt, 32 labels after the seed
+210 equations, 210 joint atoms
+Certified inverse defect < 1/2, weight radius < 10^-20, minimum weight > 19929770/10^12
+Four-child +Y ordinary residual in [-7666314, -7666313] / 10^9
+p in [2372282, 2372283] / 10^7
+logp in [-14681733, -14681732] / 10^7
+five in [5737305, 5737306] / 10^7
+squares in [64324968, 64324969] / 10^7
+A in [2694358, 2694359] / 10^7
+theta in [2964319, 2964320] / 10^7
+B in [7887162, 7887163] / 10^7
+gap in [1703565, 1703566] / 10^7
+L in [2233031, 2233032] / 10^7
+J in [1861404, 1861405] / 10^7
+low in [707172, 707173] / 10^7
+low-degree excess in [-104981, -104980] / 10^7
+square excess in [-6233, -6232] / 10^7
+Exact zero score, positive mixture, angular and signed transport PASS
