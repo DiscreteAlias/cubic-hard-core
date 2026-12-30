@@ -1,0 +1,10 @@
+22528 profiles x 4 symbols. Only nonnegative excess (3, (0, 1, 0), (8, 8, 8, 12), 120, 7614)
+Extra and third-neighbor minima 421176/31 157263/16
+Simultaneous z and t cost 2304823/248
+Two paths to (0, -2, 0) verified at 9 fugacities
+Two paths to (0, -2, 1) verified at 9 fugacities
+Two paths to (0, -1, 1) verified at 9 fugacities
+Power coefficients rounded down 0 1/2 reward 23/20 [23, 56, 39, 6, 1]
+Power coefficients rounded down 1/2 1 reward 23/20 [1, 1, 25, 55, 31]
+Power coefficients rounded down 0 1/5 reward 529/400 [31, 112, 140, 72, 11]
+Core tests PASS
