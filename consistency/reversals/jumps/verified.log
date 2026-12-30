@@ -1,0 +1,25 @@
+Star extrema  H >= 0  L+ <= -145613
+Two-ball inequalities  8192  minimum slack 1850463/74
+Five degree bounds, improved bound and power comparison passed
+Extended threshold and frequency passed
+3 steps 60
+5 steps 377
+7 steps 3290
+9 steps 35658
+11 steps 25160
+Trie size 119124
+Nonempty classes 29255
+0 changed 25812 deficit 5272928060
+1 changed 2937 deficit 1045526580
+2 changed 292 deficit 666994520
+3 changed 11 deficit 112366190
+4 changed 0 deficit -160820
+strict states 58510 cells 40605940 Q 9970 deficit -1690
+Frequency above 1/767 and positive variation above 189 verified
+Masks 506922 low 37514 high 415011
+Mask cells 703607736 bit cases 1407215472
+Parent lower bound 8007/800000000  Q=997/1000 PASS
+Masks 506922 low 37514 high 415011
+Mask cells 703607736 bit cases 1407215472
+Parent lower bound 8007/800000000  Q=996994/1000000 PASS
+Frequency above 1/765 and positive variation above 190 verified
