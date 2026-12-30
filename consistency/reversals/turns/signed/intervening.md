@@ -84,3 +84,5 @@ $$
 where the fraction increases up to $p=U$.
 
 Run `python3 -IB consistency/reversals/turns/signed/intervening.py` from the repository root for the [exact checks](intervening.py) and [recorded output](intervening.log).
+
+The [entropy bound](../shell/entropy.md) uses these coefficients with a path comparison and the joint odds of the five visible sites.
