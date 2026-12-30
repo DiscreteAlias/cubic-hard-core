@@ -12,6 +12,8 @@ The first two conditions are exactly the [consecutive-turn jump](../jumps/README
 
 ## Results
 
+**Updated frequency.** A [direct audit of the walk and interpolation](audit/README.md) gives $Q=0.9993$ with the same penalty $1/40$. The frequency exceeds **$1/5268$** even with both extra restrictions below. The original calculation at $Q=0.9994$ is retained for reproduction.
+
 For a stationary law of score $\sigma$, sample the given conditional action at each visited state, then step according to that action. With this convention
 $$
 \sigma-\Pr(E)\log 40\le\log(0.9994).
