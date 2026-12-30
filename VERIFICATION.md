@@ -53,7 +53,7 @@ OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
 bash consistency/feasibility/replay.sh
 ~~~
 
-The [direct jump bound](consistency/reversals/jumps/README.md) uses GNU C++17 with OpenMP, Python 3.11 or later, Bash and GNU core utilities. This runs two integer checkers on the regenerated weights, including individual mask checks on a finer grid.
+The [direct jump bound](consistency/reversals/jumps/README.md) uses GNU C++17 with OpenMP, Python 3.11 or later, Bash and GNU core utilities. This runs two integer checkers on the regenerated weights, including individual mask checks on a finer grid and the two destination restrictions.
 
 ~~~sh
 bash consistency/reversals/jumps/replay.sh
@@ -107,10 +107,11 @@ python3 -B consistency/reversals/odds/checkcap.py
 python3 -B consistency/reversals/odds/lower.py
 ~~~
 
-Check the [two-region mixture and the next conditional exclusion](consistency/reversals/odds/mixture.md) using only Python 3.11 or later.
+Check the [two-region mixture and the next conditional exclusion](consistency/reversals/odds/mixture.md) using only Python 3.11 or later. The second command independently checks the endpoint counts by variable elimination.
 
 ~~~sh
 python3 -B consistency/reversals/odds/mixture.py
+python3 -B consistency/reversals/odds/eliminate.py
 ~~~
 
 For [physical one-hole examples](consistency/reversals/holes/witness.md), including the extension by a ray and the conditional odds checks, use Python 3.10 or later.

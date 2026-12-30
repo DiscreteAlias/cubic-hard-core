@@ -28,3 +28,12 @@ g++ -Wall -Wextra -O3 -std=c++17 -march=native "$base/direct.cpp" -o direct
 ./direct walk.txt heights.txt --tight
 python3 -I -B -c 'assert 10*996994**765 < 1000000**765 and 145613 > 190*765'
 echo 'Frequency above 1/765 and positive variation above 190 verified'
+
+for test in --drop --turns; do
+    echo "Degree restriction $test"
+    ./propose "$test" <walk.txt >proposal.txt
+    ./check "$test" <walk.txt >heights.txt
+    ./direct walk.txt heights.txt "$test"
+done
+python3 -I -B -c 'assert 100*9984**2876 < 10000**2876 and 100*9994**7673 < 10000**7673'
+echo 'Frequency above 1/2876 for the degree drop and above 1/7673 for consecutive turns verified'

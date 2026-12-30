@@ -15,6 +15,20 @@ In particular, **zero score requires $\Pr(J)>1/765$**. On any lift carrying [ord
 
 This strengthens [exclusion of confinement to full two-balls](../outside.md). Even exempting **every edge touching a five-child state**, including every [one-hole source](../holes/holes.md), cannot remove the required upward jumps. There is no conclusion here about existence of a zero-score law.
 
+## The jump must also occur on consecutive turns
+
+The same stationary law satisfies the following **simultaneous** lower bounds at zero score. The events are nested, so their probabilities should not be added.
+
+| Event | Destination restriction in addition to $H$ | Penalty $\beta$ | $Q$ | Probability exceeds |
+|---|---|---:|---:|---:|
+| $J$ | None | $1/10$ | 0.996994 | $1/765$ |
+| $J_3$ | At most three children | $1/100$ | 0.9984 | $1/2876$ |
+| $J_T$ | At most three children and nonzero incoming symbol | $1/100$ | 0.9994 | $1/7673$ |
+
+Since the source is always in $L$, the last event requires two consecutive turns. The incoming edge and the crossing edge are both turns in the moving frame. Consecutive turns may use different coordinate planes. In particular, for the smaller events a four-child straight destination cannot supply the required rise. The argument does not infer that these transitions occur at fixed time intervals.
+
+For each row of the table the general inequality is $\sigma+\Pr(\text{event})\log\beta\le\log Q$. In the two restricted tests use the same low rule and replace the high rule, both in the physical event and in its certified subset, by the indicated intersection. Rows removed from the high rule are neutral. Every step of the proof below then applies with the corresponding penalty, contraction factor and newly computed heights.
+
 ## The walk inequality
 
 Use the [memory-eight compiler with extra words](../../../mixing/README.md#which-branches-are-impossible) already used for the stationary space. [Refine the quotient](compile.cpp) to preserve the incoming symbol and multiset of successor classes, counting each occurrence separately. The successor symbol identifies the step. The compiler checks this on every raw transition and verifies the final partition against the original rows. There are 119,123 nonempty raw labels and 29,255 classes. Any omitted subset of legal children is allowed.
@@ -30,13 +44,13 @@ The ordered vacancy identity gives these formulas, with $0\le s\le5\log2<3.47$. 
 $$
  U_{i,f}(t)=\min_{0\le k<36}\{D_{i,f,k}+b_k t\},\qquad b_k=(k-9)/8.
 $$
-All heights are uniformly positive on the physical range and uniformly bounded above. Put $\beta=1/10$ and $I=f\mathbf1_{H'}$. The integer tests prove, for every nonempty actual subset of every legal row,
+All heights are uniformly positive on the physical range and uniformly bounded above. For the first event put $\beta=1/10$ and $I=f\mathbf1_{H'}$. The integer tests prove, for every nonempty actual subset of every legal row,
 
 $$
  \beta^I p\sum_{j\in y} U_{i_j,g}(t_j)\le Q U_{i,f}(t).
 $$
 
-The first test proves $Q=0.997$ and already yields $\Pr(J)>1/767$ at zero score. A [second test](direct.md) with an independently enclosed grid checks the same claim directly on individual subsets, and then proves $Q=0.996994$ on a second pass. The same heights are used throughout.
+The first test proves $Q=0.997$ and already yields $\Pr(J)>1/767$ at zero score. A [second test](direct.md) with an independently enclosed grid checks the same claim directly on individual subsets, and then proves $Q=0.996994$ on a second pass. For each event, both checkers use the same heights. The restricted tests use their stated $Q$ in both checkers.
 
 ## Passing to stationary laws
 
@@ -60,7 +74,7 @@ Divide by $n$ and let $n$ increase. The frequency bound follows from $Q^{765}<1/
 
 ## First integer test
 
-[The proposal](propose.cpp) uses 36 floating-point iterations. [The checker](check.cpp) rounds up insufficient intercepts during preliminary sweeps. Its final verification reads every class without modification.
+[The proposal](propose.cpp) uses 36 floating-point iterations for the first event and 43 for the restricted events. [The checker](check.cpp) rounds up insufficient intercepts during preliminary sweeps. Its final verification reads every class without modification.
 
 Classify every actual subset as neutral, low or high using $L,H'$. For each class of subsets $c$ let $B_{c,k}$ be the largest sum of child intercepts at slope $k$, with all children inheriting the proper bit. Hence $B_{c,k}+b_k s$ bounds the sum of child heights for every subset in that class. For each case and cell of width $1/200$ choose a single slope by a midpoint comparison. Any choice works if the subsequent checks pass.
 
@@ -79,4 +93,4 @@ The [rational grid](../gates/grid.py) and [error estimates](../gates/weights.md#
 
 ## Replay
 
-Use `bash consistency/reversals/jumps/replay.sh` with GNU C++17, OpenMP, Python 3.11 or later, Bash and GNU core utilities. The script runs both integer tests, including the tighter pass. See the [recorded output](verified.log). A different floating-point proposal must still pass all exact comparisons.
+Use `bash consistency/reversals/jumps/replay.sh` with GNU C++17, OpenMP, Python 3.11 or later, Bash and GNU core utilities. The script runs both integer tests, including the tighter pass for $J$ and the two restricted events. See the [recorded output](verified.log). A different floating-point proposal must still pass all exact comparisons.

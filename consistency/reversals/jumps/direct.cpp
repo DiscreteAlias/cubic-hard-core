@@ -49,8 +49,11 @@ Data enclose(int j) {
 
 int main(int argc, char** argv) {
     const bool tight = argc == 4 && string(argv[3]) == "--tight";
-    assert(argc == 3 || tight);
-    const I q = tight ? 996994 : 997000, reserve = tight ? 320 : 625;
+    const bool turns = argc == 4 && string(argv[3]) == "--turns";
+    const bool drop = turns || (argc == 4 && string(argv[3]) == "--drop");
+    assert(argc == 3 || tight || drop);
+    const I inverse = drop ? 100 : 10;
+    const I q = turns ? 999400 : drop ? 998400 : tight ? 996994 : 997000, reserve = tight ? 320 : 625;
     ifstream graph(argv[1]), heights(argv[2]);
     int n;
     assert(graph >> n && n == N);
@@ -96,7 +99,7 @@ int main(int argc, char** argv) {
         }
         Mesh allowed[2];
         for (int j = 0; j <= J; ++j) for (int flag : {0,1})
-            allowed[flag][j] = min(cap[0][j], (flag ? 10 : 1)*cap[1][j]);
+            allowed[flag][j] = min(cap[0][j], (flag ? inverse : 1)*cap[1][j]);
 
         // Test every subset. Find ANY one child slope meeting both endpoint
         // constraints for both incoming bits. Reuse the last witness if valid.
@@ -104,6 +107,8 @@ int main(int argc, char** argv) {
             int d = __builtin_popcount(y);
             bool L = d == 4 && r.l != 0;
             bool H = d <= 2 || (d == 3 && high3) || (d == 4 && r.l == 0);
+            if (drop) H = H && d < 4;
+            if (turns) H = H && r.l != 0;
             ++masks; low += L; high += H;
             Lines sum{};
             for (int v : r.child) if (y & (1 << rows[v].l))
@@ -126,5 +131,5 @@ int main(int argc, char** argv) {
     assert(masks == 506922);
     cout << "Masks " << masks << " low " << low << " high " << high << '\n'
          << "Mask cells " << J*masks << " bit cases " << 2*J*masks << '\n'
-         << "Parent lower bound " << minParent << "/" << 8*U << "  Q=" << (tight ? "996994/1000000" : "997/1000") << " PASS\n";
+         << "Parent lower bound " << minParent << "/" << 8*U << "  Q=" << (turns ? "9994/10000" : drop ? "9984/10000" : tight ? "996994/1000000" : "997/1000") << " PASS\n";
 }

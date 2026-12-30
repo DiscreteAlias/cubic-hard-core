@@ -9,12 +9,18 @@
 #include <fstream>
 #include <cstdint>
 #include <vector>
+#include <string>
 using namespace std;
 using I=int64_t;
 constexpr int K=36, M=9, S=694, U=100000000;
-constexpr int Q=9970;
 using Line=array<I,K>;
-int main(){
+int main(int argc, char** argv){
+    string test=argc==2?argv[1]:"";
+    bool turns=test=="--turns";
+    bool drop=turns || test=="--drop";
+    assert(argc==1 || (argc==2 && drop));
+    const I Q=turns?9994:drop?9984:9970;
+    const I inverse=drop?100:10;
     int n;cin>>n;assert(cin);
     assert(n==29255);
     vector<vector<int>>ch(n);vector<int> lab(n);
@@ -58,6 +64,7 @@ int main(){
                 int c=0;
                 if(d==4&&l!=0)c=1;
                 if(d<=2||(d==3&&high3)||(d==4&&l==0))c=2;
+                if(c==2 && ((drop && d==4) || (turns && l==0))) c=0;
                 present[c]=true;
                 Line sum{};
                 for(int j=0;j<D;j++)if(mask&(1<<j)){
@@ -75,7 +82,7 @@ int main(){
                     for(int e=j;e<=j+1;e++){
                         I b=B[c][k]+62500*(k-M)*e;
                         a[0][e]=max(a[0][e],b);
-                        a[1][e]=max(a[1][e],c==2?(b+9)/10:b);
+                        a[1][e]=max(a[1][e],c==2?(b+inverse-1)/inverse:b);
                     }
                 }
             }

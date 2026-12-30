@@ -76,3 +76,5 @@ $$
  (E_0+E_5)\prod_{j=0}^4 E_j .
 $$
 All thirteen ratios of corresponding coefficients are strictly between the stated bounds. The odds at the three sites and the earlier 45 tests use analogous degree-two comparisons. Coefficientwise comparison handles all nonnegative $r$ and hence every finite truncation. The bounds have uniform slack, so they persist along convergent subsequences.
+
+For a short independent cross-check run `python3 -B eliminate.py`. The [second program](eliminate.py) builds the 45- and 95-vertex children directly. Each elimination sums the factors containing a chosen site over its two spins. Only edges in the original region forbid simultaneous occupations. It repeats the counts after deleting the ray attachment and checks both endpoint odds and coefficients. The polynomial comparison for all ray lengths remains in the first program.

@@ -5,12 +5,16 @@
 #include <cmath>
 #include <iostream>
 #include <vector>
+#include <string>
 using namespace std;
-constexpr int K=36, M=9, S=150;
-constexpr double step=.125, penalty=.1, goal=.998;
+constexpr int K=36, M=9;
+constexpr double step=.125;
 using Table=array<double,K>;
 
-int main(){
+template<int S>
+int generate(bool turns){
+    constexpr bool drop=S==360;
+    constexpr double penalty=drop?.01:.1, goal=drop?.99998:.998;
     int n;
     cin>>n;
     assert(cin && n==29255);
@@ -34,7 +38,7 @@ int main(){
         p[j]=1./(exp(s[j])+1);
         t[j]=log1p(exp(-s[j]));
     }
-    for(int it=0;it<36;it++){
+    for(int it=0;it<(drop?43:36);it++){
         double top=0;
         #pragma omp parallel for reduction(max:top)
         for(int i=0;i<n;i++){
@@ -46,6 +50,8 @@ int main(){
             for(int d=1;d<=D;d++){
                 bool low=d==4 && l!=0;
                 bool high=d<=2 || (d==3 && safe) || (d==4 && l==0);
+                if(drop && d==4) high=false;
+                if(turns && l==0) high=false;
                 kind[d]=low?1:high?2:0;
                 used[kind[d]]=true;
             }
@@ -98,7 +104,7 @@ int main(){
                 top=max(top,y[2*i+f][M]);
             }
         }
-        if(it<23) for(auto& row:y) for(double& v:row) v*=.65/top;
+        if(it<(drop?31:23)) for(auto& row:y) for(double& v:row) v*=.65/top;
         x.swap(y);
     }
     for(auto& row:x){
@@ -110,4 +116,12 @@ int main(){
     }
     cout.flush();
     assert(cout);
+    return 0;
+}
+
+int main(int argc, char** argv){
+    if(argc==1) return generate<150>(false);
+    if(argc==2 && string(argv[1])=="--drop") return generate<360>(false);
+    if(argc==2 && string(argv[1])=="--turns") return generate<360>(true);
+    return 2;
 }
