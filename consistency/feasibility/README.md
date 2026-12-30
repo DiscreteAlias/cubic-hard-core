@@ -8,6 +8,8 @@
 
 These results do not decide strong spatial mixing at one. The [six walk inequalities](walks.md) are universal necessary conditions. The two separation certificates have explicit restricted domains.
 
+The [independent pooled audit](audit/pool.md) proves that the minimum is unique and that deleting zero score alone restores feasibility. The [independent ordinary audit](audit/drift.md) classifies all 126 choices of four pairs. Five work, and no triple works when the same constants and singleton measurements are retained.
+
 ## Variables and transport
 
 Use [the moving frame](../../mixing/README.md#which-branches-are-impossible) below the first edge. For a nonempty subset $S$ of the five directions let $H_S$ mean that all specified sites are occupied. A missing site makes this event impossible. The bit positions $0,1,2,3,4$ are $+X,+Y,-Y,+Z,-Z$. Write $P,D$ for the ordinary law and its signed response, $p$ for occupation at the current root $v$, and $s(K)=D(K\text{ vacant})/P(K\text{ vacant})$. Let $K_i$ contain $v$ and earlier present neighbors in the prescribed order. Then
