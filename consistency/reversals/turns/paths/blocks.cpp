@@ -1,6 +1,8 @@
 // Additional verification of a two-edge sum, starting from candidate walk heights.
+#ifndef TURNS_BLOCK_LIBRARY
 #define TURNS_VERIFY_LIBRARY
 #include "../audit/certify.cpp"
+#endif
 namespace pair_check {
 constexpr int L=19,off=6;
 using Support=array<int32_t,L>;
@@ -109,6 +111,7 @@ Wide block(const Node& u,const vector<Node>& walk,const vector<Arm>& cost,
 }
 }
 
+#ifndef TURNS_BLOCK_LIBRARY
 int main(int argc,char **argv){
     using namespace pair_check;
     assert(argc==4 || argc==5);
@@ -204,3 +207,4 @@ int main(int argc,char **argv){
     }
     abort();
 }
+#endif

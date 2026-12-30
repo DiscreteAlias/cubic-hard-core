@@ -1,0 +1,14 @@
+One-step interpolation loss <220.25 units, Q'=99929867/100000000, frequency >1/5258
+Positive exponential series and atanh enclose all 695 mesh nodes
+(3, 1, 2, 3) contacts (1, 5, 9, 10, 12) count 10 minimum 42387456
+(1, 3, 3, 2) contacts (2, 5, 6, 10, 12) count 4 minimum 39520256
+(2, 1, 3, 3) contacts (4, 5, 9, 10, 12) count 14 minimum 39520256
+(2, 1, 2, 4) contacts (5, 8, 9, 10, 12) count 6 minimum 48032256
+34 geometries, 1507968 strictly positive coefficients, tilt and 9/25 bound PASS
+Maximal masks with past and continuation checked 21
+Interpolation reserves 750, 960, 700 and rates 997/1000, 974/1000 PASS
+305910 reachable of 359225 rows, 1162698 transitions, 366852 rejected steps, 7913932 forward absence marks
+Corner flags 26x16 24x16 18x16 10x16 PASS
+359225 ordinary rows and 166913 two-step rows, minimum margins 0 and 0 in units of 1/(160000*10^8)
+Class 0, 724758 instances, 127186 rows, 0 failed, gap -58800
+Class 4, 724758 instances, 127186 rows, 0 failed, gap -25370188152600

@@ -7,6 +7,11 @@ build=(g++ -std=c++17 -O3 -Wall -Wextra -march=native)
 work=$(mktemp -d "$base/replay.XXXXXXXX")
 trap 'rm -rf -- "$work"' EXIT
 export TMPDIR=$work OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}
+mode=${MODE:-signed}
+case "$mode" in
+    signed|exceptions|all) ;;
+    *) echo "Unknown MODE" >&2; exit 2 ;;
+esac
 case $# in
     0)
         walk=$work/walk.txt
@@ -32,5 +37,14 @@ python3 -IB "$base/scalar.py"
 "${build[@]}" -fopenmp "$proof/sweep.cpp" -o "$work/sweep"
 "${build[@]}" -fopenmp "$base/check.cpp" -o "$work/check"
 "$work/forward" "$walk"
-"$work/sweep" "$walk" "$work/grid.txt" "$seed"
-"$work/check" "$walk" "$work/grid.txt" "$seed" "$work/catalog.txt" signed
+table=$seed
+if [[ $mode != signed && ${PREPARED:-0} != 1 ]]; then
+    table=${EXPORT_REFIT:-$work/repaired.bin}
+    if [[ -e $table || -L $table ]]; then
+        echo "Choose a new path for EXPORT_REFIT" >&2; exit 2
+    fi
+    "${build[@]}" -fopenmp "$base/refit.cpp" -o "$work/refit"
+    "$work/refit" "$walk" "$work/grid.txt" "$seed" "$work/catalog.txt" "$mode" "$table"
+fi
+"$work/sweep" "$walk" "$work/grid.txt" "$table"
+"$work/check" "$walk" "$work/grid.txt" "$table" "$work/catalog.txt" "$mode"

@@ -183,8 +183,8 @@ int main(int argc,char** argv){
     }
     auto book=load(argv[4]);
     string mode=argv[5];
-    assert(mode=="signed" || mode=="all");
-    int last=mode=="signed"?-1:3;
+    assert(mode=="signed" || mode=="exceptions" || mode=="all");
+    int last=mode=="signed"?-1:mode=="exceptions"?0:3;
     Totals total{};
     #pragma omp parallel
     {

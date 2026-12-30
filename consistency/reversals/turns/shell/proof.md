@@ -20,7 +20,7 @@ The [catalog](contacts.py) uses the [21 maximal masks](../geometry/README.md#che
 | 3 | Ten paths | 16 | 162 |
 | 4 | Weighted test on class 0 | 34 again | 195 |
 
-The one-exit turn in the first two rows is unique by the [five-site argument](../signed/five.md#why-the-geometry-simplifies). For each walk row use every case with matching incoming symbol whose four arms and specified second steps are allowed. This may include extra cases from incompatible histories, which is safe for an upper bound. The signed replay checks class 4.
+The one-exit turn in the first two rows is unique by the [five-site argument](../signed/five.md#why-the-geometry-simplifies). For each walk row use every case with matching incoming symbol whose four arms and specified second steps are allowed. This may include extra cases from incompatible histories, which is safe for an upper bound. The signed replay checks class 4. The [unrestricted exception replay](exceptions.md) checks classes 0 and 4. Class 0 uses unit weights with no divided terminal.
 
 For each case compute the five [prefix sums](entropy.md#one-exterior-for-all-prefixes) $Z_j^*$ for the exterior leaving all sites unblocked. A different exterior pins a subset of the positive shell sites vacant. By [conditional staggered association](../../../joint/flow.md#compactness-of-local-responses) this can only reduce $p_v$ and increase each negative-arm occupation $p_j$ in its own prefix. These bounds hold for every mixture, even though the mixing weights change with the prefix. In particular
 $$
