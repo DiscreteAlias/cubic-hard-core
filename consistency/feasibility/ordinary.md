@@ -58,4 +58,4 @@ $$
  V(x)-V(x_2)=-228310119837131/855608057.
 $$
 
-The physical sign reversal is checked in the same script. Extending the result requires accounting for ordinary occupations outside the listed neighborhoods. One open test is whether the edges on which this potential increases can occur often enough under a stationary **zero-score** law to balance the decreases.
+The physical sign reversal is checked in the same script. Extending the result requires accounting for ordinary occupations outside the listed neighborhoods. The [zero-score test](../reversals/README.md) forces increases even outside the symbol pair of this example. Whether the increases can balance all the decreases in a physical equality law remains open.

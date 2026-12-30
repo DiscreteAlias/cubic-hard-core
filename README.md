@@ -26,6 +26,8 @@ The [joint occupation test](consistency/joint/README.md) shows that such a law w
 
 The [stationary feasibility checks](consistency/feasibility/README.md) give an upper bound of 7.18 on mean square count and link missing squares to mean occupation loss. A joint test separates 585 candidate laws. A 210-column refit passes it, but [ordinary moments conditioned on the incoming symbol and degree](consistency/feasibility/ordinary.md) exclude all 795 candidates even with arbitrary branching. These finite families leave the physical equality problem open.
 
+The [independent audits](consistency/feasibility/audit/pool.md) certify a unique pooled optimum and [classify the minimal pair tests](consistency/feasibility/audit/drift.md). At unit activity, [zero score forces crossings of the ordinary potential](consistency/reversals/README.md) in both directions, even forcing upward crossings outside the known two-ball edge type.
+
 ## Unit activity
 
 How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.

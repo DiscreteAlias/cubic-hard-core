@@ -53,6 +53,12 @@ OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
 bash consistency/feasibility/replay.sh
 ~~~
 
+To replay the [zero-score crossing bounds](consistency/reversals/README.md) use GNU C++17, Bash, GNU core utilities and Python 3. The final checks are integer comparisons on both bit values of every nonempty subrow.
+
+~~~sh
+bash consistency/reversals/replay.sh
+~~~
+
 The independent [joint optimization check](consistency/feasibility/audit/pool.md) and [ordinary pair classification](consistency/feasibility/audit/drift.md) reconstruct the measurements from the original input files. Both need only standard Python 3.11 or later, with assertions enabled.
 
 ~~~sh
