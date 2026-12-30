@@ -1,0 +1,22 @@
+Maximal masks with past and continuation checked 21
+Labelled source shells 204800
+Shell and turning step pairs 484096
+Projected pairs by incoming symbol (rows) and turn (columns)
+44 56 44 56
+52 56 52 100
+44 56 76 100
+44 56 76 100
+Projected pairs 1012
+Numerator and count at A and A with z (-22110786, 120) (-37660351, 204)
+Largest paired excess, extra shell site and third-shell site -286282 -48386
+Checked charges at turn 1 with split 6752 142
+Checked charges at turn 4 with split 13000 1094
+Checked turn 3 at all three pairs with split 8700 182
+Induced witness checked for turn 1 through length 16
+Induced witness checked for turn 2 through length 16
+Induced witness checked for turn 3 through length 16
+Induced witness checked for turn 4 through length 16
+Sharp infinite jump at turn 1 rounded down to 8 places 185580.41823877
+Sharp infinite jump at turn 2 rounded down to 8 places 184293.02300276
+Sharp infinite jump at turn 3 rounded down to 8 places 193099.23504900
+Sharp infinite jump at turn 4 rounded down to 8 places 184373.17819328

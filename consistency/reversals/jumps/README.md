@@ -98,3 +98,7 @@ Use `bash consistency/reversals/jumps/replay.sh` with GNU C++17, OpenMP, Python 
 ## Independent verification
 
 A [second derivation and checker](audit/README.md) certifies all three frequencies by a separate verification of the walk and a different grid in the parent occupation variable. On the four-child sources alone the conditional star calculation strengthens the bound to $V\le-1594073/9$. This gives expected positive variation above $93769/405$ on $J$ at zero score.
+
+## Sharp rises with continuation
+
+The [full local geometry and conditional counts](../turns/geometry/README.md) give the minimum rise separately on each turning symbol. The same computation bounds the source potential by $-184293.023$ on all of $L$ with arbitrarily long past and future. In a stationary equality law the expected positive variation on $J$ therefore exceeds 240.9059.
