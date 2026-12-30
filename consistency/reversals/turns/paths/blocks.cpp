@@ -111,7 +111,7 @@ Wide block(const Node& u,const vector<Node>& walk,const vector<Arm>& cost,
 
 int main(int argc,char **argv){
     using namespace pair_check;
-    assert(argc==4);
+    assert(argc==4 || argc==5);
     auto g=read_table(argv[1]);
     Mesh grid;
     ifstream mesh(argv[2]);
@@ -188,6 +188,12 @@ int main(int argc,char **argv){
         if(proof){
             assert(!failures && tested==N && loss<=0 && extra==rows && jump<=0);
             extras(g,H);
+            if(argc==5){
+                ofstream save(argv[4],ios::binary);
+                save.write(reinterpret_cast<const char*>(H.data()),bytes);
+                save.close();
+                assert(save);
+            }
             cout<<"Full sweep "<<N<<" rows, "<<rows<<" sources, degree sum at most "<<cap<<endl
                 <<"One-step Q="<<q<<"/1000000, two-step cap "<<rate<<"/1000000 PASS"<<endl;
             return 0;

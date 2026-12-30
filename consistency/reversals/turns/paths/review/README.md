@@ -70,3 +70,5 @@ g++ -std=c++17 -O3 forward.cpp -o forward
 ~~~
 
 The [recorded output](verified.log) uses the walk with the digest in the [two-edge replay](../replay.sh).
+
+A [second implementation of the endpoint inequalities](sweep.md) checks the exported heights directly by enumerating arm pairs and using rational line intersections.
