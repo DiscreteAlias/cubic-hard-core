@@ -1,0 +1,6 @@
+Maximal masks with past and continuation checked 21
+Upper multiplier on seven retained cases 456864/3575
+Five-site one-exit events by incoming symbol [(1, 80), (2, 94), (3, 96), (4, 96)]
+By arm degrees [((1, 2, 2, 4), 108), ((1, 2, 3, 3), 258)]
+By relative position and contacts [('covered', 7), ('cut', 34), ('earlier', 262), ('next', 63)]
+332 comparisons and 34 induced constructions PASS
