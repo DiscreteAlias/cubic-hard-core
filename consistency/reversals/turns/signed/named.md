@@ -102,3 +102,5 @@ Perturb log activity at the tip $y+nZ$ with the staggered sign. Let $t$ be the c
 On the ordered path through $k$ to $x$ the earlier vacancy of $y$ disconnects the perturbed tip. Thus $F_{kx}=0$ while $F_{ix}=a_i>0$. The ray from $x$ survives on both paths. These statements persist in the limit of normalized finite responses since $t\to(\sqrt5-1)/2$ and the normalized action formulas are continuous with positive denominator there. This example gives no stationary equality law.
 
 Run `python3 -B consistency/reversals/turns/signed/joint.py` for the [exact tests](joint.py). They compare the formulas with independent enumeration across the four contact patterns and every arm order, and compute the remote derivative from graph counts through length 33. The algebra proves the continuous inequalities. See the [recorded output](joint.log).
+
+The [three-site threshold](threshold.md) shows why the two-site assumption matters. In the remote-field class even the entire response on the other arm can vanish with three visible sites. This remains possible with five visible sites and nine paths.

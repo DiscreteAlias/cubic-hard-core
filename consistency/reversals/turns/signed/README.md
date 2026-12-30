@@ -10,7 +10,7 @@ $$
 $$
 The sum uses all exits of $i$ shared with another child. The second assertion holds at every source, with $z=0$ outside the event's source class. The proof compares whole blocks of siblings. An intervening choice can carry the response even if a later arm has zero mass, as in the [remote-site example](../response.md#why-the-interval-of-competitors-matters).
 
-In the signed stationary equality construction, let $z_*$ be the conditional probability of the [more restricted event](../single.md). By the [improved frequency](../audit/README.md), Then
+In the signed stationary equality construction, let $z_*$ be the conditional probability of the [more restricted event](../single.md). By the [improved frequency](../audit/README.md),
 $$
 \mathbb E\left[\mathbf 1_{\{z_*>0\}}(1-\max_i a_i)\right]
 \ \ge\ \frac3{49}\mathbb E z_*\ >\ \frac1{86044}.
