@@ -81,6 +81,12 @@ python3 -B consistency/reversals/gates/cross.py
 python3 -B consistency/reversals/gates/gates.py
 ~~~
 
+To check the [one-hole constructions and sharp turn-1 shell lists](consistency/reversals/holes/holes.md), run the following with Python 3.11 or later. Drop the argument to omit the list of witnesses.
+
+~~~sh
+python3 -B consistency/reversals/holes/holes.py --witnesses
+~~~
+
 The [two-field obstruction at turn 2](consistency/reversals/turn2.md) needs only the Python standard library.
 
 ~~~sh

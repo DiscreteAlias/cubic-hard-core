@@ -22,6 +22,8 @@ The analogous implication at [the other turn](turn2.md) is obstructed by a mixtu
 
 Two independent reconstructions strengthen these results. The [walk audit](audit/balls/README.md) gives probability greater than $1/13844$ throughout $[-6247,0]$. The [occupation audit](audit/four/README.md) excludes the mixture using just two joint probabilities on three sites, even after averaging over exteriors.
 
+With [exactly one missing visible second-shell site](holes/holes.md), there are 29 possible hole and exit pairs for crossing zero. Each can occur with arbitrarily deep continuation. At the last turn $(1,5)$ only **18** sets of present shell sites can give $V\ge0$, even allowing arbitrary exteriors.
+
 ## Two sets of rows
 
 Let $l$ be the previous symbol, $y$ the set of present children and $d=|y|$. Use symbols $0,1,2,3,4$ in order for $+X,+Y,-Y,+Z,-Z$ in the incoming frame. Write $H$ for the union of the following conditions.
