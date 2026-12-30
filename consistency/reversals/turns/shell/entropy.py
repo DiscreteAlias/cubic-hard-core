@@ -24,6 +24,13 @@ def arm_prices(exits, i, k, m):
     assert (D+F(D, 2*D+1))/(1+F(1, 2**dm)) <= eta
     assert (100*A).denominator == 1
     assert F(2, 7)**100 * F(3, 2)**(int(100*A)-eta) >= 40**100 * 64**(eta+1)
+    # Less extreme response ratios still imply a strictly positive tilt.
+    cutoff = {(3, 3): 12, (3, 2): 8, (4, 2): 14}[dk, dm]
+    rate = C*(1-c/cutoff)-F(eta, cutoff)
+    power = rate.denominator*cutoff
+    assert (rate*power).denominator == 1
+    assert (F(2, 7)**power * F(3, 2)**int(rate*power)
+            >= F(33, 32)**power * 64**((eta+1)*(power//cutoff)))
     w = [F(len(e)) for e in exits]
     w[i] = F(2, 7)
     w[m] = (dm-1)*F(3, 2)+F(1, 64)
