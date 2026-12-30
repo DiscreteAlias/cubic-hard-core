@@ -14,6 +14,8 @@ These conclusions hold on every stationary lift carrying the [ordinary joint occ
 
 A [separate calculation](match.md) uses the common star of two successive edges and gives a lower bound on mismatches even after exempting all edges incident to a full forward two-ball.
 
+The [one-gate theorem](gates/README.md) uses the actual occupation probabilities to bound the contribution from a full two-ball with one exit site. Its [crossing consequence](gates/cross.md) combines both calculations.
+
 ## Two sets of rows
 
 Let $l$ be the previous symbol, $y$ the set of present children and $d=|y|$. Use symbols $0,1,2,3,4$ in order for $+X,+Y,-Y,+Z,-Z$ in the incoming frame. Write $H$ for the union of the following conditions.
