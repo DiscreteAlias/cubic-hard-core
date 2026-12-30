@@ -1,0 +1,15 @@
+pattern 3 cases 262144 minimum 76853434225
+pattern 5 cases 262144 minimum 75684075976
+pattern 6 cases 262144 minimum 140021927578
+pattern 7 cases 2097152 minimum 490684417471
+pattern 9 cases 131072 minimum 77740639006
+pattern 10 cases 131072 minimum 86350739400
+pattern 11 cases 1048576 minimum 463370975302
+pattern 12 cases 262144 minimum 273784406286
+pattern 13 cases 1048576 minimum 495069635361
+pattern 14 cases 1048576 minimum 486832614284
+pattern 15 cases 4194304 minimum 2114115263126
+Total cases 10747904
+Conditional bounds 0.246486 and 0.246325, and 0.2467 at -4000 PASS
+Pattern 11 coefficient above 0.2464853 0.2464853501245894
+Pattern 15 coefficient above 0.2463241 0.2463241222884369
