@@ -1,0 +1,5 @@
+Rational comparisons PASS
+Induced test cases 446
+Graph/field pairs 938 prefix and exit orders 39200
+Two-site orders 11520 dyad tests 576 three-rival prefixes 424
+Remote sharpness construction PASS at 33 lengths
