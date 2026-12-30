@@ -27,6 +27,13 @@ echo "221fec68842447db34b1d191d3163409725744c1857de8b7c0c2f939451c468a  $work/gr
 "${build[@]}" "$audit/absent.cpp" -o "$work/absent"
 "${build[@]}" -fopenmp "$base/blocks.cpp" -o "$work/blocks"
 "$work/absent" "$walk"
-"$work/blocks" "$walk" "$work/grid.txt" "$initial"
+save=()
+if [[ -n ${EXPORT_HEIGHTS:-} ]]; then
+    if [[ -e $EXPORT_HEIGHTS || -L $EXPORT_HEIGHTS ]]; then
+        echo "Choose a new path for EXPORT_HEIGHTS" >&2; exit 2
+    fi
+    save=("$EXPORT_HEIGHTS")
+fi
+"$work/blocks" "$walk" "$work/grid.txt" "$initial" "${save[@]}"
 python3 -IB "$base/scalar.py"
 python3 -IB "$base/charge.py"

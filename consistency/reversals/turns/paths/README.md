@@ -145,3 +145,5 @@ The [recorded run](verified.log) used the same walk and floating proposal as the
 ~~~sh
 python3 -IB consistency/reversals/turns/paths/charge.py
 ~~~
+
+Set `EXPORT_HEIGHTS` to a new path to save the verified intercepts for the [independent read-only sweep](review/sweep.md). It requires about 487 MiB of additional disk.
