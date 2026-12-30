@@ -146,3 +146,5 @@ Run `python3 -B verify.py` here with Python 3.11 or later. The only input is the
 ## Shared signed response
 
 In the remaining case with $V>-184294$, [the exact signed branching rule](sharp.md) is determined by one conditional odds ratio. It sends more than 96.2% of the action through symbol 2. The rest goes through symbol 3 and enters the same component two steps later.
+
+When the second step uses the opposite corner of an intact square and the path continues, the [sharp rise](square.md) increases to $184319.11684210\ldots$. Exact attainment of any of the four minima above has zero probability under stationary equality.
