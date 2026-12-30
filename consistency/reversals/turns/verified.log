@@ -1,4 +1,6 @@
 Core rows 22430 lower 176884944/1600000000 global upper 64574371/100000000
+Four-child candidates 166913 slack 855136/1600000000 line 32 intercept 39278735/100000000
+Singleton ceiling 531481/100000000 corner floor 662231584/1600000000
 Walk rows 359225 nonempty subsets 6077036
 Flags 5 cells 1246510750 max deficit -1100
 beta=1/40 Q=9994/10000 PASS

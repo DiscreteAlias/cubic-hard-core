@@ -60,7 +60,7 @@ bash consistency/reversals/jumps/replay.sh
 bash consistency/reversals/jumps/audit/replay.sh
 ~~~
 
-The [continued-square proof](consistency/reversals/turns/README.md) needs the same toolchain, about 3 GiB of free memory and 600 MiB of temporary space. The first command checks the marked walk, the two additional core comparisons and scalar implications. The remaining commands independently test finite response examples, classify the turns and verify the sharp examples. These can be run separately.
+The [continued-square proof](consistency/reversals/turns/README.md) needs the same toolchain, about 3 GiB of free memory and 600 MiB of temporary space. The first command checks the marked walk, the two near-minimum cases, the height bounds for the [single visible corner](consistency/reversals/turns/single.md) and scalar implications. The remaining commands independently test finite response examples, classify the turns and verify the sharp examples. These can be run separately.
 
 ~~~sh
 bash consistency/reversals/turns/replay.sh
@@ -68,6 +68,7 @@ python3 -IB consistency/reversals/turns/response.py
 python3 -B consistency/reversals/turns/geometry/verify.py
 python3 -B consistency/reversals/turns/geometry/sharp.py
 python3 -B consistency/reversals/turns/geometry/square.py
+python3 -B consistency/reversals/turns/geometry/single.py
 ~~~
 
 To replay the three [zero-score crossing bounds](consistency/reversals/README.md), including the [exclusion of confinement to full two-balls](consistency/reversals/outside.md), use GNU C++17, Bash, GNU core utilities and Python 3.11 or later. The final checks are integer comparisons on both bit values of every nonempty subrow.

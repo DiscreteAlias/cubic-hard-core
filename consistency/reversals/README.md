@@ -2,7 +2,7 @@
 
 **Stronger result.** [Direct jumps](jumps/README.md) of at least 145,613 from four children to at most four children must occur with probability greater than $1/765$ in any stationary zero-score law. No five-child state is counted.
 
-The [continued-square theorem](turns/README.md) requires an actual shared corner after a jump on consecutive turns. At zero score the frequency remains above $1/6147$ even for the [subevent with starting potential at most $-184320$](turns/outside.md).
+The [continued-square theorem](turns/README.md) requires an actual shared corner after a jump on consecutive turns. At zero score the frequency remains above $1/6147$ even for the [subevent with starting potential at most $-184320$](turns/outside.md). The [stronger subevent](turns/single.md) also requires at least two distinct sites at distance two from the source.
 
 Use the [ordinary potential](../feasibility/ordinary.md) $V$ on recursions below the first edge, at unit activity in finite induced cubic regions and their physical closure. Use the same prescribed orders. On each of the 3,596 edges from the earlier 795 templates, $V$ drops by more than 998. On the physical two-ball it can instead rise at an edge with incoming symbol 0 and outgoing symbol 2.
 

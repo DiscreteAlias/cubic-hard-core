@@ -140,23 +140,56 @@ int main(){
             assert(!count && loss<=0);
             // The two small cores have incoming 3 and exits 0,2,3,4.
             // Linearity in t suffices to bound the whole closed interval.
-            int sources=0;
-            I minimum=100*U,peak=0;
+            int sources=0,wide=0;
+            I minimum=100*U,peak=0,second=-100*U,slack=100*U;
             for(int i=0;i<n;i++){
                 auto& r=data[i];
                 int mask=0;
                 for(int j=0;j<r.d;j++)mask|=1<<data[r.child[j]].l;
                 bool eligible=r.l==3 && (mask&29)==29;
                 sources+=eligible;
+                bool four=r.l!=0 && r.d>=4;
+                wide+=four;
                 for(const auto& z:x[i].f){
                     peak=max(peak,z.x[M]);
+                    second=max(second,z.x[32]);
                     if(eligible)for(int k=0;k<K;k++)for(I t:{13000000,15000000})
                         minimum=min(minimum,16*z.x[k]+(k-M)*t);
+                    // Lower line 0.85 t - 0.024 on [0.060,0.096].
+                    if(four)for(int k=0;k<K;k++)for(I t:{6000000,9600000})
+                        slack=min(slack,16*z.x[k]+(k-M)*t-16*(85*t/100-2400000));
                 }
             }
             assert(sources==22430 && minimum>=16*10000000 && peak<=65000000);
             cout<<"Core rows "<<sources<<" lower "<<minimum<<"/1600000000"
                 <<" global upper "<<peak<<"/100000000"<<endl;
+            assert(wide==166913 && slack>=0 && second<=40000000);
+            cout<<"Four-child candidates "<<wide<<" slack "<<slack<<"/1600000000"
+                <<" line 32 intercept "<<second<<"/100000000"<<endl;
+            // Example in single.md, with zero-based walk rows.
+            auto step_to=[&](int i,int l){
+                const auto& r=data[i];
+                for(int j=0;j<r.d;j++)
+                    if(data[r.child[j]].l==l)return r.child[j];
+                return -1;
+            };
+            int v=0;
+            assert(data[v].l==0);
+            for(char c:string("10103404143")){
+                v=step_to(v,c-'0');
+                assert(v>=0);
+            }
+            assert(v==228934 && data[v].d==4 && step_to(v,2)<0);
+            int i=step_to(v,3),f=flag(3,3,2);
+            assert(i==11788 && data[i].d==1 && f==3 && (marked[f]&16));
+            int corner=step_to(i,4);
+            assert(corner==9429);
+            I arm=x[i].f[f].x[M],floor=100*U;
+            for(int k=0;k<K;k++)for(I t:{22000000,29000000})
+                floor=min(floor,16*x[corner].f[0].x[k]+(k-M)*t);
+            assert(arm<=560000 && floor>=16*41000000 && 3*floor>30*7*16*arm);
+            cout<<"Singleton ceiling "<<arm<<"/100000000 corner floor "
+                <<floor<<"/1600000000"<<endl;
             cout<<"Walk rows "<<n<<" nonempty subsets "<<masks<<'\n'
                 <<"Flags "<<F<<" cells "<<I(n)*F*S<<" max deficit "<<loss<<'\n'
                 <<"beta=1/40 Q="<<Q<<"/10000 PASS"<<endl;
