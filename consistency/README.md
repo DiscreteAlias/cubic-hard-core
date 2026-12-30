@@ -28,6 +28,8 @@ The [joint occupation bounds](joint/README.md) require more than 3.135 intact sq
 
 If mixing fails, one can also [recover the step probabilities from signed cylinder masses](joint/flow.md). One collection of vacancy scores supplies increments for every ordering of the neighbors. Equation (2) there transports the signed masses between parent and child without dividing by a small step probability. The [five-site reduction](joint/projection.md) extracts both the early-route probability and the occupation products from radius-two moments on sets of at most five sites. A finite test can now impose these constraints together with the signed transport equation. A unit cap from a single maximizing vertex need not persist after rerooting.
 
+A [memory-ten calculation](feasibility/walks.md) bounds the mean square count above by 7.18 and raises the lower bound on mean occupation to 0.22978. It forces positive frequencies both of states with at most three children and of states below the square maximum for four or five children. At a given mean log loss, two joint inequalities can force much higher frequencies.
+
 ## How the tests fit together
 
 A physical ordered prefix records the smaller graph arising from each successive deletion. The same lattice site can have different probabilities in different smaller graphs. Availability must agree wherever the deletion histories require it. An abstract radius-$r$ tree copies all the availability information on consecutive ball intersections, yet can assign conflicting values to a site after it leaves the ball. A failure on such trees can therefore be a failure of the proof method alone.
