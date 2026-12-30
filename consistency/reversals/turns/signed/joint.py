@@ -15,7 +15,7 @@ def check_order(touch, order, weights, scores):
     assert W >= R*S and W <= min(R, S) and w >= max(r, s)
     assert (S+W)*R*r >= (1+R)*S*W*(w-s)
     assert R >= F(1, 16)
-    if touch.count(2) == 2:
+    if sum(bool(t & 2) for t in touch) == 2:
         assert S >= F(1, 16)
 
     def data(arms):
@@ -60,7 +60,9 @@ def tables():
         touch = [1, 3 if linked else 1, 2 if (not linked or paired) else 0,
                  2 if paired and not linked else 0]
         assert sum(bool(t & 2) for t in touch) == 1+paired
-        for R, S in product((F(1, 16), F(3, 8), F(1)), repeat=2):
+        odds = (F(1, 16), F(3, 8), F(1))
+        values_y = odds if paired else (F(1, 32), F(3, 64), *odds)
+        for R, S in product(odds, values_y):
             for W in sorted({R*S, min(R, S), (R*S+min(R, S))/2}):
                 weights = (1, R, S, W)
                 for r, s, w in ((1, 1, 1), (1, 1, 2), (0, 1, 1), (1, 0, 1)):
