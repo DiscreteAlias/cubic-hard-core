@@ -46,10 +46,11 @@ OMP_NUM_THREADS=4 bash consistency/travel/replay.sh
 
 ### Shared exteriors at stationarity
 
-Run the [joint occupation checks](consistency/joint/README.md#reproduce) separately. This regenerates the memory-eight graph, tests every count and both marked route inequalities, and checks the rational implications and small finite examples. It also runs the [five-site projection](consistency/joint/projection.md) on all 48 signed frames and verifies the finite example by exact enumeration.
+Run the [joint occupation checks](consistency/joint/README.md#reproduce) separately. This regenerates the memory-eight graph, tests every count and both marked route inequalities, and checks the rational implications and small finite examples. It also runs the [five-site projection](consistency/joint/projection.md) on all 48 signed frames and verifies the finite example by exact enumeration. The next command runs the [six memory-ten checks](consistency/feasibility/walks.md#replay) of the square and occupation bounds.
 
 ~~~sh
 OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
+bash consistency/feasibility/walk_check.sh
 ~~~
 
 ## Independent reviews

@@ -1,0 +1,6 @@
+square labels=1507392 subrows=22455479 t=13/100 Q=98820/100000 PASS
+degree labels=1507392 subrows=22455479 t=1/100 Q=99812/100000 PASS
+growth labels=1507392 subrows=22455479 t=100/100 Q=435198/100000 PASS
+entropy-degree labels=1507392 subrows=22455479 t=60/100 Q=423146/100000 PASS
+entropy-square labels=1507392 subrows=22455479 t=90/100 Q=425964/100000 PASS
+square-count labels=1507392 subrows=22455479 t=120/100 Q=370215/100000 PASS
