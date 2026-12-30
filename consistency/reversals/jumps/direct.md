@@ -57,3 +57,7 @@ Run `./direct walk.txt heights.txt --tight` separately. This checks every interc
 ~~~sh
 python3 -I -c 'assert 10*996994**765 < 1000000**765 and 145613 > 190*765'
 ~~~
+
+## Restricted destinations
+
+The [two restricted tests](README.md#the-jump-must-also-occur-on-consecutive-turns) use the ordinary 625-unit reserve on freshly generated heights. For `--drop`, intersect $H'$ with $d\le3$. For `--turns`, further intersect with $l\ne0$. These yield 393,529 and 265,774 high masks respectively. Both retain all 37,514 low masks. The penalized allowance is one hundred times the unpenalized allowance. In the integer comparison the factor multiplying $B$ becomes $QU/8$, an integer for both $Q=0.9984$ and $Q=0.9994$. All derivative bounds remain valid since $Q\le1$. The script checks $100\cdot9984^{2876}<10000^{2876}$ and $100\cdot9994^{7673}<10000^{7673}$ exactly.

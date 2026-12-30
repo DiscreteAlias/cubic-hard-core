@@ -23,3 +23,27 @@ Masks 506922 low 37514 high 415011
 Mask cells 703607736 bit cases 1407215472
 Parent lower bound 8007/800000000  Q=996994/1000000 PASS
 Frequency above 1/765 and positive variation above 190 verified
+Degree restriction --drop
+0 changed 13615 deficit 1813563520
+1 changed 717 deficit 805923968
+2 changed 43 deficit 184660480
+3 changed 1 deficit 6401408
+4 changed 0 deficit -176896
+strict states 58510 cells 40605940 Q 9984 deficit -1152
+Masks 506922 low 37514 high 393529
+Mask cells 703607736 bit cases 1407215472
+Parent lower bound 7991/800000000  Q=9984/10000 PASS
+Degree restriction --turns
+0 changed 28904 deficit 1967760360
+1 changed 24627 deficit 1097978166
+2 changed 18600 deficit 915456912
+3 changed 10080 deficit 872696960
+4 changed 2607 deficit 152962304
+5 changed 276 deficit 49686624
+6 changed 24 deficit 149628
+7 changed 0 deficit -634
+strict states 58510 cells 40605940 Q 9994 deficit -40
+Masks 506922 low 37514 high 265774
+Mask cells 703607736 bit cases 1407215472
+Parent lower bound 7991/800000000  Q=9994/10000 PASS
+Frequency above 1/2876 for the degree drop and above 1/7673 for consecutive turns verified
