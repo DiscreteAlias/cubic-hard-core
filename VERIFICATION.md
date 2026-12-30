@@ -66,6 +66,14 @@ bash consistency/reversals/turns.sh
 python3 -B consistency/reversals/match.py
 ~~~
 
+The [one-gate calculation](consistency/reversals/gates/README.md) uses Bash, GNU C++17 with OpenMP, GNU core utilities and Python 3.11 or later. The first command regenerates the weight table, verifies every cell and checks the core counts. The second checks the additional crossing restriction. For core counts alone use the third command.
+
+~~~sh
+bash consistency/reversals/gates/replay.sh
+python3 -B consistency/reversals/gates/cross.py
+python3 -B consistency/reversals/gates/gates.py
+~~~
+
 The independent [joint optimization check](consistency/feasibility/audit/pool.md) and [ordinary pair classification](consistency/feasibility/audit/drift.md) reconstruct the measurements from the original input files. Both need only standard Python 3.11 or later, with assertions enabled.
 
 ~~~sh

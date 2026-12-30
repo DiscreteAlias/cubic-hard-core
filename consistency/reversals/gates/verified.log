@@ -1,0 +1,10 @@
+repair 0 rows 123876
+repair 1 rows 2666
+repair 2 rows 0
+rows=359222 full=10539 cells=249300068 minfull=21169594 maxheight=65178854 maxline=-993956 deficit=0
+Uniform weight and Q=10100/10000 PASS
+Sharp continuation bound and two-gate cutoff PASS
+Tilted ratios, upper numerators over 10000 4766 9939 4891
+Untilted ratios, upper numerators over 10000 306 659 757
+All 37 one-gate geometries PASS
+8192 masks, first positive at five free sites PASS
