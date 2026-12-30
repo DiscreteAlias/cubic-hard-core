@@ -80,6 +80,8 @@ python3 -IB consistency/reversals/turns/cores/check.py
 
 The [direct pressure audit](consistency/reversals/turns/audit/README.md) checks the walk by propagating missing sites and strengthens the frequency to $1/5268$. Run `bash consistency/reversals/turns/audit/replay.sh` separately, with the same memory allowance. When available, pass the walk table and binary proposal as two positional arguments to skip the floating search.
 
+For the [sharper interpolation proof](consistency/reversals/turns/paths/review/README.md) run `python3 -IB consistency/reversals/turns/paths/review/scalar.py`. The linked note includes an alternative grid calculation and the independent forward check of the walk.
+
 The [two-step estimate](consistency/reversals/turns/paths/README.md) refits the same proposal and tests all 166,913 eligible source rows together with the one-step constraints. It includes the shell proof for the rise of 184,600. Run `bash consistency/reversals/turns/paths/replay.sh` with the same toolchain and memory allowance. This script also accepts the same two optional inputs. Run `python3 -IB consistency/reversals/turns/paths/charge.py` for the shell calculation alone.
 
 To replay the three [zero-score crossing bounds](consistency/reversals/README.md), including the [exclusion of confinement to full two-balls](consistency/reversals/outside.md), use GNU C++17, Bash, GNU core utilities and Python 3.11 or later. The final checks are integer comparisons on both bit values of every nonempty subrow.

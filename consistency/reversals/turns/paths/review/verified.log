@@ -1,0 +1,4 @@
+One-step interpolation loss <220.25 units, Q'=99929867/100000000, frequency >1/5258
+Positive exponential series and atanh enclose all 695 mesh nodes
+305910 reachable of 359225 rows, 1162698 transitions, 366852 rejected steps, 7913932 forward absence marks
+Corner flags 26x16 24x16 18x16 10x16 PASS
