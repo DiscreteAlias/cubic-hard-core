@@ -1,0 +1,7 @@
+Core rows 22430 lower 176884944/1600000000 global upper 64574371/100000000
+Walk rows 359225 nonempty subsets 6077036
+Flags 5 cells 1246510750 max deficit -1100
+beta=1/40 Q=9994/10000 PASS
+Both core comparisons PASS at rewards 3 and 5
+Frequency above 1/6147 and positive variation above 29 on the square event
+Competing mass above 1/238300 on the signed optimizer
