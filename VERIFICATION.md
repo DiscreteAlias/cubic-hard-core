@@ -66,6 +66,7 @@ The [continued-square proof](consistency/reversals/turns/README.md) needs the sa
 bash consistency/reversals/turns/audit_walk.sh
 bash consistency/reversals/turns/replay.sh
 python3 -IB consistency/reversals/turns/response.py
+python3 -IB consistency/reversals/turns/signed/check.py
 python3 -B consistency/reversals/turns/geometry/verify.py
 python3 -B consistency/reversals/turns/geometry/sharp.py
 python3 -B consistency/reversals/turns/geometry/square.py

@@ -34,6 +34,8 @@ $$
 $$
 This conclusion uses the same underlying ordinary and signed masses on the two paths. At sources of $E$ with $V>-184320$, the [exact split](geometry/square.md#the-two-branches) gives both action probabilities explicitly.
 
+The [comparison of sibling blocks](signed/README.md) improves the coefficient to $3/49$. For [two visible sites](signed/two.md) the coefficient exceeds $0.25769$, with sharpness in a larger class of remote responses.
+
 These results constrain the support and the action of a potential equality law. The exponential estimate below is for penalized paths. The existence of a stationary equality law, and hence strong spatial mixing at one on the full lattice, remains unresolved here.
 
 ## Recording the missing sibling
