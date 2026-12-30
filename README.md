@@ -34,7 +34,7 @@ The [direct jump theorem](consistency/reversals/jumps/README.md) forces a jump f
 
 [Reversals cannot be confined to full two-balls](consistency/reversals/outside.md). Regardless of the exterior, stationary zero score forces an upward crossing of zero between two incomplete forward two-balls with probability greater than $1/14000$ per step.
 
-At the turn $(0,2)$ with five children and nonnegative potential, [conditional odds bound the local coefficient](consistency/reversals/odds/README.md) below 0.246486. A [mixture of two one-hole regions](consistency/reversals/odds/mixture.md) passes every earlier odds test and exceeds 0.24585. A three-site test at the next shell rules out the mixture as a physical projection.
+At the turn $(0,2)$ with five children and nonnegative potential, [conditional odds bound the local coefficient](consistency/reversals/odds/README.md) below 0.246485353. A [mixture of two one-hole regions](consistency/reversals/odds/mixture.md) passes every earlier odds test and exceeds 0.24585. A [joint comparison of two pins](consistency/reversals/odds/audit/README.md) excludes this mixture using only single and pair probabilities on seven sites through radius two.
 
 ## Unit activity
 
