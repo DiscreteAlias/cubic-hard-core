@@ -1,0 +1,8 @@
+412340 rejected exits, 6177646 absence requirements, width 28, radius 7
+21882352 pullbacks, 4084872 immediate deletions, no initial condition beyond the missing back neighbor
+22430 core rows, lower 176884944/1600000000, global cap 64574371/100000000
+166913 four-child candidates, slack 855136/1600000000, line 32 cap 39278735/100000000
+6077036 subsets, 1246510750 cells, gap 0, Q=999300/1000000 PASS
+Interpolation loss below 307 units and frequency above 1/5268
+Interior path products verified for all entrance odds
+Short excursions pass at rewards 3, 5, 17/16
