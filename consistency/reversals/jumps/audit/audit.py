@@ -34,10 +34,10 @@ def hit(w):
     return False
 
 
-def labels():
+def walk(raw_size, longest, quotient_size, rejected):
     # Take the exported automaton ONLY as a table of candidate transitions.
     raw = read_table("raw.txt")
-    assert len(raw) == 119124 and all(len(row) == 5 for row in raw)
+    assert len(raw) == raw_size and all(len(row) == 5 for row in raw)
     words = [None]*len(raw)
     words[0] = ()
     queue = [0]
@@ -47,7 +47,7 @@ def labels():
             if v != -1 and words[v] is None:
                 words[v] = words[i]+(a,)
                 queue.append(v)
-    assert len(queue) == len(raw) and max(map(len, words)) == 10
+    assert len(queue) == len(raw) and max(map(len, words)) == longest
     bad = 0
     for i,w in enumerate(words):
         for a,v in enumerate(raw[i]):
@@ -59,7 +59,7 @@ def labels():
                 bad += 1
     # Check an exact simulation by the quotient, using the successor labels as symbols.
     (n,), *rows = read_table("walk.txt")
-    assert len(rows) == n == 29255 and all(0 <= l < 5 and len(r)==d<=5 and
+    assert len(rows) == n == quotient_size and all(0 <= l < 5 and len(r)==d<=5 and
         all(0 <= v < n for v in r) for l,d,*r in rows)
     q = [{rows[v][0]:v for v in r} for _,_,*r in rows]
     assert all(len(a)==row[1] for a,row in zip(q,rows))
@@ -75,8 +75,13 @@ def labels():
                 assert a in q[z]
                 image.setdefault(v, q[z][a])
                 assert image[v] == q[z][a]
-    assert bad == 157418 and len(image) == len(raw)-1 and len(set(image.values())) == n
+    assert bad == rejected and len(image) == len(raw)-1 and len(set(image.values())) == n
     print("Walk:", len(raw)-1, "labels,", bad, "witnessed rejections,", n, "quotient rows")
+    return rows, q
+
+
+def labels():
+    rows, q = walk(119124, 10, 29255, 157418)
     masks = low = 0
     high = [0]*3
     for (l,*_),opts in zip(rows,q):
@@ -166,6 +171,9 @@ def grid():
 
 
 if __name__ == '__main__':
+    if sys.argv[1:] == ['--turns']:
+        walk(1507393, 12, 359225, 2060510)
+        sys.exit(0)
     stars(sys.argv[1])
     power()
     grid()

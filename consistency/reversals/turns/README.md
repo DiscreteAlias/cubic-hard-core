@@ -36,6 +36,8 @@ These results constrain the support and the action of a potential equality law. 
 
 Use the [walk construction](../../../mixing/README.md#which-branches-are-impossible) with memory ten and extra words. [Compile](compile.cpp) the 1,507,392 nonempty raw labels into 359,225 classes preserving the last symbol and multiset of successors. Every transition has a target carrying the step symbol, and each row has distinct successor symbols. The compiler checks the final projection on every raw label, independently of how equivalence was found. Every subset of legal steps is permitted.
 
+A [separate audit](audit_walk.sh) applies the [deleted-site test](../jumps/audit/README.md#checking-the-walk-without-relying-on-the-compiler-proof) to the memory-ten walk. It recovers a suffix for every label by breadth-first search and checks that every allowed transition preserves the suffix invariant. In the [recorded run](audit_walk.log) each of the 2,060,510 rejected transitions hits a site already missing in the moving coordinates. The audit also maps every raw label to the supplied quotient, checking equality of the sets of allowed symbols and agreement of every successor. Both calculations use the same hashed walk table. This checks the geometry and quotient separately from the height bounds.
+
 Below the first edge, the five possible exits are $X,Y,-Y,Z,-Z$ in the current signed frame. Suppose the source satisfies condition 1. It lacks one symbol among the five. After a turn, the new $+Y$ is the old $X$. The new $Z$ is the remaining transverse axis, with a possible sign change. The directions to a shared corner in that frame are symbols $1,3,4$, with the direction of the missing sibling removed if it is among them. Exit 0 is straight. Exit 2 would need the missing back neighbor. Deleting the root and earlier siblings cannot delete the opposite corner, so both routes exist whenever the two siblings and their corner are present.
 
 Use a flag $f$ at the child. Zero disables marking after a straight step or a source failing condition 1. The other flags record the permitted square directions below. Child exits still have to be present.
@@ -104,6 +106,7 @@ Every intercept before the marked-edge adjustment is checked within $[-2,2]$ and
 Use GNU C++17 with OpenMP, Bash, Python 3.11 or later and GNU core utilities. Allow at least 3 GiB of free memory and 600 MiB of temporary disk. The walk and grid hashes are checked. The [numerical search](propose.cpp) supplies candidates only. The checker can increase failing intercepts in synchronous sweeps before a mandatory final read-only verification. Different floating-point proposals must still pass all exact tests. Large tables are regenerated locally.
 
 ~~~sh
+bash consistency/reversals/turns/audit_walk.sh
 bash consistency/reversals/turns/replay.sh
 python3 -IB consistency/reversals/turns/response.py
 python3 -B consistency/reversals/turns/geometry/verify.py

@@ -60,9 +60,10 @@ bash consistency/reversals/jumps/replay.sh
 bash consistency/reversals/jumps/audit/replay.sh
 ~~~
 
-The [continued-square proof](consistency/reversals/turns/README.md) needs the same toolchain, about 3 GiB of free memory and 600 MiB of temporary space. The first command checks the marked walk, the two near-minimum cases, the height bounds for the [single visible corner](consistency/reversals/turns/single.md) and scalar implications. The remaining commands independently test finite response examples, classify the turns and verify the sharp examples. These can be run separately.
+The [continued-square proof](consistency/reversals/turns/README.md) needs the same toolchain, about 3 GiB of free memory and 600 MiB of temporary space. The first command independently checks the walk geometry and quotient, including all 2,060,510 rejected transitions. The second checks the marked walk inequality, the two near-minimum cases, the height bounds for the [single visible corner](consistency/reversals/turns/single.md) and scalar implications. The remaining commands independently test finite response examples, classify the turns and verify the sharp examples. These can be run separately.
 
 ~~~sh
+bash consistency/reversals/turns/audit_walk.sh
 bash consistency/reversals/turns/replay.sh
 python3 -IB consistency/reversals/turns/response.py
 python3 -B consistency/reversals/turns/geometry/verify.py
