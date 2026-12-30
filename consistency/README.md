@@ -48,6 +48,8 @@ On all physical limits, [zero score forces reversals](reversals/README.md). Each
 
 [All 37 geometries with one such exit site](reversals/gates/README.md) together have probability below 0.004 under zero score. They contribute less than 935.34 in mean shortfall from a drop of 998. At least 62.66 must therefore come from other edges. [Crossing zero outside the original symbol pair](reversals/gates/cross.md) requires an incomplete core or at least five exterior sites. The [weight calculation](reversals/gates/weights.md#a-constraint-on-branching-everywhere) also predicts the branching distribution to within 0.07054 in mean total variation. Whether these restrictions can hold together on one physical law remains open.
 
+A [conditional occupation bound](reversals/outside.md) now rules out confinement of reversals to **any** full two-balls. Each level from $-4000$ to zero must be crossed upwards with both endpoints incomplete, with probability above $1/14000$ per step. This holds regardless of how many sites lead out of the core. The remaining problem must allow reversals on incomplete cores.
+
 ## How the tests fit together
 
 A physical ordered prefix records the smaller graph arising from each successive deletion. The same lattice site can have different probabilities in different smaller graphs. Availability must agree wherever the deletion histories require it. An abstract radius-$r$ tree copies all the availability information on consecutive ball intersections, yet can assign conflicting values to a site after it leaves the ball. A failure on such trees can therefore be a failure of the proof method alone.

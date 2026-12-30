@@ -11,6 +11,8 @@ The [passage theorem](../README.md) forces upward crossings outside the symbol p
 
 In particular each such crossing of zero must start either at an incomplete two-ball or at a full one with at least five exterior sites. Integrating the first row over levels shows that the expected positive variation on edges **both outside the one-gate event and outside symbol pair $(0,2)$** is greater than $139900/100000=1.399$ per step. This conclusion concerns actual increases, complementing the [shortfall estimate](README.md).
 
+The [conditional probability test](../outside.md) uses these same counts differently. It forces upward crossings near zero with both endpoints incomplete, regardless of the symbol pair.
+
 ## Proof
 
 A full forward two-ball requires incoming symbol zero by the [missing back vertex argument](../match.md). Each child has degree five. The [conditional star calculation](../README.md#two-sets-of-rows) gives $V<-145000$ at the destinations of symbols $0,3,4$. With symbol 2 exempted, only symbol 1 can cross any listed level.

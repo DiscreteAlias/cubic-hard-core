@@ -53,7 +53,7 @@ OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
 bash consistency/feasibility/replay.sh
 ~~~
 
-To replay the [zero-score crossing bounds](consistency/reversals/README.md) use GNU C++17, Bash, GNU core utilities and Python 3. The final checks are integer comparisons on both bit values of every nonempty subrow.
+To replay the three [zero-score crossing bounds](consistency/reversals/README.md), including the [exclusion of confinement to full two-balls](consistency/reversals/outside.md), use GNU C++17, Bash, GNU core utilities and Python 3.11 or later. The final checks are integer comparisons on both bit values of every nonempty subrow.
 
 ~~~sh
 bash consistency/reversals/replay.sh

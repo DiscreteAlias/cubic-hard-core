@@ -10,7 +10,7 @@ enum Band {middle, high, low};
 Band band[5][32];
 int degree[32];
 
-void stars(bool reset) {
+void stars(int test) {
     ifstream in("../feasibility/drift.txt");
     int mask[15], c[5][6][32]={};
     for(int &s:mask) {in>>s; assert(in && s>=0 && s<32);}
@@ -27,7 +27,7 @@ void stars(bool reset) {
         int d=degree[y]=__builtin_popcount(y);
         bool H=d<=2 || (a==0 && d==4) ||
             (d==3 && !(a==1 && (y&1)) && !(a==3 && (y&8)));
-        bool L=(d==4 && a!=0) || (d==5 && (a==3 || a==4 || (reset && a==0)));
+        bool L=(d==4 && a!=0) || (d==5 && (a==3 || a==4 || (test && a==0)));
         assert(!(H && L));
         band[a][y]=H ? high : L ? low : middle;
         // Given the free subset f of the star there are 1 + 2^|f| choices.
@@ -44,39 +44,45 @@ void stars(bool reset) {
     cout<<"Conditional stars H="<<h<<" L="<<l<<" PASS"<<endl;
 }
 
-struct Label {int last=-1, mask=0;};
+struct Label {int last=-1, mask=0; bool full=false;};
 vector<Label> labels;
 template<class T> using Pair = array<T,2>; // 0 is armed, 1 is waiting
 
 // After observing H, wait for L. After observing L, arm for H.
-// In the second test the exceptional edge also returns to waiting.
+// In tests 1 and 2 the exceptional edges also return to waiting.
 template<class T>
-Pair<T> row(int i,const vector<Pair<T>>& w,bool reset,T t,T den) {
-    auto [l,m]=labels[i];
+Pair<T> row(int i,const vector<Pair<T>>& w,int test,T t,T den) {
+    auto [l,m,full]=labels[i];
     Pair<T> sum[32],best={0,0};
     sum[0]={0,0};
     // Enumerate submasks in ascending order, reusing sums.
     for(int y=(-m)&m; y; y=(y-m)&m) {
         int j=__builtin_ctz(y), k=trie[i][j];
         auto b=w[k];
-        if(reset && l==0 && j==2) b[0]=b[1];
+        if(l==0 && ((test==1 && j==2) ||
+                    (test==2 && full && (j==1 || j==2)))) b[0]=b[1];
         auto &z=sum[y],&v=sum[y&(y-1)];
         z[0]=v[0]+b[0];
         z[1]=v[1]+b[1];
         auto r=band[l][y];
+        if(test==2 && degree[y]==3 && r!=high) r=low;
         T scale=cap[degree[y]];
         best[0]=max(best[0],scale*(r==high ? t*z[1] : den*z[0]));
-        best[1]=max(best[1],scale*den*(r==low ? z[0] : z[1]));
+        // For the third test the (1,5) row is either low or has a tighter cap.
+        if(test==2 && l==1 && y==31)
+            best[1]=max(best[1],den*max(scale*z[0],T(2332000)*z[1]));
+        else
+            best[1]=max(best[1],scale*den*(r==low ? z[0] : z[1]));
     }
     return best;
 }
-void verify(bool reset,int penalty,int q) {
+void verify(int test,int penalty,int q) {
     int n=labels.size();
     vector<Pair<double>> x(n,{1,1}),y(n);
     for(int it=0;it<38;++it) {
         double top=0;
         for(int i=1;i<n;++i) {
-            y[i]=row<double>(i,x,reset,1.,penalty);
+            y[i]=row<double>(i,x,test,1.,penalty);
             top=max({top,y[i][0],y[i][1]});
         }
         for(int i=1;i<n;++i) for(double &v:y[i]) v=v/top+1.e-9;
@@ -89,14 +95,14 @@ void verify(bool reset,int penalty,int q) {
     }
     i64 count=0;
     for(int i=1;i<n;++i) {
-        auto v=row<i128>(i,w,reset,1,penalty);
+        auto v=row<i128>(i,w,test,1,penalty);
         for(int j=0;j<2;++j) {
             assert(v[j]*1000000<=i128(10000000)*penalty*q*w[i][j]);
         }
         count+=(1<<degree[labels[i].mask])-1;
     }
     assert(count==22455479);
-    cout<<"Reset="<<reset<<" labels="<<n-1<<" rows="<<count<<" bits=2 t=1/"
+    cout<<"Reset="<<test<<" labels="<<n-1<<" rows="<<count<<" bits=2 t=1/"
         <<penalty<<" Q="<<q<<"/1000000 PASS"<<endl;
 }
 int main() {
@@ -114,8 +120,20 @@ int main() {
         a=j;
     }
     for(int i=1;i<(int)labels.size();++i) assert(labels[i].last>=0);
-    stars(false);
-    verify(false,50,995440);
-    stars(true);
-    verify(true,4000,999916);
+    {
+        int count=0;
+        for(int i=1;i<(int)labels.size();++i) {
+            bool full=labels[i].mask==31;
+            for(int k:trie[i]) if(k>0 && labels[k].mask!=31) full=false;
+            labels[i].full=full;
+            count+=full;
+        }
+        assert(count==30666);
+        stars(2);
+        verify(2,10000,999340);
+    }
+    stars(0);
+    verify(0,50,995440);
+    stars(1);
+    verify(1,4000,999916);
 }

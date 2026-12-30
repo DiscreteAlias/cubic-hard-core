@@ -116,4 +116,4 @@ Finally, on a path with shortfall at most $62n$ outside $G$, telescoping gives $
 
 From the repository root run `bash consistency/reversals/gates/replay.sh` for the entire proof, or `python3 -B consistency/reversals/gates/gates.py` for the core, occupation and tilt checks alone. See [the weight certificate](weights.md) for tools and resources.
 
-The argument leaves open full two-balls with multiple gates and regions missing sites in the core. No separation of all physical stationary laws or proof of mixing at one follows.
+The contribution estimate leaves open full two-balls with multiple gates and regions missing sites in the core. The [third passage test](../outside.md) shows that some increases must occur with both endpoints incomplete. No separation of all physical stationary laws or proof of mixing at one follows.
