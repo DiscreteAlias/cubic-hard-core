@@ -1,0 +1,10 @@
+Maximal masks with past and continuation checked 21
+sites paths sources eligible single_sources single_choices pairs
+5 9 682 682 366 366 3418
+5 10 16 16 0 0 100
+6 9 11110 11043 5343 5983 38742
+6 10 2459 2459 870 870 11102
+6 11 129 129 0 0 719
+7 9 15526 15321 4547 4652 34922
+8 9 2441 2101 201 201 2735
+9 9 27 0 0 0 0
