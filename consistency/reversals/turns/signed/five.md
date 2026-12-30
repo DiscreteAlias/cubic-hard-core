@@ -77,3 +77,5 @@ For strict positivity in the limit, integrate out each truncated ray. Its base g
 Run `python3 -IB consistency/reversals/turns/signed/five.py` from the repository root for the [counts, geometry checks and rational comparison](five.py). See the [recorded output](five.log).
 
 An [independent reconstruction](review/README.md) gives the same complete list with just two incoming steps, checks the rays at all lengths by exact minimum distances, and computes the response polynomials for all 34 cutoffs.
+
+In all 34 cases there is a [specific intervening arm](intervening.md). It carries at least $a_i/174$ unconditionally in the signed setting. If $a_k=0$ it carries at least $27a_i/2$.
