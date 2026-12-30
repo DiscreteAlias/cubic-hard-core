@@ -40,6 +40,8 @@ The [independent reconstruction](feasibility/audit/pool.md) proves uniqueness of
 
 On all physical limits, [zero score forces reversals](reversals/README.md). Each level in $(-145000,0]$ must be crossed in each direction with probability above $1/860$ per step. Excluding the symbol pair $(0,2)$ still leaves upward crossings with probability above $1/100000$.
 
+[Two consecutive edges](reversals/match.md) force a mismatch with the individual listed templates. At zero score, more than 9.09% of steps must have distance above 0.01248533 even when both endpoints must be away from every full forward two-ball.
+
 ## How the tests fit together
 
 A physical ordered prefix records the smaller graph arising from each successive deletion. The same lattice site can have different probabilities in different smaller graphs. Availability must agree wherever the deletion histories require it. An abstract radius-$r$ tree copies all the availability information on consecutive ball intersections, yet can assign conflicting values to a site after it leaves the ball. A failure on such trees can therefore be a failure of the proof method alone.

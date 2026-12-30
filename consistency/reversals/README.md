@@ -12,6 +12,8 @@ has probability greater than **1/860**. The expected positive and negative parts
 
 These conclusions hold on every stationary lift carrying the [ordinary joint occupations](../joint/README.md#carrying-the-common-exterior). They require no signed marks. Thus any equality law would need recurrent reversals of this potential away from the exhibited edge type. The theorem does not establish existence of an equality law or decide mixing.
 
+A [separate calculation](match.md) uses the common star of two successive edges and gives a lower bound on mismatches even after exempting all edges incident to a full forward two-ball.
+
 ## Two sets of rows
 
 Let $l$ be the previous symbol, $y$ the set of present children and $d=|y|$. Use symbols $0,1,2,3,4$ in order for $+X,+Y,-Y,+Z,-Z$ in the incoming frame. Write $H$ for the union of the following conditions.

@@ -59,6 +59,13 @@ To replay the [zero-score crossing bounds](consistency/reversals/README.md) use 
 bash consistency/reversals/replay.sh
 ~~~
 
+The [two-edge distance and turn counts](consistency/reversals/match.md) use the same tools and Python 3.11 or later. For the star comparisons alone use the second command.
+
+~~~sh
+bash consistency/reversals/turns.sh
+python3 -B consistency/reversals/match.py
+~~~
+
 The independent [joint optimization check](consistency/feasibility/audit/pool.md) and [ordinary pair classification](consistency/feasibility/audit/drift.md) reconstruct the measurements from the original input files. Both need only standard Python 3.11 or later, with assertions enabled.
 
 ~~~sh

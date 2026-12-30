@@ -50,6 +50,8 @@ $$
 
 The test can be applied to any physical stationary process retaining the ordinary marks, whether or not its score is zero. For the lift from an unmarked process see [carrying the common exterior](../joint/README.md#carrying-the-common-exterior). On any physical segment of $n$ steps the sum of distances is at least $(998n-1930000)/2954856$ by telescoping. In particular every segment of 3,675 steps contains an edge with $\delta>0.00016$.
 
+Using distances at the common star gives a [stronger result in just two edges](../reversals/match.md). It also gives a quantitative estimate away from full two-balls under zero score.
+
 ## Why this gives no global contraction
 
 Take the full Manhattan two-ball about zero. Start at $-X$, visit zero first with incoming symbol zero and frame $(X,Y,Z)$. The component at zero has all five forward neighbors and 17 second-shell sites. The isolated site $-2X$ no longer matters. Outer fields all equal to $1/2$ give exactly the uniform independent-set law of this component. Its root probability is $131072/285171$. Now take symbol 2, the $-Y$ exit after deleting zero, $+X$ and $-Z$. The same potential gives
