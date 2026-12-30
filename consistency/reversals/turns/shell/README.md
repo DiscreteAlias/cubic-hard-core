@@ -51,3 +51,17 @@ bash consistency/reversals/turns/shell/replay.sh walk.txt eight.bin
 ~~~
 
 The [recorded checks](signed.log) use this second input format. The script checks the walk and mesh, the 21 history masks, the entropy polynomial, the two previous endpoint inequalities on the exported table and the weighted class. Only the read-only tests are needed to verify a proposed table.
+
+## Using the observed two-step probabilities
+
+The pressure proof works with a larger set of visits. In any of the 34 geometries define
+$$
+\ell(F)=a_i\log(2/7)+(a_m-F_{mu})\log(3/2)-(a_k+F_{mu})\log64,
+\qquad b(F)=\ell(F)+\log(997/974).
+$$
+Let $B_+$ consist of those visits with $b(F)\ge0$. In particular this includes **all** $a_k\le a_i/14$, with [larger thresholds in 28 cases](entropy.md#a-wider-range-of-signed-responses). With $S_+=L\cup B_+$ and $G_+=\{v\in B_+,v_{\rm previous}\notin S_+\}$, we have
+$$
+\sigma-\Pr(E_9,\ v\notin S_+)\log40+\Pr(S_+)\log c
++\mathbb E[\mathbf1_{G_+} b(F)]\le\log Q'.
+$$
+Indeed the same block rule uses the weighted check at $B_+$ and retains its **actual** expected log weight. The choice of a block uses the conditional law before sampling either step. Selected starts outside $G_+$ can drop their nonnegative $b(F)$. This gives the same frequency strictly above $1/5258$ outside $S_+$ at zero score, even if the later arm is active.

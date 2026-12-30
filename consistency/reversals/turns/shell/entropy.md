@@ -77,3 +77,21 @@ The [checker](entropy.py) groups geometries by all five contact masks in arm ord
 ~~~sh
 python3 -IB consistency/reversals/turns/shell/entropy.py
 ~~~
+
+## A wider range of signed responses
+
+For the same 34 geometries let $\ell(F)=\sum F_{jy}\log w_{jy}$. The earlier comparison gives the following lower bound for every response, including when $a_k>a_i/100$.
+$$
+\ell(F)\ \ge\
+a_i[\log(2/7)+C\log(3/2)]
+-a_k[(Cc+\eta)\log(3/2)+(\eta+1)\log64].
+$$
+Thus $\ell(F)\ge a_i\log(33/32)$ whenever $a_k\le a_i/K$ for the $K$ below.
+
+| $(d_k,d_m)$ | Geometries | $K$ |
+|---|---:|---:|
+| $(3,3)$ | 18 | 12 |
+| $(3,2)$ | 10 | 8 |
+| $(4,2)$ | 6 | 14 |
+
+Indeed, set $t=C(1-c/K)-\eta/K$. Raising both sides of $(2/7)(3/2)^t\ge(33/32)64^{(\eta+1)/K}$ to the product of $K$ with the denominator of $t$ gives the [integer checks](entropy.py). The entropy and score bounds above therefore hold in this wider range with $\log(33/32)$ in place of $\log40$. The larger bonus $\log40$ remains available at $a_k\le a_i/100$.
