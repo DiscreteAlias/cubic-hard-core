@@ -1,0 +1,16 @@
+Stars: low 320 max -1594073/9 , high (incl. leaves) 639 min 0
+Q numerator 996994 first exponent giving Q^n < 1/10 765
+Q numerator 998400 first exponent giving Q^n < 1/100 2876
+Q numerator 999400 first exponent giving Q^n < 1/100 7673
+Q numerator 997000 first exponent giving Q^n < 1/10 767
+t-grid: 3313 cells bounded by 20000 / 10^8
+Walk: 119123 labels, 157418 witnessed rejections, 29255 quotient rows
+Subsets: 506922 low 37514 certified high 415011 393529 265774
+d25aa1462dcac0f9f4283e2fcf2a583da931ee3030811498a45d195ca441de4b  walk.txt
+6f255e0845a41da2c4331caa871a34e64cacce39dd802cc1c1841bb9b4506aff  height.txt
+16d1f6e93a19158ba73f3e10675517bdbe505c190db05f1e691b99832dfaa723  height--drop.txt
+fbe4eb7aa382a10d9288ac281b2348eb23a3fbe909f0b19e9971e8c87c134623  height--turns.txt
+Q=996994/1000000  bit-degree-cell tests 755092334  min height 8007/800000000  blends 42  endpoint slack >= 54400000000/80000000000000000
+Q=998400/1000000  bit-degree-cell tests 755092334  min height 7991/800000000  blends 0  endpoint slack >= 54400000000/80000000000000000
+Q=999400/1000000  bit-degree-cell tests 755092334  min height 7991/800000000  blends 0  endpoint slack >= 54400000000/80000000000000000
+All three jump inequalities passed.
