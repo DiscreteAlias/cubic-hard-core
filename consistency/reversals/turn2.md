@@ -12,6 +12,8 @@ The latter is over 99.4% of the ordinary degree-five upper bound 0.247088. The m
 
 This is an obstruction to improving the coefficient using just these local conditions. It is a single candidate row. It supplies neither a physical parent-child edge nor a stationary law.
 
+A [separate physical construction](holes/witness.md) passes the conditional odds tests and still exceeds the turn-1 bound. It also allows arbitrarily long continuations.
+
 ## A necessary physical alternative
 
 Suppose $x$ has just one neighbor $y$ within the observed region. Vacate $y$ and impose other feasible pins at distances at least three from $x$ in the ambient lattice. Write $r_x$ for the conditional odds of occupying $x$ at activity one. If $b$ is the number of additional neighbors of $x$ in the current induced region, then

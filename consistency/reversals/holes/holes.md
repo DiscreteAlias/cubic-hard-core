@@ -4,6 +4,8 @@ Use the [ordinary potential](../../feasibility/ordinary.md) and the [prescribed 
 
 [Sharp conditional maxima](peaks.md) are available for both turns at every eligible hole.
 
+At exit 2 a [physical one-hole example](witness.md) exceeds 0.245213 in the local coefficient even with an arbitrarily long continuation.
+
 ## A complete list of crossing exits for one hole
 
 Suppose $x$ has all five children and exactly one missing site $w$ among the seventeen visible second-shell offsets. Its incoming symbol must be zero. The possible exits are precisely these.
