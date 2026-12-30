@@ -12,6 +12,8 @@ The first two conditions are exactly the [consecutive-turn jump](../jumps/README
 
 ## Results
 
+At the 34 possible remote cutoffs, the [entropy and joint odds estimate](shell/entropy.md) gives an explicit cost even when the later arm has zero response.
+
 **Improved interpolation.** The [forward walk check and sharper chord estimate](paths/review/README.md) give frequency above **$1/5258$** for the event at sources with at least nine two-step paths.
 
 **At least five visible sites.** The [two-edge estimate](paths/README.md) forces a frequency above **$1/5268$** at zero score even when counting only $E$ at sources with at least nine two-step paths. On an ordinary lift each counted rise is at least 184,600. All sources with just two visible sites can be left unpenalized, including one-exit turns to a shared corner. At five visible sites, [the 366 one-exit choices](signed/five.md) split into 332 with forced response from the specified competing arm and 34 allowing a local cutoff under a remote perturbation.
