@@ -74,6 +74,12 @@ python3 -B consistency/reversals/gates/cross.py
 python3 -B consistency/reversals/gates/gates.py
 ~~~
 
+The [two-field obstruction at turn 2](consistency/reversals/turn2.md) needs only the Python standard library.
+
+~~~sh
+python3 -B consistency/reversals/turn2.py
+~~~
+
 The independent [joint optimization check](consistency/feasibility/audit/pool.md) and [ordinary pair classification](consistency/feasibility/audit/drift.md) reconstruct the measurements from the original input files. Both need only standard Python 3.11 or later, with assertions enabled.
 
 ~~~sh

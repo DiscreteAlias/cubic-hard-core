@@ -18,6 +18,8 @@ The [one-gate theorem](gates/README.md) uses the actual occupation probabilities
 
 A [third passage calculation](outside.md) forces upward crossings at each level from $-4000$ to zero away from **every** full two-ball, with probability above $1/14000$. It uses a tighter occupation inequality for a specific turn.
 
+The analogous implication at [the other turn](turn2.md) is obstructed by a mixture that satisfies the interior flips and conditional positive association. A four-site conditional odds test excludes it.
+
 ## Two sets of rows
 
 Let $l$ be the previous symbol, $y$ the set of present children and $d=|y|$. Use symbols $0,1,2,3,4$ in order for $+X,+Y,-Y,+Z,-Z$ in the incoming frame. Write $H$ for the union of the following conditions.
