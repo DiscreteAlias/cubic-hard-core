@@ -20,6 +20,8 @@ In particular **$\Pr(E)>1/6147$ at zero score**. This improves the old $1/7673$ 
 
 The [two-core comparison](outside.md) proves that **the frequency still exceeds $1/6147$ after requiring $V(v)\le-184320$** on a stationary lift carrying the ordinary occupation law. It uses shared exterior odds to sum the supported paths across the exceptional geometries.
 
+The [three-step comparison](single.md) keeps the same lower bound after also requiring **at least one site at graph distance two besides the shared corner**. It gives an exact example where the unpenalized single step fails by a factor exceeding 30, even though summing the two routes removes the need for a penalty on the entire family.
+
 The [sharp physical lower bound](geometry/square.md) for the rise $V(i)-V(v)$ on $E$ is $184319.11684210\ldots$. Exact attainment has probability zero at zero score. The mean positive variation restricted to $E$ exceeds 29 per step at zero score. The [four physical minima](geometry/README.md) without the shared-corner condition are lower in some directions.
 
 For the [signed optimizer](../../joint/flow.md) that would exist under failure of strong spatial mixing, let $z$ be the conditional probability of $E$ at the current state and let $a$ be its action. The [conditional response comparison](response.md) gives
@@ -107,6 +109,7 @@ python3 -IB consistency/reversals/turns/response.py
 python3 -B consistency/reversals/turns/geometry/verify.py
 python3 -B consistency/reversals/turns/geometry/sharp.py
 python3 -B consistency/reversals/turns/geometry/square.py
+python3 -B consistency/reversals/turns/geometry/single.py
 ~~~
 
 The [walk replay](verified.log) covers 6,077,036 nonempty subsets. After taking maxima it checks $359225\cdot5\cdot694=1,246,510,750$ row, flag and grid-cell combinations. The [signed checks](response.log) are separate finite tests of the general comparison.
