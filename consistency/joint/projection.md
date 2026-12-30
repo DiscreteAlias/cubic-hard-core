@@ -4,6 +4,8 @@ At activity one, suppose strong spatial mixing fails. There must then be a [stat
 
 **Result.** All six [necessary inequalities](README.md#what-is-forced) can be evaluated from the embedded radius-two geometry with its order marks and the two families of vacancy moments on independent subsets of **at most five sites**. In particular the early-route frequency, which originally referred to **two successive random steps**, is an average of a local linear expression in the signed moments for fixed ordinary moments. This gives simultaneous tests of the ordinary and signed exterior data. Five is a sufficient size. We do not assert minimality, or that the remaining stationarity equations close at this size.
 
+See the [subsequent feasibility tests](../feasibility/README.md) and [five-site ordinary obstruction](../feasibility/ordinary.md) for a finite application.
+
 ## Two steps at the current state
 
 Write $v$ for the root and $i$ for the intermediate site of an early route $v,i,x$. Let $K_i$ consist of $v$ and all earlier neighbors in the order at $v$. Write $K_{ix}$ for $K_i$ together with $i$ and all earlier neighbors in the order at $i$ before $x$ in its remaining region. Write $K+y$ for adjoining one site. Define

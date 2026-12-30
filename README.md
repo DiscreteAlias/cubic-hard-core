@@ -24,6 +24,8 @@ The [stationary criterion](consistency/physical/stationary.md) gives an equivale
 
 The [joint occupation test](consistency/joint/README.md) shows that such a law would encounter more than 3.135 intact squares per step on average. It would take the earlier route around a square on more than 20.28% of consecutive step pairs. The [signed response construction](consistency/joint/flow.md) also recovers branching probabilities from one joint law and its response across all orders of the same neighbors. For this optimizer [joint moments on at most five sites](consistency/joint/projection.md) suffice to evaluate all six square and occupation tests.
 
+The [stationary feasibility checks](consistency/feasibility/README.md) give an upper bound of 7.18 on mean square count and link missing squares to mean occupation loss. A joint test separates 585 candidate laws. A 210-column refit passes it, but [ordinary moments conditioned on the incoming symbol and degree](consistency/feasibility/ordinary.md) exclude all 795 candidates even with arbitrary branching. These finite families leave the physical equality problem open.
+
 ## Unit activity
 
 How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.

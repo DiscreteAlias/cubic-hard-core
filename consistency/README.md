@@ -26,9 +26,15 @@ The [stationary criterion](physical/stationary.md) makes the remaining question 
 
 The [joint occupation bounds](joint/README.md) require more than 3.135 intact squares on average and an early square route on more than 20.28% of consecutive step pairs. After vacating the current vertex, compare the probability all its neighbors are vacant with the product of their individual vacancy probabilities. The mean log ratio must exceed 0.00232. Physical path weight outside these bounds decays exponentially.
 
-If mixing fails, one can also [recover the step probabilities from signed cylinder masses](joint/flow.md). One collection of vacancy scores supplies increments for every ordering of the neighbors. Equation (2) there transports the signed masses between parent and child without dividing by a small step probability. The [five-site reduction](joint/projection.md) extracts both the early-route probability and the occupation products from radius-two moments on sets of at most five sites. A finite test can now impose these constraints together with the signed transport equation. A unit cap from a single maximizing vertex need not persist after rerooting.
+If mixing fails, one can also [recover the step probabilities from signed cylinder masses](joint/flow.md). One collection of vacancy scores supplies increments for every ordering of the neighbors. Equation (2) there transports the signed masses between parent and child without dividing by a small step probability. The [five-site reduction](joint/projection.md) extracts both the early-route probability and the occupation products from radius-two moments on sets of at most five sites. A unit cap from a single maximizing vertex need not persist after rerooting.
 
 A [memory-ten calculation](feasibility/walks.md) bounds the mean square count above by 7.18 and raises the lower bound on mean occupation to 0.22978. It forces positive frequencies both of states with at most three children and of states below the square maximum for four or five children. At a given mean log loss, two joint inequalities can force much higher frequencies.
+
+### What survives finite transport tests?
+
+A [joint separation certificate](feasibility/README.md#a-pooled-test-on-585-columns) rules out all mixtures of the first 585 local laws. Releasing one signed coefficient restores feasibility of the pooled test. A new fit with 210 columns also matches the stronger geometry balance equations and all six new walk tests, yet fails ordinary transport at four-child states.
+
+An [integer potential on occupations](feasibility/ordinary.md) decreases on each of the 3,596 listed edges, excluding these 795 ordinary laws for any choice of step distribution. It requires only the incoming symbol, the number of children and fourteen one-site or two-site moments at each end. Any physical stationary law must leave a specified neighborhood of these measurements. A full two-ball shows why the decrease cannot be assumed on arbitrary physical data.
 
 ## How the tests fit together
 
