@@ -13,8 +13,9 @@ g++ -O3 -std=c++17 -Wall -I"$out" check.cpp -o "$out/check"
 cmp verified.log "$out/verified.log"
 unset PYTHONOPTIMIZE
 python3 -B - <<'PY'
-for q, n, k in [(995440,860,50),(999916,100000,4000)]:
+for q, n, k in [(999340,14000,10000),(995440,860,50),(999916,100000,4000)]:
     assert q**n*k < 1000000**n
 assert 168*860 < 145000
 print("Passage and variation bounds PASS")
 PY
+python3 -B gates/cross.py

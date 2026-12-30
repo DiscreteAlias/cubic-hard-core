@@ -16,6 +16,8 @@ A [separate calculation](match.md) uses the common star of two successive edges 
 
 The [one-gate theorem](gates/README.md) uses the actual occupation probabilities to bound the contribution from a full two-ball with one exit site. Its [crossing consequence](gates/cross.md) combines both calculations.
 
+A [third passage calculation](outside.md) forces upward crossings at each level from $-4000$ to zero away from **every** full two-ball, with probability above $1/14000$. It uses a tighter occupation inequality for a specific turn.
+
 ## Two sets of rows
 
 Let $l$ be the previous symbol, $y$ the set of present children and $d=|y|$. Use symbols $0,1,2,3,4$ in order for $+X,+Y,-Y,+Z,-Z$ in the incoming frame. Write $H$ for the union of the following conditions.
@@ -90,4 +92,4 @@ Choose the initial trie label by taking the least compatible one for the entire 
 
 ## Replay
 
-Run `bash consistency/reversals/replay.sh` from the repository root with GNU C++17, Python 3, Bash and GNU core utilities. The two checks each cover 1,507,392 nonempty labels and 22,455,479 nonempty subrows at both bit values. Floating point proposes weights only. The final comparisons use signed 128-bit integers with weights at most $2\cdot10^{12}$ and products below $10^{31}$. The [script](replay.sh) also verifies $Q^N<t$ by integer arithmetic. See the [recorded results](verified.log).
+Run `bash consistency/reversals/replay.sh` from the repository root with GNU C++17, Python 3, Bash and GNU core utilities. Use Python 3.11 or later for the conditional count. The three checks each cover 1,507,392 nonempty labels and 22,455,479 nonempty subrows at both bit values. Floating point proposes weights only. The final comparisons use signed 128-bit integers with weights at most $2\cdot10^{12}$ and products below $10^{31}$. The [script](replay.sh) also verifies $Q^N<t$ by integer arithmetic. See the [recorded results](verified.log).

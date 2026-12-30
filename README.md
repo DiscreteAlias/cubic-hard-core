@@ -30,6 +30,8 @@ The [independent audits](consistency/feasibility/audit/pool.md) certify a unique
 
 [A full two-ball with only one site leading out](consistency/reversals/gates/README.md) cannot account for all the missing decrease at zero score, even with an arbitrary exterior beyond that site. A [sharp five-child bound](consistency/reversals/gates/peak.md) exhibits a sign reversal in an infinite component. To cross zero outside the original symbol pair, a full two-ball [needs at least five exterior sites](consistency/reversals/gates/cross.md).
 
+[Reversals cannot be confined to full two-balls](consistency/reversals/outside.md). Regardless of the exterior, stationary zero score forces an upward crossing of zero between two incomplete forward two-balls with probability greater than $1/14000$ per step.
+
 ## Unit activity
 
 How much can a small window tell us about the hard-core model just outside it? In the cubic lattice, three occupied sites in shell three already determine a response in shell four that exceeds one for the candidate studied here. The same candidate passes every test in three large families inside the window. The difference matters when looking for a law that works under arbitrary conditioning.
