@@ -13,6 +13,8 @@ $$
 $$
 The second coefficient exceeds $0.25769$. In particular, if $i$ has the sole exit $x$ and it is shared, the other branches carry at least $\gamma a_i$. Here $F_{ix}=a_i$ because a positive arm continues. Both coefficients are sharp for local limits with arbitrarily long past and continuation and a remote perturbation. The construction does not establish sharpness within stationary equality laws.
 
+For a one-exit arm $i$, the [joint exterior calculation](named.md) also forces the specific other arm $k$ to carry at least $a_i/7$. Its ordered route back to the shared corner can have zero response under a remote perturbation.
+
 ## The one-exit arm
 
 Write $k$ for the other sibling touching $x$. Suppose $k$ is earlier than $i$. In the graph $J$ just before deleting $i$ put $r=p_x^J$. The block of all earlier siblings has total action $A$. Since $k$ has at most one other exit, use $c_k=(1-r)/(3-r)$ in the [individual comparison](README.md#reinstating-siblings). The derivative at $x$ in $J$ is at least $(1+r)F_{ix}$ by (3) there. Thus
