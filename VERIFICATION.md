@@ -53,6 +53,12 @@ OMP_NUM_THREADS=3 bash consistency/joint/replay.sh
 bash consistency/feasibility/replay.sh
 ~~~
 
+The [direct jump bound](consistency/reversals/jumps/README.md) uses GNU C++17 with OpenMP, Python 3.11 or later, Bash and GNU core utilities. This runs two integer checkers on the regenerated weights, including individual mask checks on a finer grid.
+
+~~~sh
+bash consistency/reversals/jumps/replay.sh
+~~~
+
 To replay the three [zero-score crossing bounds](consistency/reversals/README.md), including the [exclusion of confinement to full two-balls](consistency/reversals/outside.md), use GNU C++17, Bash, GNU core utilities and Python 3.11 or later. The final checks are integer comparisons on both bit values of every nonempty subrow.
 
 ~~~sh
