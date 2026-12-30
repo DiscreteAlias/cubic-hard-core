@@ -31,6 +31,9 @@ python3 -IB "$turns/audit/grid.py" > "$work/grid.txt"
 echo "221fec68842447db34b1d191d3163409725744c1857de8b7c0c2f939451c468a  $work/grid.txt" | sha256sum --quiet -c -
 python3 -IB "$proof/scalar.py" "$work/grid.txt"
 python3 -IB "$base/contacts.py" > "$work/catalog.txt"
+if [[ $mode == all ]]; then
+    python3 -IB "$base/forward.py" "$work/catalog.txt"
+fi
 python3 -IB "$base/entropy.py"
 python3 -IB "$base/scalar.py"
 "${build[@]}" "$proof/forward.cpp" -o "$work/forward"

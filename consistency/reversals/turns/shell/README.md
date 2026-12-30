@@ -1,6 +1,6 @@
 # The 34 cutoff geometries and stationary pressure
 
-An [unrestricted refit](exceptions.md) now exempts the entire set of 34 geometries for arbitrary actions, with an additional signed cost. The calculation below uses the earlier eight-path table unchanged.
+The [complete five-site calculation](full.md) now pushes the required event to **at least six distinct visible sites**. A separate [unrestricted refit](exceptions.md) exempts the entire set of 34 geometries for arbitrary actions, with an additional signed cost. The calculation below uses the earlier eight-path table unchanged.
 
 At unit activity take the [stationary signed optimizer constructed under failure of mixing](../../../joint/flow.md). Let $B_*$ denote a visit to any of the [34 exceptional five-site geometries](../signed/five.md) with $a_k\le a_i/100$, where $i$ has one exit and $k$ is the later arm sharing that exit. This includes every case of zero later response. Use the [nine-path notation](../paths/README.md) and set
 $$

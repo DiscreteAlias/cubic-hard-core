@@ -1,5 +1,7 @@
 # Exempting the 34 geometries for arbitrary actions
 
+The [full five-site theorem](full.md) extends the exemption to all 698 labeled five-site sources with nine or more paths. This page records the separate 34-case certificate.
+
 At unit activity take the [physical stationary problem](../../../physical/stationary.md) for the prescribed orders. Use the [nine-path event](../paths/README.md) $E_9$ and the class $L$ of four-child sources with nonzero incoming symbol and at most eight two-step paths. Let $B$ be the 34 exceptional geometries of the [one-exit classification](../signed/five.md), **irrespective of the chosen arm or its response**. Define
 $$
 S=L\cup B,\qquad E_{\rm out}=E_9\cap\{v\notin S\},\qquad

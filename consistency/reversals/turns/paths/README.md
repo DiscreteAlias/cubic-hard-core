@@ -13,6 +13,8 @@ Count an event $E_9$ on the sampled path $v\to i\to x$ when all these conditions
 
 Thus $E_9$ is the [continued-square event](../README.md) with a restriction on **all four arms together**. Write $\sigma$ for the mean of $\log p+H(a)$ using the true occupation $p$ and the entropy of the action $a$ in nats. At each step sample the action conditional on the full state and then sample the edge.
 
+The [full five-site calculation](../shell/full.md) also requires **six or more distinct visible sites** while retaining the frequency above $1/5258$.
+
 A [separate interpolation analysis](review/README.md) sharpens the frequency below to **greater than $1/5258$** on the same endpoint checks. It also verifies rejected steps using a forward invariant.
 
 **Theorem.** With $Q=9993/10000$ and $c=1251/1250$,

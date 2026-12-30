@@ -30,6 +30,8 @@ If mixing fails, one can also [recover the step probabilities from signed cylind
 
 A [memory-ten calculation](feasibility/walks.md) bounds the mean square count above by 7.18 and raises the lower bound on mean occupation to 0.22978. It forces positive frequencies both of states with at most three children and of states below the square maximum for four or five children. At a given mean log loss, two joint inequalities can force much higher frequencies.
 
+The [full five-site calculation](reversals/turns/shell/full.md) forces a shared turn with **at least six distinct visible sites and at least nine paths**, still with frequency greater than $1/5258$ at zero score. It checks all 698 additional geometries on the same table as the ordinary and eight-path inequalities. This is a necessary condition for failure at one.
+
 The [two-edge certificate](reversals/turns/paths/README.md) keeps the frequency above **$1/5268$** even after requiring nine or more two-step paths at the source. This needs at least five distinct visible second neighbors. Averaging the physical shell counts conditional on the four exceptional sites being unblocked raises the guaranteed jump to **184,600**. A source with exactly two visible sites can occur without contributing to the required count. A [sharper interpolation estimate](reversals/turns/paths/review/README.md) improves this frequency to **greater than $1/5258$**. The [unrestricted refit](reversals/turns/shell/exceptions.md) preserves this frequency outside all 34 one-exit exceptions for arbitrary actions. The [joint exterior polynomial](reversals/turns/shell/entropy.md) and signed pressure calculation give an additional cost when the later arm responds weakly.
 
 ### What survives finite transport tests?

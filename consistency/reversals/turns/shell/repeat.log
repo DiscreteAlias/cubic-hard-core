@@ -1,0 +1,6 @@
+698 forward contact masks, 2792 arm bounds and 698 source bounds PASS
+0 matched 724758 on 127186 rows, minimum margin 12580
+1 matched 4407157 on 149325 rows, minimum margin 5980
+2 matched 3831991 on 156395 rows, minimum margin 2360
+3 matched 229021 on 130103 rows, minimum margin 830
+4 matched 724758 on 127186 rows, minimum margin 235957956680

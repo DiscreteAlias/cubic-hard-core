@@ -84,6 +84,8 @@ The [direct pressure audit](consistency/reversals/turns/audit/README.md) checks 
 
 The [signed pressure check](consistency/reversals/turns/shell/README.md) uses the 34 exceptional geometries and actual prefix odds. Run `bash consistency/reversals/turns/shell/replay.sh` or supply the walk and exported eight-path table as its two arguments.
 
+The [complete five-site refit](consistency/reversals/turns/shell/full.md) uses `MODE=all bash consistency/reversals/turns/shell/replay.sh`. Its separate case counts use `python3 -IB consistency/reversals/turns/shell/frontier.py`.
+
 For the [unrestricted 34-case refit](consistency/reversals/turns/shell/exceptions.md), run `MODE=exceptions bash consistency/reversals/turns/shell/replay.sh`. This also accepts the previous two inputs. Use `PREPARED=1` only when supplying an already refitted table in place of the eight-path table.
 
 For the [sharper interpolation proof](consistency/reversals/turns/paths/review/README.md) run `python3 -IB consistency/reversals/turns/paths/review/scalar.py`. The linked note includes an alternative grid calculation and the independent forward check of the walk.

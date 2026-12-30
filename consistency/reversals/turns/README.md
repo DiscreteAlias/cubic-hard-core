@@ -12,7 +12,7 @@ The first two conditions are exactly the [consecutive-turn jump](../jumps/README
 
 ## Results
 
-The [unrestricted pressure refit](shell/exceptions.md) exempts all 34 possible remote cutoffs. At those sources, the [entropy and joint odds estimate](shell/entropy.md) gives an explicit cost even when the later arm has zero response.
+The [full five-site calculation](shell/full.md) requires at least six distinct visible sites for the event with frequency greater than $1/5258$. The [unrestricted pressure refit](shell/exceptions.md) exempts all 34 possible remote cutoffs. At those sources, the [entropy and joint odds estimate](shell/entropy.md) gives an explicit cost even when the later arm has zero response.
 
 **Improved interpolation.** The [forward walk check and sharper chord estimate](paths/review/README.md) give frequency above **$1/5258$** for the event at sources with at least nine two-step paths.
 
