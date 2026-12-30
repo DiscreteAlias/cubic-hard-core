@@ -1,0 +1,22 @@
+Unconstrained shapes by missing symbol [(1, 28), (2, 28), (3, 28), (4, 28)]
+Incoming steps 1 upper bound 376 witnesses 352
+Incoming steps 2 upper bound 366 witnesses 366
+Incoming steps 3 upper bound 366 witnesses 366
+Incoming steps 4 upper bound 366 witnesses 366
+Incoming symbol, earlier, next, retained, cut
+1 60 15 0 5
+2 58 18 7 11
+3 72 18 0 6
+4 72 12 0 12
+Arm degrees [((1, 2, 2, 4), 108), ((1, 2, 3, 3), 258)]
+Order classes [('cut', 34), ('next', 63), ('prior', 262), ('retained', 7)]
+Count and coefficients of the chosen-arm and parent polynomials
+14 (0, 4, 0) (80, 104, 24)
+6 (0, 4, 0) (208, 288, 80)
+10 (0, 8, 0) (176, 232, 56)
+4 (0, 11, 0) (80, 104, 24)
+Lengths 1 1 passed 366 finite derivative tests
+Lengths 2 3 passed 366 finite derivative tests
+Lengths 13 12 passed 366 finite derivative tests
+Lengths 24 31 passed 366 finite derivative tests
+Retained coefficient 456864/3575 <= 128

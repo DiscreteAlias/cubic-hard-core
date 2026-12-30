@@ -70,6 +70,7 @@ python3 -IB consistency/reversals/turns/signed/check.py
 python3 -B consistency/reversals/turns/signed/joint.py
 python3 -B consistency/reversals/turns/signed/threshold.py
 python3 -IB consistency/reversals/turns/signed/five.py
+python3 -IB consistency/reversals/turns/signed/review/reconstruct.py
 python3 -B consistency/reversals/turns/geometry/verify.py
 python3 -B consistency/reversals/turns/geometry/sharp.py
 python3 -B consistency/reversals/turns/geometry/square.py
