@@ -10,6 +10,8 @@ At unit activity take symbol 2 from a parent with incoming symbol 0, and suppose
 
 The last condition holds when the entire allowed fourteen-site shell is present. A [physical example](../holes/witness.md) gives $C>0.2452236$ with $V>0$, and another with the entire shell gives $C>0.24503$. The physical optimum remains open.
 
+[An obstruction to averaging](mixture.md) uses two nested physical regions with the same radius-three neighborhood. Their mixture passes the earlier odds checks but a three-site test one shell farther out excludes it.
+
 ## A finite conditional relaxation
 
 Use coordinates in the **destination** frame. Write $A=Y$ and $B=Z$. The order in symbols is $(2,0,4,3,1)$, with $A$ last. The four inaccessible offsets at distance two are $-2X,-X-Y,-X+Y,-X+Z$ as in the [turn calculation](../turn2.md). The back-axis site $-2X$ is outside the visible shell even if present. Of the fourteen remaining offsets, precisely

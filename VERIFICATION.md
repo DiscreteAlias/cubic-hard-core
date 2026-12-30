@@ -107,6 +107,12 @@ python3 -B consistency/reversals/odds/checkcap.py
 python3 -B consistency/reversals/odds/lower.py
 ~~~
 
+Check the [two-region mixture and the next conditional exclusion](consistency/reversals/odds/mixture.md) using only Python 3.11 or later.
+
+~~~sh
+python3 -B consistency/reversals/odds/mixture.py
+~~~
+
 For [physical one-hole examples](consistency/reversals/holes/witness.md), including the extension by a ray and the conditional odds checks, use Python 3.10 or later.
 
 ~~~sh
