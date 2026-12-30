@@ -30,7 +30,7 @@ If mixing fails, one can also [recover the step probabilities from signed cylind
 
 A [memory-ten calculation](feasibility/walks.md) bounds the mean square count above by 7.18 and raises the lower bound on mean occupation to 0.22978. It forces positive frequencies both of states with at most three children and of states below the square maximum for four or five children. At a given mean log loss, two joint inequalities can force much higher frequencies.
 
-The [two-edge certificate](reversals/turns/paths/README.md) keeps the frequency above **$1/5268$** even after requiring nine or more two-step paths at the source. This needs at least five distinct visible second neighbors. Averaging the physical shell counts conditional on the four exceptional sites being unblocked raises the guaranteed jump to **184,600**. A source with exactly two visible sites can occur without contributing to the required count.
+The [two-edge certificate](reversals/turns/paths/README.md) keeps the frequency above **$1/5268$** even after requiring nine or more two-step paths at the source. This needs at least five distinct visible second neighbors. Averaging the physical shell counts conditional on the four exceptional sites being unblocked raises the guaranteed jump to **184,600**. A source with exactly two visible sites can occur without contributing to the required count. A [sharper interpolation estimate](reversals/turns/paths/review/README.md) improves this frequency to **greater than $1/5258$**.
 
 ### What survives finite transport tests?
 

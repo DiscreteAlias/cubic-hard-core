@@ -12,6 +12,8 @@ The first two conditions are exactly the [consecutive-turn jump](../jumps/README
 
 ## Results
 
+**Improved interpolation.** The [forward walk check and sharper chord estimate](paths/review/README.md) give frequency above **$1/5258$** for the event at sources with at least nine two-step paths.
+
 **At least five visible sites.** The [two-edge estimate](paths/README.md) forces a frequency above **$1/5268$** at zero score even when counting only $E$ at sources with at least nine two-step paths. On an ordinary lift each counted rise is at least 184,600. All sources with just two visible sites can be left unpenalized, including one-exit turns to a shared corner. At five visible sites, [the 366 one-exit choices](signed/five.md) split into 332 with forced response from the specified competing arm and 34 allowing a local cutoff under a remote perturbation.
 
 **Updated frequency.** A [direct audit of the walk and interpolation](audit/README.md) gives $Q=0.9993$ with the same penalty $1/40$. The frequency exceeds **$1/5268$** even with both extra restrictions below. The original calculation at $Q=0.9994$ is retained for reproduction.
