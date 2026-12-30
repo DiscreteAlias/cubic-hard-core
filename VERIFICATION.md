@@ -87,6 +87,13 @@ To check the [one-hole constructions and sharp turn-1 shell lists](consistency/r
 python3 -B consistency/reversals/holes/holes.py --witnesses
 ~~~
 
+For the [sharp conditional maxima](consistency/reversals/holes/peaks.md) use GNU C++17, Bash, Python 3.11 or later and 1 GiB of RAM. The second command checks only the 26 attaining regions.
+
+~~~sh
+bash consistency/reversals/holes/peaks.sh
+python3 -B consistency/reversals/holes/attain.py consistency/reversals/holes/peaks.log
+~~~
+
 The [two-field obstruction at turn 2](consistency/reversals/turn2.md) needs only the Python standard library.
 
 ~~~sh

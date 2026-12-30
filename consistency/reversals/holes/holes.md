@@ -2,6 +2,8 @@
 
 Use the [ordinary potential](../../feasibility/ordinary.md) and the [prescribed orders](../../../mixing/README.md#which-branches-are-impossible) at unit activity. Coordinates are local to a state, with symbols $0,1,2,3,4$ in directions $X,Y,-Y,Z,-Z$. An upward crossing at level $h$ means $V(x)<h\le V(x_i)$. Throughout, $-4000\le h\le0$.
 
+[Sharp conditional maxima](peaks.md) are available for both turns at every eligible hole.
+
 ## A complete list of crossing exits for one hole
 
 Suppose $x$ has all five children and exactly one missing site $w$ among the seventeen visible second-shell offsets. Its incoming symbol must be zero. The possible exits are precisely these.
