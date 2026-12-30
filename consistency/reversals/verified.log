@@ -1,0 +1,4 @@
+Conditional stars H=634 L=384 PASS
+Reset=0 labels=1507392 rows=22455479 bits=2 t=1/50 Q=995440/1000000 PASS
+Conditional stars H=634 L=416 PASS
+Reset=1 labels=1507392 rows=22455479 bits=2 t=1/4000 Q=999916/1000000 PASS

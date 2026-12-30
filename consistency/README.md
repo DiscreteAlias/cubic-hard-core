@@ -1,6 +1,6 @@
 # Research state at unit activity
 
-Updated 29 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/fine/README.md) now ends at **0.9785564**. Unit activity is covered in slabs of up to fourteen layers. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
+Updated 30 December 2026. For the whole cubic lattice the [proved uniform interval](../mixing/fine/README.md) now ends at **0.9785564**. Unit activity is covered in slabs of up to fourteen layers. The [radius-five and radius-six extremality results](../README.md#extremal-boundary-influence) use a different experiment with the boundary at a fixed ambient distance.
 
 ## Results and limits
 
@@ -35,6 +35,10 @@ A [memory-ten calculation](feasibility/walks.md) bounds the mean square count ab
 A [joint separation certificate](feasibility/README.md#a-pooled-test-on-585-columns) rules out all mixtures of the first 585 local laws. Releasing one signed coefficient restores feasibility of the pooled test. A new fit with 210 columns also matches the stronger geometry balance equations and all six new walk tests, yet fails ordinary transport at four-child states.
 
 An [integer potential on occupations](feasibility/ordinary.md) decreases on each of the 3,596 listed edges, excluding these 795 ordinary laws for any choice of step distribution. It requires only the incoming symbol, the number of children and fourteen one-site or two-site moments at each end. Any physical stationary law must leave a specified neighborhood of these measurements. A full two-ball shows why the decrease cannot be assumed on arbitrary physical data.
+
+The [independent reconstruction](feasibility/audit/pool.md) proves uniqueness of the pooled optimum and restores feasibility on dropping the zero-score equation. Of the 126 quartets among the nine ordinary pairs, [exactly five](feasibility/audit/drift.md) suffice to separate the 3,596 edges.
+
+On all physical limits, [zero score forces reversals](reversals/README.md). Each level in $(-145000,0]$ must be crossed in each direction with probability above $1/860$ per step. Excluding the symbol pair $(0,2)$ still leaves upward crossings with probability above $1/100000$.
 
 ## How the tests fit together
 
