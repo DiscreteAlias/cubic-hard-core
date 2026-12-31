@@ -1,0 +1,4 @@
+pass 1 positive inputs 359225 max amplitude 134164062 min squared ratio 0/1000000
+pass 2 positive inputs 359219 max amplitude 136184147 min squared ratio 809066/1000000
+pass 3 positive inputs 359219 max amplitude 137930754 min squared ratio 1021017/1000000
+Exact one-vertex majorant at 17 grows by at least 1.02 in squared units

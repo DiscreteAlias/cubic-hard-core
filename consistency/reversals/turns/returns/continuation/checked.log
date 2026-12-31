@@ -1,0 +1,8 @@
+Block records: 47 states, 4640 transitions, 333 charged and 333 missed completions
+C=510000000 m=12 fraction >1/300, frequency >1/1577400
+C=510000000 m=15 fraction >1/4000, frequency >1/21032000
+C=510000000 m=16 fraction >1/12500, frequency >1/65725000
+C=530000 m=12 fraction >1/208, frequency >1/1093664
+C=530000 m=15 fraction >1/2753, frequency >1/14475274
+C=530000 m=16 fraction >1/8277, frequency >1/43520466
+Rows admitting two steps: 359219. Minimum 4599360/1600000000 at row 332179, line 15 (zero-based)
