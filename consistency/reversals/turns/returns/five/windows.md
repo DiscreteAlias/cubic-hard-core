@@ -68,6 +68,6 @@ $$
 | Pair | 2 | 800 | 0.9970 | 0.0028 |
 | $B_8$ | 1 | 1,000 | 0.9921 | 0.0302 |
 
-For example the first inequality would give $Rg/g<0.99993542$. The [immediate-return construction](failure/README.md) disproves both pair rows with $A=1$, already at one step. The pair row with $A=2$ and the bounded-run test remain open. The earlier 29-step certificate stops at a different event and cannot be substituted here. A failed fit in any of the displayed heights would still leave open the general power criterion.
+For example the first inequality would give $Rg/g<0.99993542$. The [immediate-return construction](failure/README.md) disproves both pair rows with $A=1$, already at one step. The pair row with $A=2$ and the bounded-run test remain open. [New weights](adjusted/README.md) reach the 0.9970 target through nine and give another sufficient test through 500. The earlier 29-step certificate stops at a different event and cannot be substituted here. A failed fit in any of the displayed heights would still leave open the general power criterion.
 
 Run `python3 -IB windows.py` after the [pressure replay](pressure.md#replay). The [rational test](windows.py) raises the Hölder comparisons to integer powers and checks the [rates and thresholds](windows.log).
