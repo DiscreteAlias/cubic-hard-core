@@ -86,6 +86,8 @@ The [signed pressure check](consistency/reversals/turns/shell/README.md) uses th
 
 The [complete five-site refit](consistency/reversals/turns/shell/full.md) uses `MODE=all bash consistency/reversals/turns/shell/replay.sh`. Its separate case counts use `python3 -IB consistency/reversals/turns/shell/frontier.py`.
 
+Run `bash consistency/reversals/turns/returns/replay.sh` for the [first-return computation](consistency/reversals/turns/returns/degree.md#replay). It generates the walk, verifies the scalar constants and compares two ways of maximizing over subsets at every step. It also accepts a single existing walk table with the pinned digest. The tail and frequency implications use the preceding complete five-site calculation.
+
 For the [unrestricted 34-case refit](consistency/reversals/turns/shell/exceptions.md), run `MODE=exceptions bash consistency/reversals/turns/shell/replay.sh`. This also accepts the previous two inputs. Use `PREPARED=1` only when supplying an already refitted table in place of the eight-path table.
 
 For the [sharper interpolation proof](consistency/reversals/turns/paths/review/README.md) run `python3 -IB consistency/reversals/turns/paths/review/scalar.py`. The linked note includes an alternative grid calculation and the independent forward check of the walk.
