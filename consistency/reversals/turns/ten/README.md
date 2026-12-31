@@ -120,3 +120,16 @@ bash repeat.sh walk.txt ten.bin proposal.bin
 The [main replay](replay.sh) regenerates both catalogs, checks input and verifier digests, and compares all passes against the [recorded output](verified.log). Omit `EXPORT_TEN` to check (1) without saving a table. The final table has SHA-256 `56888f53b741bf842900f4dd48c159456f2667a6c6a5da5622c3299e1fcd7b0b`. The [rate check](rates.py) handles the scalar implications, including those conditional on the clip comparison.
 
 The [additional replay](repeat.sh) uses a [second implementation](../paths/review/sweep.md) of the ordinary and degree-sum-eight inequalities, rescaled to millionths. Its minimum integer margins are 0 and 19,641,416,900 in units of $1/(16000000\cdot10^8)$. It also checks the new comparison with the terminal proposal. The five-site and nine-path tests in this result use the main verifier. The repeated fit and second endpoint verifier do not provide an independent implementation of the full nine-path calculation.
+
+### Separate check of geometry and counts
+
+The [forward check](forward.py) uses the [fixed-coordinate history implementation](../signed/review/reconstruct.py) and enumerates six-, seven- and eight-element subsets of the ambient visible sphere. It checks whether a past leaves all four arms and the chosen sites intact. It neither imports the maximal masks nor uses the catalog generator's arm frames. It reconstructs every eligibility decision and the actual successor symbols.
+
+For the partition functions it instead enumerates the occupied shell sites. Each arm not touching those sites and not already deleted contributes a factor of two. For an exponential at $x=j/200$, bracket $\exp(x/2^{32})$ between $1+x/2^{32}$ and $1/(1-x/2^{32})$, then square 32 times with outward rounding to multiples of $2^{-96}$. This verifies the 28,465 source indices and all 113,860 optional arm indices individually.
+
+For each incoming symbol and omitted arm, associate a bit with each reconstructed entry. For a given arm and available exit set, a union over subsets flags all entries whose required exits fit. Intersect the four bit sets for each choice of four successors and sum the populations. This recovers the complete count of 241,181,776 compatible comparisons without constructing support lines. The [output](forward.log) verifies the discrete inputs and coverage counts. The numerical inequalities on the new blocks are still checked by the main verifier.
+
+~~~sh
+python3 -IB catalog.py > nine.txt
+python3 -IB forward.py walk.txt nine.txt
+~~~
