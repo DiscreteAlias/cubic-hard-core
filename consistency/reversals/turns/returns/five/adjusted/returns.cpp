@@ -154,6 +154,13 @@ int main(int argc,char**argv){
         if(it<4 || it%3==0 || !fail)cout<<it<<" gap "<<gap<<" max "<<maxv<<" ratio "<<ratio<<" fresh "<<first<<" failing "<<fail<<endl;
         if(!fail){
             assert(maxv<=14*B && ratio<=2000000 && first<=2000000);
+            if(const char* name=getenv("EXPORT_ADJUSTED")){
+                static_assert(sizeof(V)==64);
+                ifstream existing(name);assert(!existing);
+                ofstream output(name,ios::binary);
+                output.write(reinterpret_cast<const char*>(w.data()),sizeof(V)*N);
+                output.close();assert(output);
+            }
             cout<<"marked "<<atmark<<endl;
             cout<<"PASS "<<q<<" horizon "<<depth<<endl;
             return 0;

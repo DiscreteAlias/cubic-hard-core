@@ -2,6 +2,8 @@
 
 [Adjusted heights](adjusted/README.md) give 0.9738 through seven steps, 0.9875 through eight and 0.9970 through nine. The [joint pattern condition](adjusted/patterns.md) forces a gap of 8 through 500 between marks in a window with two different run types at zero score.
 
+The [separate length allowances fail](eight/README.md) on induced graphs. One rectangular box defeats all eight original numerical targets even with arbitrary changes of height within the factor-two range.
+
 The [unrestricted pair estimate](budget.md) gives a factor of $25/24$ through 500 and at all lengths in a height with spread at most 1.462227.
 
 The [switching theorem](isolated.md) forces changes between isolated full vertices and runs of two through six at zero score. It also allows arbitrary direct nonfull steps between longer runs if isolated vertices are excluded.
