@@ -93,6 +93,13 @@ The [independent reconstruction](consistency/reversals/turns/returns/audit/READM
 ~~~sh
 bash consistency/reversals/turns/returns/coupled/replay.sh walk.txt
 python3 -IB consistency/reversals/turns/returns/coupled/gaps.py
+python3 -IB consistency/reversals/turns/returns/coupled/tangent.py consistency/reversals/turns/returns/coupled
+~~~
+
+Use the same table for the [all-length comparisons](consistency/reversals/turns/returns/reference/README.md#replay). This checks the exact-message walk and the inequality at reference occupations on 16,056,464 reachable states.
+
+~~~sh
+bash consistency/reversals/turns/returns/reference/replay.sh walk.txt
 ~~~
 
 For the [unrestricted 34-case refit](consistency/reversals/turns/shell/exceptions.md), run `MODE=exceptions bash consistency/reversals/turns/shell/replay.sh`. This also accepts the previous two inputs. Use `PREPARED=1` only when supplying an already refitted table in place of the eight-path table.
