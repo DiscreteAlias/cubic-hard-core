@@ -101,3 +101,5 @@ For the specific $h_{16}$ a uniform $R_{[17,40000]}h_{16}\le(24/10000)h_{16}$ wo
 ## Checks and improvements
 
 The [separate block review](continuation/README.md) proves that a completed return can discard endpoints with no two-step continuation. This improves the three gap denominators to 208, 2753 and 8277 using the original short-return bounds. The [exact one-vertex calculation](local.md) shows why a sharper scalar maximization by itself is insufficient at horizon 17.
+
+An [independent reconstruction](audit/README.md) checks the walk obligations, all constants for 16, both ratio bounds and the exact reachable terminal sets. The obstruction persists even on terminal labels individually realized by induced regions. The same restriction works for the [optimal single-vertex bound](local.md#restricting-the-terminal-support).
