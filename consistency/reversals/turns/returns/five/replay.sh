@@ -13,7 +13,8 @@ testcase(){
     "$work/check" "$1" "$work/grid" "$2" "$3" "$4" "$5" "$6"
 }
 {
-    testcase "$1" 9925 8900 1100 0 0
+    "$work/check" "$1" "$work/grid" 9925 8900 1100 0 0 "$work/caps"
+    python3 -IB "$base/caps.py" "$1" "$work/caps"
     testcase "$1" 9975 8500 1300 1 0
     testcase "$1" 9925 7700 1300 0 10000
     testcase "$1" 11268 12700 10000 0 0

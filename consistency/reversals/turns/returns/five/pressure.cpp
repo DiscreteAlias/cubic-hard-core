@@ -29,7 +29,7 @@ int shell(const Node& r,const vector<Node>& g){
     int z=0;
     for(auto m:used)z+=1<<(n-__builtin_popcountll(m));
     int unit=1<<n;
-    return (1000*unit+z)/(unit+z);
+    return (1000*unit+(unit+z)-1)/(unit+z);
 }
 
 
@@ -75,7 +75,7 @@ void support(const V& g,int flag,V& out){
 }
 
 int main(int argc,char**argv){
-    assert(argc==8);
+    assert(argc==8 || argc==9);
     q=atoi(argv[3]);
     alpha=atoi(argv[4]);
     band=atoi(argv[5]);
@@ -93,6 +93,14 @@ int main(int argc,char**argv){
     for(auto& row:g){
         full+=row.mask==31;
         index.push_back(shell(row,g));
+    }
+    if(argc==9){
+        ifstream existing(argv[8]);
+        assert(!existing);
+        ofstream out(argv[8]);
+        for(int b:index)out<<b<<"\n";
+        out.close();
+        assert(out);
     }
     cout<<N<<" rows, "<<full<<" possible five-child rows"<<endl;
     vector<Heights> w(N),next(N);
