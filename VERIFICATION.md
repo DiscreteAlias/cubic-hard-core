@@ -124,6 +124,8 @@ python3 -IB consistency/reversals/turns/audit/grid.py > grid.txt
 python3 -IB "$whole/excess.py" walk.txt five.bin grid.txt
 ~~~
 
+For the [five-child frequencies and run lengths](consistency/reversals/turns/returns/five/pressure.md), run `bash consistency/reversals/turns/returns/five/replay.sh walk.txt`. This uses the canonical walk alone, recomputes five integer fits and checks the scalar implications. The two small Python commands above check the uninterrupted-run estimate and the induced tube independently of the walk table.
+
 Use the same table for the [all-length comparisons](consistency/reversals/turns/returns/reference/README.md#replay). This checks the exact-message walk and the inequality at reference occupations on 16,056,464 reachable states.
 
 ~~~sh
