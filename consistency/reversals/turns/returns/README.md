@@ -18,6 +18,8 @@ There is also an exact criterion for strong spatial mixing using successive comp
 
 The [all-length bounds](reference/README.md) give a weight with factor at most $1+\epsilon$ on physical regions for every $\epsilon>0$. A [full walk obstruction](reference/walk.md) and a [comparison on physical paths](reference/README.md#returning-to-actual-occupations) separate the effect of longer memory from changes of occupation.
 
+The [complete-turn fit](whole/README.md) covers all 114,969 marked source masks and gives a [length-free contraction test](whole/README.md#first-returns-without-a-horizon) using the degrees along a return. The unrestricted product bound remains open.
+
 ## The first-completion operator
 
 Use actual finite recursion occurrences with at least five preceding steps, keeping the order, frame and walk row. Take all finite induced regions. This set is closed under passing to descendants. The depth restriction costs only a constant in uniform decay estimates. All operator bounds below are uniform over the entire set, even though any one finite tree terminates.
