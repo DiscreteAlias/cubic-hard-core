@@ -2,7 +2,9 @@
 
 At activity one use the [six-site event](../shell/full.md) $E=E_{9,6}$ with the prescribed orders. Each occurrence consists of a source, a turning arm and a shared exit. The source has four children, a nonzero incoming symbol, at least nine two-step paths and at least six visible sites. The arm has at most three exits, with the degree-three restrictions in the linked definition. Count a completion on reaching the shared exit. A gap is the number of edges between two successive completions. Two occurrences cannot overlap in an edge, since the arm has at most three children and a source needs four.
 
-**Results.** For a physical stationary law with score zero, the following frequencies are required. Frequencies are per step. In each row count a completion whose next completion is in the indicated range, with no intervening completion.
+**Further results.** The [coupled occupation test](coupled/README.md) proves contraction through 28 with factor 0.9893. Its [improved gap bounds](coupled/README.md#necessary-gaps-in-a-zero-score-law) subsume the next table.
+
+**Bounds from the degree and curvature calculations.** For a physical stationary law with score zero, the following frequencies are required. Frequencies are per step. In each row count a completion whose next completion is in the indicated range, with no intervening completion.
 
 | Gap in edges | Fraction of completions | Frequency per step |
 |---|---:|---:|
@@ -94,7 +96,7 @@ $$
 $$
 At zero score $e>1/5258$ by the six-site theorem. Therefore $g_J>e/a$, proving all three rows. No independence of gaps or ergodicity is assumed.
 
-## The missing estimate
+## A sufficient estimate using the earlier weight
 
 For the specific $h_{16}$ a uniform $R_{[17,40000]}h_{16}\le(24/10000)h_{16}$ would suffice, since $0.9972+1/3000+0.0024<1$. This is only a sufficient target. An upper bound on the short sum need not be close to its true value. The choice of weight and a hard split at 16 can both cost slack. The [local test for all lengths](bellman.md) instead fits the whole first return in one inequality using the same underlying exterior for all ordered prefixes. Its feasibility in a useful finite representation is open.
 

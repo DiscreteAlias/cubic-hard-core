@@ -1,0 +1,6 @@
+M=16, 112 directed endpoint pairs exact
+Midpoint sum <= 1735917568, product with rounding <= 1915561065739976703, quotient <= 1784005263
+Scaled slopes checked: 352
+M=32, 224 directed endpoint pairs exact
+Midpoint sum <= 979304448, product with rounding <= 1034724533006761983, quotient <= 963662316
+Scaled slopes checked: 832

@@ -1,0 +1,17 @@
+proposal 1 peak 120901051
+proposal 2 peak 72892803
+proposal 3 peak 74313079
+horizon 16 rate 9462/10000 minimum slack 3784778
+horizon 17 rate 9495/10000 minimum slack 14158690
+horizon 18 rate 9527/10000 minimum slack 8489042
+horizon 19 rate 9558/10000 minimum slack 9033864
+horizon 20 rate 9589/10000 minimum slack 14331102
+horizon 21 rate 9617/10000 minimum slack 14437506
+horizon 22 rate 9645/10000 minimum slack 11382590
+horizon 23 rate 9672/10000 minimum slack 3476928
+horizon 24 rate 9701/10000 minimum slack 17079291
+horizon 25 rate 9731/10000 minimum slack 2099805
+horizon 26 rate 9761/10000 minimum slack 20580159
+horizon 27 rate 9795/10000 minimum slack 3852925
+horizon 28 rate 9893/10000 minimum slack 732604
+All subset comparisons and return inequalities PASS
