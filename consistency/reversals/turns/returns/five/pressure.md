@@ -1,5 +1,7 @@
 # How often must a run of full vertices begin?
 
+The [short-run theorem](windows.md) forces runs of two through six full vertices at frequency above $1/166$ per step. It also gives a separate first-return test at full pairs.
+
 On a [stationary physical path](../../../../physical/stationary.md) at activity one call the vertex at time $t$ full when its actual number $d_t$ of children is five. Write $p_t$ for its true occupation. A **pair** ends at $t$ if $d_{t-1}=d_t=5$. A **start** is a pair with $d_{t-2}<5$. A **continuation** is a pair with $d_{t-2}=5$. Thus even a run of two full vertices has one start. A turn means the edge into the second vertex has nonzero symbol. The following are frequencies per step.
 
 **Theorem.** At zero score all of these restrictions hold simultaneously.

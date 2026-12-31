@@ -1,5 +1,7 @@
 # Consecutive five-child sources
 
+The [bounded run and pair-return estimates](windows.md) force short runs with both ends present. They give an open sufficient test on returns to a full pair through 500 steps.
+
 Work at activity one in a [physical ordered recursion](../../../../physical/stationary.md). Call an occurrence full if it actually has five children. Write $55$ for an edge joining two full occurrences. The five available symbols in a walk row are only a necessary condition for fullness.
 
 **Theorem.** There is a uniformly positive bounded weight $H$ on full occurrences, depending only on two symbols and the actual occupation, such that
