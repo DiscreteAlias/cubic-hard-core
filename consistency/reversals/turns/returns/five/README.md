@@ -10,7 +10,7 @@ $$
 $$
 Here $D_s\ge0$ charges displacements of the actual child occupations, including the side arms that cannot continue the run. Thus the **sum** over all uninterrupted $n$-edge runs of $55$, with path masses $\prod_{s\prec y}p_s$, terminal height $H_y$ and even the factor $\exp(\sum_{s\prec y}D_s)$, is at most $0.817765^n H_{\rm start}$. A separate [physical construction](tube.md) gives arbitrarily large products $G$ in the [complete-turn identity](../whole/README.md#a-weight-for-overlapping-pairs) before a first completion. Both estimates use actual induced regions.
 
-For unrestricted paths a second weight gives a frequency of $55$ below $0.749$ at score zero using just 50 cases. Neither result controls the cost of switching into and out of a run sufficiently to prove mixing.
+For unrestricted paths a second weight gives a frequency of $55$ below $0.749$ at score zero using just 50 cases. The [walk and occupation tests](pressure.md) tighten the frequency to $(0.0646,0.5)$ and show that runs of length at least two average fewer than six vertices when sampled at their starts. No estimate here controls the cost of switching into and out of a run sufficiently to prove mixing.
 
 ## All five arms see one exterior
 

@@ -1,0 +1,54 @@
+rate 9925 base 8900 radius 1100 turns 0 bonus 0
+359225 rows, 115654 possible five-child rows
+5 top 76852225 failing rows 292789 gap 15011019
+10 top 68036759 failing rows 242387 gap 1872970
+15 top 66969147 failing rows 241080 gap 315999
+20 top 67045188 failing rows 81750 gap 260447
+25 top 67070786 failing rows 54739 gap 250505
+30 top 67070786 failing rows 2 gap 1886
+31 top 67070786 failing rows 0 gap 0
+PASS 9925 8900
+rate 9975 base 8500 radius 1300 turns 1 bonus 0
+359225 rows, 115654 possible five-child rows
+5 top 73861674 failing rows 289973 gap 13146789
+10 top 67719095 failing rows 299653 gap 1548117
+15 top 66986620 failing rows 248657 gap 325169
+20 top 67103800 failing rows 196493 gap 432401
+25 top 67031748 failing rows 179570 gap 277195
+30 top 67031748 failing rows 9581 gap 253008
+35 top 67031748 failing rows 13 gap 366
+38 top 67031748 failing rows 0 gap 0
+PASS 9975 8500
+rate 9925 base 7700 radius 1300 turns 0 bonus 10000
+359225 rows, 115654 possible five-child rows
+5 top 74040779 failing rows 292007 gap 14469209
+10 top 68655572 failing rows 258401 gap 2580381
+15 top 67038180 failing rows 150657 gap 277915
+20 top 67044921 failing rows 81384 gap 262584
+25 top 67031570 failing rows 73416 gap 253636
+30 top 67031570 failing rows 0 gap 0
+PASS 9925 7700
+rate 11268 base 12700 radius 10000 turns 0 bonus 0
+359225 rows, 115654 possible five-child rows
+5 top 75789202 failing rows 295027 gap 11547957
+10 top 66676071 failing rows 278466 gap 1136638
+15 top 67055587 failing rows 31678 gap 207721
+20 top 66918292 failing rows 17478 gap 195359
+25 top 66939579 failing rows 10097 gap 207384
+29 top 66939579 failing rows 0 gap -1
+PASS 11268 12700
+rate 9999 base 7090 radius 1930 turns 0 bonus 10900
+359225 rows, 115654 possible five-child rows
+5 top 70307078 failing rows 283861 gap 15463258
+10 top 68308155 failing rows 236482 gap 2617004
+15 top 67071840 failing rows 254446 gap 363053
+20 top 67076415 failing rows 214115 gap 427153
+25 top 67090308 failing rows 189656 gap 413998
+30 top 67090613 failing rows 25014 gap 195071
+35 top 67090613 failing rows 381 gap 116312
+40 top 67090613 failing rows 0 gap 0
+PASS 9999 7090
+base 8900 frequency above 323/5000
+base 8500 frequency above 1/65
+base 7700 frequency above 18/625
+pair frequency below 1/2, mean run length below six
