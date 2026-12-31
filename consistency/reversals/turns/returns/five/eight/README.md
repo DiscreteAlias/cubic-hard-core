@@ -50,6 +50,22 @@ The same endpoint rules out every numerical allowance in the original [table of 
 
 There is substantial slack on the *same* box. Its seven-step sum in $g_7$ is below 0.075, far below the certified uniform 0.9738. Through twelve it remains below 0.12. A bound on the **combined** short and later mass at each state is still viable. The same qualification applies to other weights and powers of the return operator.
 
+## The revised separate allowances also fail
+
+A [direct check of the final marked step](../adjusted/audit/README.md#consequences-for-gaps) gives larger sufficient cumulative thresholds $y$. For each horizon $k$ subtract the certified short factor $\eta_k$ to obtain a proposed **separate** allowance for lengths $k+1$ through $m$. Every resulting number is too small even if the height varies arbitrarily within $h\le g\le 2h$ after rescaling. The cumulative tests are still open.
+
+| Lengths used in the lower bound | Uniform test must allow more than | Revised separate allowances with cutoffs |
+|---|---:|---|
+| 7–13 | 0.0369590419 | 0.017381 at 500 |
+| 8–13 | 0.0246546645 | 0.013055 at 450, 0.017277 at 500, 0.024256 at 700 |
+| 9–13 | 0.0153931687 | 0.004834 at 500, 0.007278 at 550 |
+| 10–13 | 0.0094697498 | 0.002271 at 800, 0.002838 at 1000 |
+
+For the length-13 term count only paths whose first step from $s$ is $+Y$ or $-Z$. The source $s$ is nonfull, so both children receive the fresh flag. Use their original positions in the child order, including earlier sibling deletions. The [two sums](later.log) over 17,351 and 17,527 marked occurrences, respectively, contribute at least 0.0006813980 and 0.0008704096 in $h$, including the occupation of $s$. The uncounted paths have nonnegative mass. Adding to the strict lower bounds for the completed lengths and dividing by two proves the table. Already the $-Z$ branch alone suffices in the tightest comparison.
+
+In particular, lengths 8 through 13 contribute more than 0.0493093290 in $h$. The old separate target 0.01265 requires spread greater than 3.89797. This is only a necessary condition on such a height.
+
+
 ## Two counting methods
 
 Use the [prescribed order and signed frame changes](../../../../../../mixing/README.md#which-branches-are-impossible). For each branch delete its source and all earlier siblings, including after turns. Each distinct path keeps its own induced mask. The occupation of $v$ in $M$ is
@@ -79,4 +95,4 @@ With the [canonical walk and first pressure table](../failure/README.md#replay),
 bash replay.sh walk.txt prices/p1.bin
 ~~~
 
-The script builds the original seven-step fit, checks the exact log and the SHA-256 of its proposed intercepts, and runs all three examples. To reuse the accepted little-endian table, give its path as the third argument. With a saved proposal the small witness also runs alone using `python3 -IB compact.py walk.txt w7.bin`. The box uses GNU C++17 with unsigned 128-bit integers and Python 3.11 or later.
+The script builds the original seven-step fit, checks the exact log and the SHA-256 of its proposed intercepts, and runs all three examples, including the partial length-13 check against the earlier box log and the verified cumulative thresholds. To reuse the accepted little-endian table, give its path as the third argument. With a saved proposal the small witness also runs alone using `python3 -IB compact.py walk.txt w7.bin`. The box uses GNU C++17 with unsigned 128-bit integers and Python 3.11 or later.
