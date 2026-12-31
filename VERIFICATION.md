@@ -91,6 +91,7 @@ For the [ten-path frequency bound](consistency/reversals/turns/ten/README.md#rep
 ~~~sh
 EXPORT_TEN="$PWD/ten.bin" bash consistency/reversals/turns/ten/replay.sh walk.txt five.bin
 python3 -IB consistency/reversals/turns/ten/rates.py
+bash consistency/reversals/turns/ten/audit/replay.sh walk.txt ten.bin
 bash consistency/reversals/turns/ten/repeat.sh walk.txt ten.bin proposal.bin
 ~~~
 
