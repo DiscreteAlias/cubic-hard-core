@@ -1,0 +1,16 @@
+pressure height
+parent and start 43559118810848266564/329758242019531092319 4103637069150463659/14993416771862530300
+no completions in the first seven steps
+8 marks {'NNNNFNFF': 89, 'NNNNNNFF': 334} terminal paths 2115 ratio in trillionths 27756772474 27756772475
+NNNNNNFF terminal paths 1670 ratio in trillionths 23704622316 23704622317
+NNNNFNFF terminal paths 445 ratio in trillionths 4052150157 4052150158
+9 marks {'NNNNFNNFF': 7, 'NNNNNNNFF': 55} terminal paths 310 ratio in trillionths 858596155 858596156
+10 marks {'NNNNFNFNFF': 46, 'NNNNFNNNFF': 72, 'NNNNNNFNFF': 238, 'NNNNNNNFFF': 6, 'NNNNNNNNFF': 845} terminal paths 6035 ratio in trillionths 5913884506 5913884507
+seven-step height
+parent and start 43559118810848266564/329758242019531092319 4103637069150463659/14993416771862530300
+no completions in the first seven steps
+8 marks {'NNNNFNFF': 89, 'NNNNNNFF': 334} terminal paths 2115 ratio in trillionths 32334623761 32334623762
+NNNNNNFF terminal paths 1670 ratio in trillionths 27626373330 27626373331
+NNNNFNFF terminal paths 445 ratio in trillionths 4708250431 4708250432
+9 marks {'NNNNFNNFF': 7, 'NNNNNNNFF': 55} terminal paths 310 ratio in trillionths 956399603 956399604
+10 marks {'NNNNFNFNFF': 46, 'NNNNFNNNFF': 72, 'NNNNNNFNFF': 238, 'NNNNNNNFFF': 6, 'NNNNNNNNFF': 845} terminal paths 6035 ratio in trillionths 6858600184 6858600185
