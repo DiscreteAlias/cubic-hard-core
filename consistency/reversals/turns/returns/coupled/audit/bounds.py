@@ -1,11 +1,14 @@
 """Independently bound tangent coefficients with squaring and integer square roots."""
 from fractions import Fraction as F
 from math import isqrt
+import sys
 
 if not __debug__:
     raise SystemExit("Enable assertions")
 H, N = 1 << 196, 1 << 64
-D, B, M = 1 << 30, 1 << 22, 32
+D, B = 1 << 30, 1 << 22
+M = int(sys.argv[1]) if len(sys.argv)>1 else 32
+assert M in (32,64)
 
 
 def ceil_div(a, b):

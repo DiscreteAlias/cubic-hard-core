@@ -14,3 +14,7 @@ depth 26 rate 9761/10000 slack 20580159 row 264270 slope 32
 depth 27 rate 9795/10000 slack 3852925 row 264270 slope 14
 depth 28 rate 9893/10000 slack 732604 row 208544 slope 2
 depth 29 rate 10000/10000 slack -104190000 row 333073 slope 0
+states 788226, terminal lines 22990400
+depth 28 rate 9846/10000 slack 7373178 row 148357 slope 1
+depth 29 rate 9963/10000 slack 9132284 row 289337 slope 0
+depth 30 rate 10000/10000 slack -2971920000 row 4 slope 15

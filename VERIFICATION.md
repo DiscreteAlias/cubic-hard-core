@@ -92,6 +92,7 @@ The [independent reconstruction](consistency/reversals/turns/returns/audit/READM
 
 ~~~sh
 bash consistency/reversals/turns/returns/coupled/replay.sh walk.txt
+bash consistency/reversals/turns/returns/coupled/audit/replay.sh walk.txt
 python3 -IB consistency/reversals/turns/returns/coupled/gaps.py
 python3 -IB consistency/reversals/turns/returns/coupled/tangent.py consistency/reversals/turns/returns/coupled
 ~~~
