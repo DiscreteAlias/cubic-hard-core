@@ -1,0 +1,8 @@
+K 5 penalty 709179/1000000 rate 9998771/10000000 frequency above 1/2800
+K 6 penalty 180939/250000 rate 1247559/1250000 frequency above 1/166
+K 7 penalty 732701/1000000 rate 4984723/5000000 frequency above 1/102
+K 8 penalty 738729/1000000 rate 9962079/10000000 frequency above 1/80
+spread 1 through 500 target 2493/2500 tail below 13/500 result below 99993542 in hundred-millionths
+spread 1 through 800 target 9997/10000 tail below 7/2500 result below 99997982 in hundred-millionths
+spread 1 through 1000 target 9921/10000 tail below 151/5000 result below 99991003 in hundred-millionths
+spread 2 through 800 target 997/1000 tail below 7/2500 result below 99998879 in hundred-millionths

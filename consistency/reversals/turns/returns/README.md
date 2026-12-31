@@ -1,5 +1,7 @@
 # From a shared-corner turn to the next one
 
+For a different stopping rule, the [five-child pair estimate](five/windows.md) gives a discounted factor of $1/0.89$ at rate 0.9925. Its 500-step sufficient test remains open. The bounds for the two events use different operators.
+
 At activity one use the [six-site event](../shell/full.md) $E=E_{9,6}$ with the prescribed orders. Each occurrence consists of a source, a turning arm and a shared exit. The source has four children, a nonzero incoming symbol, at least nine two-step paths and at least six visible sites. The arm has at most three exits, with the degree-three restrictions in the linked definition. Count a completion on reaching the shared exit. A gap is the number of edges between two successive completions. Two occurrences cannot overlap in an edge, since the arm has at most three children and a source needs four.
 
 The [endpoint comparison](../transfer/README.md) sharpens the short estimate to 0.996288 through 29 and reduces the sufficient middle interval to 30 through 19,300 in a new clipped weight. The [five-child estimates](five/pressure.md) force frequent short runs at zero score. A [physical tube](five/tube.md) rules out any constant bound on each individual complete-turn product.
