@@ -1,5 +1,7 @@
 # Compulsory short runs and a first-return test at pairs
 
+An [independent check](flags.md) verifies the finite records and gives sufficient 500-step tests that allow changing the height.
+
 Use the [five pressure inequalities](pressure.md) on the physical recursion at activity one. A full vertex has five actual children. A run is maximal. Define $B_K$ to be a run of two through $K$ full vertices, inclusive, whose second vertex has occupation in $[0.032,0.418]$. Require a nonfull vertex immediately on each side.
 
 **Theorem.** Any stationary law of score zero would have the following frequencies of starts of $B_K$, per step. The run can equally be counted on its first subsequent nonfull vertex because it has bounded length. The rows are nested.

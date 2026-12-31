@@ -1,10 +1,12 @@
 # Consecutive five-child sources
 
+The [independent suffix check](suffix.md) sharpens the run rate to 0.79836 and explains the initialization at a child of the graph root. The [length estimate](lengths.md) gives an exponential tail and mean below 5.98 at zero score. A [rectangular box](square.md) gives a large single-path product within 22 edges.
+
 The [bounded run and pair-return estimates](windows.md) force short runs with both ends present. A [physical counterexample](failure/README.md) defeats the fixed-height test for full pairs, leaving an adjustable-height criterion open.
 
 Work at activity one in a [physical ordered recursion](../../../../physical/stationary.md). Call an occurrence full if it actually has five children. Write $55$ for an edge joining two full occurrences. The five available symbols in a walk row are only a necessary condition for fullness.
 
-**Theorem.** There is a uniformly positive bounded weight $H$ on full occurrences, depending only on two symbols and the actual occupation, such that
+**Theorem.** There is a uniformly positive bounded weight $H$ on full nonroot occurrences, depending only on two symbols and the actual occupation, such that
 $$
  p_s\sum_{k:\,d_k=5} H_k \le 0.817765\, e^{-D_s} H_s
  \quad (d_s=5).

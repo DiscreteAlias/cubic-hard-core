@@ -1,0 +1,7 @@
+K 5 states 12 direct frequency above 357881 in billionths
+K 6 states 14 direct frequency above 6047040 in billionths
+K 7 states 16 direct frequency above 9839813 in billionths
+K 8 states 18 direct frequency above 12548937 in billionths
+pair cut 500 spread 6/5 target 99281/100000 bound below 999991683 in billionths
+pair cut 500 spread 2 target 97387/100000 bound below 999995609 in billionths
+pair cut 800 spread 2 target 24933/25000 bound below 999999420 in billionths
