@@ -135,7 +135,8 @@ EXPORT_PRICES="$PWD/prices" bash "$five/replay.sh" walk.txt
 bash "$five/audit/replay.sh" walk.txt prices/p{1..5}.bin
 bash "$five/switch.sh" walk.txt prices
 bash "$five/budget.sh" walk.txt prices/p1.bin
-bash "$five/adjusted/replay.sh" walk.txt prices
+EXPORT_HEIGHTS="$PWD/proposals" bash "$five/adjusted/replay.sh" walk.txt prices
+bash "$five/eight/replay.sh" walk.txt prices/p1.bin proposals/w7.bin
 python3 -IB "$five/failure/witness.py" walk.txt prices/p1.bin
 python3 -IB "$five/failure/continuation.py" walk.txt prices/p1.bin
 ~~~

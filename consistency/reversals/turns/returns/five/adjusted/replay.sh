@@ -15,6 +15,8 @@ python3 -IB "$base/../../coupled/grid.py" 16 > "$work/grid"
 echo "fae51ca1ce7a04bc2e15ceab9d69cdb9c9be3e9cdc4b3432b872300826586d39  $work/grid" | sha256sum --quiet -c -
 g++ -O3 -std=c++17 -march=native -fopenmp -Wall -Wextra -iquote "$base/../../../audit" "$base/returns.cpp" -o "$work/returns"
 if test "$#" = 0; then set -- 1 6 7 8 9; fi
+unset EXPORT_ADJUSTED
+if [[ -n ${EXPORT_HEIGHTS:-} ]]; then mkdir -- "$EXPORT_HEIGHTS"; fi
 for n in "$@"; do
     case $n in
         1) q=9400;;
@@ -23,6 +25,7 @@ for n in "$@"; do
         9) q=9970;;
         *) exit 2;;
     esac
+    if [[ -n ${EXPORT_HEIGHTS:-} ]]; then export EXPORT_ADJUSTED="$EXPORT_HEIGHTS/w$n.bin"; fi
     "$work/returns" "$walk" "$work/grid" "$prices/p1.bin" "$q" "$n" | tee "$work/h$n.log"
     diff -u "$base/h$n.log" "$work/h$n.log"
 done

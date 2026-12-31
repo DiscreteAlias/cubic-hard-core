@@ -7,7 +7,7 @@ $$
  h\le g\le A h,\qquad R_{\le k}g\le\eta g,\qquad Jg\le\eta D h .
  \tag{1}
 $$
-All starting flags are allowed. All bounds are uniform over physical occurrences. Each row uses its own terminal height throughout the sum. The last column prices the final step relative to the *old* height, which reduces the cost of the tail.
+All starting flags are allowed. All bounds are uniform over physical nonroot occurrences with the prescribed walk row. Each row uses its own terminal height throughout the sum. The last column prices the final step relative to the *old* height, which reduces the cost of the tail.
 
 | $k$ | $\eta$ | $A$ | $D$ |
 |---:|---:|---:|---:|
@@ -30,9 +30,9 @@ $$
  Rg/g\le y+Q^m(\eta D-y/Q).
  \tag{3}
 $$
-In particular for the seven-step weight a uniform upper bound of **0.01265** on $\sum_{l=8}^{500}R_lg/g$ would suffice for strong spatial mixing. Indeed this would give $y\le0.98645$ at $m=500$ and the right side of (3) would be strictly below one. This extra inequality is open. It suffices to check unmarked starts. The [first-return criterion](../windows.md#discounted-sums-and-sufficient-tests) then applies.
+In particular for the seven-step weight a uniform upper bound of **0.01265** on $\sum_{l=8}^{500}R_lg/g$ would suffice for strong spatial mixing. Indeed this would give $y\le0.98645$ at $m=500$ and the right side of (3) would be strictly below one. [The extra inequality is false](../eight/README.md), already at length eight. The implication remains valid. It suffices to check unmarked starts. The [first-return criterion](../windows.md#discounted-sums-and-sufficient-tests) then applies.
 
-Here are other cuts, with the corresponding necessary fraction of *marked pair completions* followed by a gap in the indicated range under any stationary law of score zero. The sufficient extra bound column is a separate **open** target on the sum over that range in the indicated weight. The small fraction concerns frequencies along a stationary path, not the uniform mass to be bounded at every starting state.
+Here are other cuts, with the corresponding necessary fraction of *marked pair completions* followed by a gap in the indicated range under any stationary law of score zero. The sufficient extra bound column is a sufficient target on the sum over that range in the indicated weight. **Every displayed numerical allowance has since been disproved** by one [induced box](../eight/README.md). The necessary fractions remain valid. The small fraction concerns frequencies along a stationary path, not the uniform mass to be bounded at every starting state.
 
 | Weight from $k$ | Gap range | Sufficient extra bound | Necessary fraction greater than | Divisor $b$ |
 |---:|---:|---:|---:|---:|
@@ -94,3 +94,5 @@ bash replay.sh walk.txt prices
 ~~~
 
 This runs five fits and [the scalar comparisons](rates.log), then regenerates the isolated-vertex table and checks the [joint pattern estimates](patterns.md). Optional final arguments select horizons, for example `bash replay.sh walk.txt prices 1 7`. With a subset the scalar step still reads all five saved logs. For the three-event theorem also verify the independent ingredients with `bash ../switch.sh walk.txt prices`.
+
+To keep the accepted after-state vectors, set `EXPORT_HEIGHTS="$PWD/proposals"` before the Bash command on the same line. Use a new directory. Each `wN.bin` contains 359,225 rows of 16 native signed 32-bit intercepts with slope varying fastest. The after vector is an upper envelope at unmarked states for the special one-step fit, where the definition uses the old height there. The [physical tests](../eight/README.md) use the horizon-seven file.
