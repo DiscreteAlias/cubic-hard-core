@@ -14,7 +14,9 @@ lib.count_box.argtypes = [POINTER(c_uint), POINTER(c_uint64)]
 lib.count_box.restype = None
 S = 2**80
 layer = 2**20 - 1
-height = [Path(a).read_bytes() for a in argv[3:]]
+partial = argv[-1] == "--partial13"
+assert len(argv) == 5 + partial
+height = [Path(a).read_bytes() for a in argv[3:5]]
 assert [len(h) for h in height] == [359225*64, 359225*192]
 with open(argv[2]) as f:
     assert int(next(f)) == 359225
@@ -135,7 +137,50 @@ def setup():
     return start, h
 
 
+def later():
+    # Select two subtrees after applying the prescribed sibling deletions.
+    m, v, _, _ = start
+    kids = list(children(*start))
+    assert len(kids) == 4
+    a, b = prob(m, v)
+    total = 0
+    for k, delta in ((3, 4), (0, -20)):
+        marked.clear()
+        assert kids[k][1] - v == delta
+        out = visit(*kids[k], False, 2)
+        # Retain only the lower pressure-height component. The initial
+        # source is nonfull so each child starts with the fresh flag.
+        add = (a*out[2]//b)*10**10//base[3]
+        total += add
+        print("step", delta, "marks", len(marked), "h lower", add, flush=True)
+    assert total > 7544800
+    # Read the earlier lower endpoints from the verified log.
+    rows12 = Path(__file__).with_name("box.log").read_text().splitlines()
+    h = {int(f[1]): int(f[-2]) for f in map(str.split, rows12) if f[0] == "length"}
+    assert sorted(h) == list(range(1, 13))
+    h[13] = total
+    cuts = Path(__file__).resolve().parents[1]/"adjusted"/"audit"/"cuts.log"
+    eta = {7: 973800, 8: 973800, 9: 987500, 10: 997000}
+    tested = 0
+    for row in cuts.read_text().splitlines():
+        f = row.split()
+        if f[-1] == "n/a":
+            continue
+        k, m, y = int(f[0]), int(f[2]), int(f[-1])
+        lower = sum(h[j] for j in range(k, 14))//2
+        extra = y - eta[k]
+        print("range", k, m, "extra millionths", extra, "half-sum lower", lower)
+        assert m >= 13 and lower > extra*10000
+        tested += 1
+    assert tested == 8
+
+
 start, base = setup()
+if partial:
+    marked = []
+    target = 13
+    later()
+    raise SystemExit
 assert count(zmask) == 10416761898924932374209440663328717821
 g, h = [0], [0]
 upper = 0
