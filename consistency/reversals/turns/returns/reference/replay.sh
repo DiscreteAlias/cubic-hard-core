@@ -12,5 +12,6 @@ build=(g++ -std=c++17 -O3 -march=native -fopenmp -Wall -Wextra)
 sed '/^int main(/,$d' "$base/../../../../../mixing/walks.cpp" > "$work/walks.hpp"
 for mode in walk physical; do
     "${build[@]}" -iquote "$work" "$base/$mode.cpp" -o "$work/$mode"
-    "$work/$mode" "$1"
+    "$work/$mode" "$1" | tee "$work/$mode.log"
 done
+python3 -IB "$base/shifts.py" "$work/physical.log"

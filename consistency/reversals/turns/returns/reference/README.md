@@ -111,6 +111,8 @@ $$
 $$
 This is an averaged requirement on an equality law. No bound here rules it out. The [corner inequality](walk.md#a-physical-conflict) illustrates a joint constraint that can be used when bounding the gain over several steps.
 
+The [signed test](shifts.md) writes the gain after a square-root correction as a linear expression in the changes of child log vacancies minus explicit nonnegative terms. The [17-site example](shifts.md#a-physical-test-at-a-source) defeats both one-step weights at a physical source.
+
 ## Replay
 
 Use the [pinned walk table](../degree.md#replay) and run from the repository root with Python 3.11 or later, GNU C++17 with OpenMP, Bash and GNU core utilities. Allow 2 GiB of working memory.
@@ -119,4 +121,4 @@ Use the [pinned walk table](../degree.md#replay) and run from the repository roo
 bash consistency/reversals/turns/returns/reference/replay.sh walk.txt
 ~~~
 
-The script checks [scalar constants](constants.py), certifies the [expanding walk](walk.cpp) and runs the [joint transition test](physical.cpp). It takes the memory-twelve compiler from the repository, omitting its standalone main function. Compare standard output with [the recorded log](verified.log). The compiler also reports trie sizes on standard error. The true-return bound (1) uses the earlier [five-site result](../../shell/full.md) in addition to the scalar comparisons.
+The script checks [scalar constants](constants.py), certifies the [expanding walk](walk.cpp) and runs the [joint transition test](physical.cpp). It takes the memory-twelve compiler from the repository, omitting its standalone main function. It also checks the [signed test examples](shifts.py) and counts rows passing the degree inequality. Compare standard output with [the recorded log](verified.log). The compiler also reports trie sizes on standard error. The true-return bound (1) uses the earlier [five-site result](../../shell/full.md) in addition to the scalar comparisons.
