@@ -97,3 +97,7 @@ At zero score $e>1/5258$ by the six-site theorem. Therefore $g_J>e/a$, proving a
 ## The missing estimate
 
 For the specific $h_{16}$ a uniform $R_{[17,40000]}h_{16}\le(24/10000)h_{16}$ would suffice, since $0.9972+1/3000+0.0024<1$. This is only a sufficient target. An upper bound on the short sum need not be close to its true value. The choice of weight and a hard split at 16 can both cost slack. The [local test for all lengths](bellman.md) instead fits the whole first return in one inequality using the same underlying exterior for all ordered prefixes. Its feasibility in a useful finite representation is open.
+
+## Checks and improvements
+
+The [separate block review](continuation/README.md) proves that a completed return can discard endpoints with no two-step continuation. This improves the three gap denominators to 208, 2753 and 8277 using the original short-return bounds. The [exact one-vertex calculation](local.md) shows why a sharper scalar maximization by itself is insufficient at horizon 17.
