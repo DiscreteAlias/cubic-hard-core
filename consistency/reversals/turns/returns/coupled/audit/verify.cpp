@@ -10,7 +10,17 @@
 using namespace std;
 using namespace walk;
 using Z = int64_t;
-constexpr int K=64, B=1<<22, cells=112, unit=B/32, denom=1<<30, limit=46*B;
+#ifdef REFINED
+constexpr int M=64;
+constexpr int start=28, last=30;
+constexpr int rates[]={9846,9963,10000};
+#else
+constexpr int M=32;
+constexpr int start=16, last=29;
+constexpr int rates[]={9462,9495,9527,9558,9589,9617,9645,9672,9701,9731,9761,9795,9893,10000};
+#endif
+static_assert(sizeof(rates)/sizeof(rates[0])==last-start+1);
+constexpr int K=64, B=1<<22, cells=M*7/2, unit=B/M, denom=1<<30, limit=46*B;
 using Line=array<int,K>;
 using Index=array<int,5>;
 static_assert(sizeof(Line)==K*4);
@@ -40,7 +50,15 @@ void transform(Line& out,const Line& a) {
             stop=min(cells,(a[j-1]-a[j]+unit/2-1)/unit);
         }
         for (;m<stop;++m) {
-            for (int e=0;e<2;++e) {
+            if constexpr(M==64) {
+                // Evaluate the two endpoints together on the finer mesh.
+                auto [p,t]=edge[2*m];
+                auto [q,u]=edge[2*m+1];
+                int y=int((Z(p)*(a[j]+j*unit*m)+denom-1)>>30);
+                int w=int((Z(q)*(a[j]+j*unit*(m+1))+denom-1)>>30);
+                #pragma omp simd
+                for (int k=0;k<K;++k) out[k]=max(out[k], max(y-k*t,w-k*u));
+            } else for (int e=0;e<2;++e) {
                 auto [p,t]=edge[2*m+e];
                 Z product=Z(p)*(a[j]+j*unit*(m+e));
                 int y=int((product+denom-1)>>30);
@@ -131,7 +149,8 @@ Result measure(const vector<Index>& idx, const vector<Line>& cur,
 int main(int argc,char** argv) {
     assert(argc==4);
     auto rows=read(argv[1]);
-    check_absence(rows);
+    // The first sweep proves walk inclusion once for both meshes.
+    if constexpr(M==32) check_absence(rows);
     ifstream grid(argv[2]);
     for(auto& [p,t]:edge) {
         assert(grid>>p>>t);
@@ -151,16 +170,16 @@ int main(int argc,char** argv) {
     auto idx=prepare(rows,count);
     cout<<"states "<<count<<", terminal lines "<<n*K<<endl;
     vector<Line> prev(count),cur(count);
-    const int rates[]={9462,9495,9527,9558,9589,9617,9645,9672,9701,9731,9761,9795,9893,10000};
-    for(int depth=1;depth<=29;++depth) {
+    for(int depth=1;depth<=last;++depth) {
         #pragma omp parallel for schedule(static,1024)
         for(int i=0;i<n;++i) update(idx,i,rows[i],term,prev,cur);
-        if(depth>=16) {
-            int r=rates[depth-16];
+        if(depth>=start) {
+            int r=rates[depth-start];
             auto ans=measure(idx,cur,term,r);
             cout<<"depth "<<depth<<" rate "<<r<<"/10000 slack "<<ans.slack
                 <<" row "<<ans.i<<" slope "<<ans.k<<endl;
-            if(depth<=28) assert(ans.slack>=0);
+            // The last depth is only a diagnostic at rate one.
+            if(depth<last) assert(ans.slack>=0);
         }
         prev.swap(cur);
     }

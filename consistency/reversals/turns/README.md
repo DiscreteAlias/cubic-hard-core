@@ -14,7 +14,7 @@ The first two conditions are exactly the [consecutive-turn jump](../jumps/README
 
 The [full five-site calculation](shell/full.md) requires at least six distinct visible sites for the event with frequency greater than $1/5258$. The [unrestricted pressure refit](shell/exceptions.md) exempts all 34 possible remote cutoffs. At those sources, the [entropy and joint odds estimate](shell/entropy.md) gives an explicit cost even when the later arm has zero response.
 
-The [next completion](returns/README.md) of this event gives an equivalent mixing criterion. A [degree bound](returns/degree.md) handles all first returns within 15 steps together. Accounting for [unequal child contributions](returns/curvature.md) passes 16. Each calculation has a certified obstruction at the next length within its own relaxation. Using [the same occupation in successive calculations](returns/coupled/README.md) reaches 28 edges with factor 0.9893.
+The [next completion](returns/README.md) of this event gives an equivalent mixing criterion. A [degree bound](returns/degree.md) handles all first returns within 15 steps together. Accounting for [unequal child contributions](returns/curvature.md) passes 16. Each calculation has a certified obstruction at the next length within its own relaxation. Using [the same occupation in successive calculations](returns/coupled/README.md) reaches 29 edges with [factor 0.9963](returns/coupled/audit/README.md).
 
 **Improved interpolation.** The [forward walk check and sharper chord estimate](paths/review/README.md) give frequency above **$1/5258$** for the event at sources with at least nine two-step paths.
 

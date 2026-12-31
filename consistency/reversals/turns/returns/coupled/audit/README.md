@@ -1,6 +1,22 @@
-# Independent check of the coupled first-return bound
+# A physical first-return bound through 29 edges
 
-At unit activity the [coupled bound](../README.md) through 28 edges holds on all physical starts. The [new sweep](verify.cpp) takes only the walk, a terminal proposal and independently bounded scalar coefficients. It reproduces all 13 minimum margins from the 32-mesh calculation. The smallest margin at depth 28 is **732604**, in units of $1/(10000\cdot2^{22})$ before normalization, at row 208544 and slope 2. Row numbers start at zero.
+At unit activity take the [first-completion operators](../../README.md#the-first-completion-operator) for $E_{9,6}$ with the prescribed orders. On all physical starts the **same weight** $h$ from the [32-mesh calculation](../README.md) satisfies
+$$
+1/72\le h\le 1,\qquad R_{\le 28}h\le 0.9846h,\qquad R_{\le 29}h\le 0.9963h.
+$$
+These inequalities bound the sum of all first returns through the indicated length with the true occupation at each strict ancestor.
+
+The [independent sweep](verify.cpp) reproduces all 13 minimum margins of the earlier 32-mesh calculation. Keeping its terminal function and 64 slopes fixed, the second sweep halves the tangent cell width from $1/32$ to $1/64$. The earlier test failed at 29 with the coarser cells. The finer cells suffice.
+
+| Cell width | Horizon | Factor | Minimum slack | Row | Slope |
+|---|---:|---:|---:|---:|---:|
+| $1/32$ | 28 | 0.9893 | 732604 | 208544 | 2 |
+| $1/32$ | 29 | 1 | −104190000 | 333073 | 0 |
+| $1/64$ | 28 | 0.9846 | 7373178 | 148357 | 1 |
+| $1/64$ | 29 | 0.9963 | 9132284 | 289337 | 0 |
+| $1/64$ | 30 | 1 | −2971920000 | 4 | 15 |
+
+Slack uses units of $1/(10000\cdot2^{22})$ before normalization. Row numbers start at zero. A negative entry records a failed sufficient comparison. It yields no physical lower bound or cutoff.
 
 ## Walk and stops
 
@@ -20,9 +36,13 @@ with 64 squarings. To enclose $\log q$ for $q=1+e^{-c}$ use 64 successive square
 $$
 N(1-1/r)\le\log q\le N(r-1),\qquad r=q^{1/N}.
 $$
-Each step rounds outwards on the grid of scale $2^{196}$. Rational endpoint tests certify the ceilings of $2^{30}P^\#$ and floors of $2^{22}T^\#$ on both sides of all 112 cells. The same exponential bound proves $e^{89/128}>2$, so $5\log 2<7/2$.
+Each step rounds outwards on the grid of scale $2^{196}$. Rational endpoint tests certify the ceilings of $2^{30}P^\#$ and floors of $2^{22}T^\#$ on both sides of all 112 coarse cells and 224 fine cells. The same exponential bound proves $e^{89/128}>2$, so $5\log 2<7/2$.
 
-The [integer sweep](verify.cpp) assigns cells to a child slope until their midpoint reaches the difference of the two neighboring intercepts. Any such assignment works because each line bounds its entire group's sum. For every cell both endpoints enter the upper bound on every parent intercept. At the final comparison the difference between adjacent parent intercepts is multiplied by the remainder of $rk$ in units of $10^{-4}$. This gives the intercept at slope $rk$ by taking a convex combination of the two bounding lines. Testing every terminal slope $k$ proves the return bound with the complete terminal function.
+The [integer sweep](verify.cpp) assigns cells to a child slope until their midpoint reaches the difference of the two neighboring intercepts. Any such assignment works because each line bounds its entire group's sum. For every cell both endpoints enter the upper bound on every parent intercept. For the final comparison let $C$ be the output on flag zero and $W$ the proposed terminal vector on the same row. With factor $r<1$ set $i=\lfloor rk\rfloor$ and $\theta=rk-i$. The checker bounds
+$$
+C_i-\theta(C_i-C_{i+1})\le rW_k
+$$
+in integer arithmetic after multiplying by 10000. This convex combination of the two bounding lines has slope $rk$. Testing every terminal slope $k$ proves the return bound with the complete terminal function. The diagnostic comparisons at $r=1$ use $C_k$ directly.
 
 Before reusing a vector the checker verifies that its intercepts lie in $[0,46B)$ and decrease weakly, where $B=2^{22}$. The largest possible endpoint input is $(5\cdot46+63\cdot7/2)B<2^{31}$. Its product with the rounded probability, including the ceiling increment, fits signed 64 bits. Both the rounded quotient and $63B$ fit signed 32 bits. All terms of the last comparison have magnitude at most $10000\cdot46B$ and use signed 64 bits.
 
@@ -34,4 +54,4 @@ Supply the [same walk](../../degree.md#replay). From the repository root use GNU
 bash consistency/reversals/turns/returns/coupled/audit/replay.sh walk.txt
 ~~~
 
-The script extracts a proposal after three fitting sweeps of the original program. On little-endian machines the row-major array of 32-bit terminal intercepts has SHA-256 `e1f6c184eedce967ca635bb4d4fef44c72b4b2af9b2e3c165a27f4153039547b`. The checker verifies its own input bounds. See the [recorded margins](verify.log).
+Set `EXPORT_PROPOSAL` to a new filename to keep the raw terminal vector for further checks. The script extracts a proposal after three fitting sweeps of the original program. On little-endian machines the row-major array of 32-bit terminal intercepts has SHA-256 `e1f6c184eedce967ca635bb4d4fef44c72b4b2af9b2e3c165a27f4153039547b`. The verifier checks the walk inclusion once and validates its terminal input in each sweep. The [recorded margins](verify.log) list the two sweeps in order. The last comparison in each is the diagnostic at factor one.

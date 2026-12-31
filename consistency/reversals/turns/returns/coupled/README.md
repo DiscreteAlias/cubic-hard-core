@@ -1,5 +1,7 @@
 # The same occupation on both sides of an edge
 
+**Update.** The [finer calculation](audit/README.md) gives 0.9846 through 28 and 0.9963 through 29 with the second weight below.
+
 At unit activity let $R_k$ be the [first-completion operator](../README.md#the-first-completion-operator) for $E_{9,6}$ with the specified ordering. The estimate below bounds the sum of **all** first returns through a given horizon, with the actual occupations multiplying the paths.
 
 **Theorem.** There is a weight $h$ on physical recursion occurrences, determined by the walk row and the true occupation there, such that

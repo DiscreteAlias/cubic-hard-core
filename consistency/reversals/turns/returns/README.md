@@ -2,7 +2,7 @@
 
 At activity one use the [six-site event](../shell/full.md) $E=E_{9,6}$ with the prescribed orders. Each occurrence consists of a source, a turning arm and a shared exit. The source has four children, a nonzero incoming symbol, at least nine two-step paths and at least six visible sites. The arm has at most three exits, with the degree-three restrictions in the linked definition. Count a completion on reaching the shared exit. A gap is the number of edges between two successive completions. Two occurrences cannot overlap in an edge, since the arm has at most three children and a source needs four.
 
-**Further results.** The [coupled occupation test](coupled/README.md) proves contraction through 28 with factor 0.9893. Its [improved gap bounds](coupled/README.md#necessary-gaps-in-a-zero-score-law) subsume the next table.
+**Further results.** The [coupled occupation test](coupled/README.md) and its [independent refinement](coupled/audit/README.md) prove contraction through 28 at 0.9846 and through 29 at 0.9963. Its [improved gap bounds](coupled/README.md#necessary-gaps-in-a-zero-score-law) subsume the next table.
 
 **Bounds from the degree and curvature calculations.** For a physical stationary law with score zero, the following frequencies are required. Frequencies are per step. In each row count a completion whose next completion is in the indicated range, with no intervening completion.
 

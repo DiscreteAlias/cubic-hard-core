@@ -6,6 +6,9 @@ walk=$(realpath "$1")
 base=$(realpath "${2:-$here/..}")
 work=$(mktemp -d "$here/check.XXXXXXXX")
 trap 'rm -rf -- "$work"' EXIT
+if [[ -n ${EXPORT_PROPOSAL:-} ]]; then
+    target=$(realpath -m "$EXPORT_PROPOSAL")
+fi
 cd "$work"
 export TMPDIR=$work OMP_NUM_THREADS=${OMP_NUM_THREADS:-2}
 echo "61e6f19a5ab0559b38895475dc9bb071fcaa0301550aeb65b7a8230c28611fd6  $walk" | sha256sum --quiet -c -
@@ -19,9 +22,15 @@ sed -e '/bool verify=h==4;/a\        if(verify){ for(const auto\& row:w)cout.wri
 "${build[@]}" -I"$base" -DFINE fitter.cpp -o fitter
 ./fitter "$walk" grid > proposal.bin
 sha256sum proposal.bin
+if [[ -n ${EXPORT_PROPOSAL:-} ]]; then
+    ( set -o noclobber; cat proposal.bin > "$target" )
+fi
 
 # Independent integer bounds and recurrence.
-python3 -IB "$here/bounds.py" > bounds
+python3 -IB "$here/bounds.py" 32 > bounds
 cmp bounds grid
 "${build[@]}" -I"$base/../audit" "$here/verify.cpp" -o verify
 ./verify "$walk" bounds proposal.bin
+python3 -IB "$here/bounds.py" 64 > bounds64
+"${build[@]}" -I"$base/../audit" -DREFINED "$here/verify.cpp" -o refined
+./refined "$walk" bounds64 proposal.bin
