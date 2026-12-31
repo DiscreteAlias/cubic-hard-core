@@ -67,3 +67,16 @@ python3 -IB independent.py
 ~~~
 
 The [recorded output](local.log) has minimum squared ratio at least $1021017/10^6$ on the last pass. The [independent rational calculation](independent.py) also checks the constants for the original [degree](degree.md) and [curvature](curvature.md) bounds and gap frequencies using the reported walk ratios. Its [results](independent.log) do not depend on the trial search.
+
+## Restricting the terminal support
+
+Let $E$ be the 75,475 walk rows with explicit examples of a completion, and let $\Pi_E$ set all other entries to zero. One can use $\Pi_E T_{17}\Pi_E$ in the obstruction above. In the checker, pass the binary indicator of $E$ as a second argument. Initialize with amplitude one on $E$ and zero elsewhere. After each 17-step pass, set the result outside $E$ to zero. The internal continuation calculation still uses every walk row.
+
+The third pass verifies $100 c_v^2\ge102 a_v^2$ everywhere, with 75,472 positive input coordinates. Thus the obstruction holds even for weights tested only on $E$ and with every terminal contribution outside $E$ discarded. This statement concerns the projected relaxation. The separate finite regions realizing the endpoint labels do not supply a joint realization of a maximizing transition.
+
+Use the mask produced by the [independent endpoint check](audit/README.md#replay) with the same walk. The [recorded run](projected.log) attains at least $1022339/10^6$ on the positive coordinates.
+
+~~~sh
+bash audit/replay.sh walk.txt endpoints.bin
+./local walk.txt endpoints.bin
+~~~

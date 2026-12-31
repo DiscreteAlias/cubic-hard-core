@@ -1,0 +1,27 @@
+exact degree and curvature checks passed
+conditional 17 through 40000 checks passed
+rejections 412340 obligations 6177646
+reachable from row zero 305910
+extra moves >= 4 reachable 305768 relaxed endpoints 76006 physical upper bound 75959
+witnessed starts 305768 maximum extra moves 12 witnessed endpoints 75959
+extra moves >= 5 reachable 305362 relaxed endpoints 75522 physical upper bound 75475
+witnessed starts 305362 maximum extra moves 12 witnessed endpoints 75475
+row and flag pairs needed 788226
+upper pass 1
+upper pass 2
+upper pass 3
+upper 16 positive 359225 ppm 994263 row 244045 input 365443950 output 363347271
+lower pass 1
+lower pass 2
+lower 17 positive 359219 ppm 1045162 row 296477 input 901455638 output 942167773
+reachable 17 positive 305904 ppm 1045162 row 296477 input 901455638 output 942167773
+five preceding edges 17 positive 305762 ppm 1045162 row 296477 input 901455638 output 942167773
+deep 17 positive 305356 ppm 1045162 row 296477 input 901455638 output 942167773
+relaxed endpoints 17 positive 75519 ppm 1046292 row 313685 input 858022910 output 897742848
+witnessed endpoints 17 positive 75472 ppm 1034790 row 123284 input 316518445 output 327530427
+projected pass 1
+projected pass 2
+projected pass 3
+refitted endpoints 17 positive 75472 ppm 1049296 row 239295 input 1067264909 output 1119877574
+PASS
+mask SHA-256 5b5e7c89dc7a0624a205c81d38ea2100ae7cf9072d0a2655ea231463c89e148c
