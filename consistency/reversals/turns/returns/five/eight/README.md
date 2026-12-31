@@ -8,8 +8,11 @@ Use the [pair rule and adjusted heights](../adjusted/README.md) at unit activity
 |---|---:|---:|---:|
 | [70 sites](compact.py) | 169 | 845 | $(0.012662154966,0.012662154967)$ |
 | [4 by 5 by 11 box](box.py) | 417 | 2085 | $(0.0160973291,0.0160973292)$ |
+| [119 sites](corner.md) | 423 | 2115 | $(0.032334623761,0.032334623762)$ |
 
 Counts are of occurrences, including distinct paths ending at the same lattice site. These examples disprove the sufficient upper bound **0.01265** for the sum over lengths 8 through 500 by positivity. No conclusion against spatial mixing follows.
+
+On [119 sites](corner.md) **every earlier term is zero**. Here length eight alone exceeds 0.013878386237 even if one chooses any height between $h$ and $2h$ after rescaling.
 
 ## A single box rules out all eight separate allowances
 
@@ -76,4 +79,4 @@ With the [canonical walk and first pressure table](../failure/README.md#replay),
 bash replay.sh walk.txt prices/p1.bin
 ~~~
 
-The script builds the original seven-step fit, checks the exact log and the SHA-256 of its proposed intercepts, and runs both examples. To reuse the accepted little-endian table, give its path as the third argument. With a saved proposal the small witness also runs alone using `python3 -IB compact.py walk.txt w7.bin`. The box uses GNU C++17 with unsigned 128-bit integers and Python 3.11 or later.
+The script builds the original seven-step fit, checks the exact log and the SHA-256 of its proposed intercepts, and runs all three examples. To reuse the accepted little-endian table, give its path as the third argument. With a saved proposal the small witness also runs alone using `python3 -IB compact.py walk.txt w7.bin`. The box uses GNU C++17 with unsigned 128-bit integers and Python 3.11 or later.

@@ -12,9 +12,9 @@ echo "c8202ee9cc53ee50e8899ac8ffc05b1c17e0fb9f84608f7bc54efdf50baf290a  $old" | 
 if [[ $# = 2 ]]; then
     price="$work/w7.bin"
     python3 -IB "$base/../adjusted/inputs.py" "$walk" "$old"
-    python3 -IB "$base/../coupled/grid.py" 16 > "$work/grid"
+    python3 -IB "$base/../../coupled/grid.py" 16 > "$work/grid"
     echo "fae51ca1ce7a04bc2e15ceab9d69cdb9c9be3e9cdc4b3432b872300826586d39  $work/grid" | sha256sum --quiet -c -
-    g++ -O3 -std=c++17 -march=native -fopenmp -Wall -Wextra -iquote "$base/../../audit" "$base/../adjusted/returns.cpp" -o "$work/fit"
+    g++ -O3 -std=c++17 -march=native -fopenmp -Wall -Wextra -iquote "$base/../../../audit" "$base/../adjusted/returns.cpp" -o "$work/fit"
     EXPORT_ADJUSTED="$price" "$work/fit" "$walk" "$work/grid" "$old" 9738 7 | tee "$work/h7.log"
     diff -u "$base/../adjusted/h7.log" "$work/h7.log"
 else
@@ -23,6 +23,9 @@ fi
 echo "711c437182dca6eb04d60c408f77bb012728500da4ec0a81b7d6d8fa2947e244  $price" | sha256sum --quiet -c -
 python3 -IB "$base/compact.py" "$walk" "$price" | tee "$work/compact"
 diff -u "$base/compact.log" "$work/compact"
+g++ -std=c++17 -O3 -fPIC -shared -Wall -Wextra -Werror "$base/counts.cpp" -o "$work/counts.so"
+python3 -IB "$base/corner.py" "$walk" "$old" "$work/counts.so" "$price" --through10 | tee "$work/corner"
+diff -u "$base/corner.log" "$work/corner"
 g++ -std=c++17 -O3 -fPIC -shared -Wall -Wextra -Werror "$base/slab.cpp" -o "$work/count.so"
 python3 -IB "$base/box.py" "$work/count.so" "$walk" "$price" "$old" | tee "$work/box"
 diff -u "$base/box.log" "$work/box"
