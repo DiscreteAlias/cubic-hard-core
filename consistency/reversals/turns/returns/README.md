@@ -18,7 +18,7 @@ There is also an exact criterion for strong spatial mixing using successive comp
 
 The [all-length bounds](reference/README.md) give a weight with factor at most $1+\epsilon$ on physical regions for every $\epsilon>0$. A [full walk obstruction](reference/walk.md) and a [comparison on physical paths](reference/README.md#returning-to-actual-occupations) separate the effect of longer memory from changes of occupation.
 
-The [complete-turn fit](whole/README.md) covers all 114,969 marked source masks and gives a [length-free contraction test](whole/README.md#first-returns-without-a-horizon) using the degrees along a return. The unrestricted product bound remains open.
+The [complete-turn fit](whole/README.md) covers all 114,969 marked source masks and gives a [length-free contraction test](whole/README.md#first-returns-without-a-horizon) using the degrees along a return. At zero score, the [excess over a product threshold](whole/excess.md) would have to be positive on more than $1/1246$ of returns even when counting only gaps of at most 20,000. The unrestricted product bound remains open.
 
 ## The first-completion operator
 
