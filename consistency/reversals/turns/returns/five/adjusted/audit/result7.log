@@ -1,0 +1,12 @@
+horizon 7, eta 9738, grid 2048, mark 1404 through 4179
+spread 1978519 same-slope 1618130
+direct D 1420590 slack 43239590 at 4/8
+depth 1 peak 85598269
+depth 2 peak 85598269
+depth 3 peak 85598269
+depth 4 peak 85598269
+depth 5 peak 85598269
+depth 6 peak 85598269
+depth 7 peak 85598269
+fresh 1880399 maxdiff -9 at 69313/1 failed 0
+PASS 7

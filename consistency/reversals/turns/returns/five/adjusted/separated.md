@@ -1,5 +1,7 @@
 # A stronger price for the same 8–500 gap
 
+The [direct check](audit/README.md) verifies all five heights, improves the marked-step costs and [tightens the joint pattern estimates](audit/README.md#combining-the-two-audits).
+
 Use the same letters, flags and trees as in [the joint pattern proof](patterns.md). At zero score all these lower bounds per original step hold.
 
 | Pattern | Span at most | Frequency greater than |
