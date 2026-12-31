@@ -10,7 +10,7 @@ Use the [pair rule and adjusted heights](../adjusted/README.md) at unit activity
 | [4 by 5 by 11 box](box.py) | 417 | 2085 | $(0.0160973291,0.0160973292)$ |
 | [119 sites](corner.md) | 423 | 2115 | $(0.032334623761,0.032334623762)$ |
 
-Counts are of occurrences, including distinct paths ending at the same lattice site. These examples disprove the sufficient upper bound **0.01265** for the sum over lengths 8 through 500 by positivity. No conclusion against spatial mixing follows.
+Counts are of occurrences, including distinct paths ending at the same lattice site. These examples disprove the sufficient upper bound **0.01265** for the sum over lengths 8 through 500 by positivity. No conclusion against spatial mixing follows. In the same height, a [joint test](joint.md) includes half of the eighth term with all the earlier returns at factor 0.997482.
 
 On [119 sites](corner.md) **every earlier term is zero**. Here length eight alone exceeds 0.013878386237 even if one chooses any height between $h$ and $2h$ after rescaling.
 

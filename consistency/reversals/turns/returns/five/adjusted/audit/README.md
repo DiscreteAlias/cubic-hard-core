@@ -10,7 +10,7 @@ For the [adjusted heights](../README.md) at activity one, the last step admits t
 | [8](result8.log) | 0.9875 | 1.768515 | 1.347260 | 9 |
 | [9](result9.log) | 0.9970 | 1.685933 | 1.311579 | 10 |
 
-The [checker](direct.cpp) reads the canonical walk, the first pressure table and the proposed intercepts. It verifies $h\le g\le Ah$, $R_{\le k}g\le\eta g$ and $Jg\le\eta D h$ from those inputs. It uses the [physical walk inclusion](../../../../audit/README.md#checking-rejected-steps-directly-in-the-quotient) and the [common exterior bound](../../pressure.md#the-cost-of-the-common-exterior). The discounted tail and gap conclusions also require the [first pressure inequality](../../pressure.md#the-path-estimate-behind-1) for $h$.
+The [checker](direct.cpp) with [shared chord routines](direct.hpp) reads the canonical walk, the first pressure table and the proposed intercepts. It verifies $h\le g\le Ah$, $R_{\le k}g\le\eta g$ and $Jg\le\eta D h$ from those inputs. It uses the [physical walk inclusion](../../../../audit/README.md#checking-rejected-steps-directly-in-the-quotient) and the [common exterior bound](../../pressure.md#the-cost-of-the-common-exterior). The discounted tail and gap conclusions also require the [first pressure inequality](../../pressure.md#the-path-estimate-behind-1) for $h$.
 
 ## How the marked comparison changes
 
@@ -124,4 +124,4 @@ $$
 $$
 For both pairs use $C=a_{\rm gap}\cdot3.078345\cdot1.162171\cdot C_0/0.723756$. For each span $d$ and denominator $n$ the tests check $Cu^n<1$ and $C(v/u)^{d+1}<1$ with $(u,v)=(q_I,q_G)$ except for $G\to B$, which uses $(q_G,q_B)$. The [same count argument](../separated.md#separating-the-histories-of-a-triple) then applies. Keeping alternate short triples gives disjoint histories even across the sample, at limiting expected rate greater than $1/32028$. The [output](combined.log) includes the single-letter test $a_{\rm gap}q_G^{2214}<1$.
 
-The [119-site region](../../eight/corner.md) has $R_8g_7/g_7>0.032334623761$ and zero earlier mass. It disproves even the revised separate budgets of 0.013055, 0.017277 and 0.024256 for this height. The cumulative thresholds remain open.
+The [119-site region](../../eight/corner.md) has $R_8g_7/g_7>0.032334623761$ and zero earlier mass. It disproves even the revised separate budgets of 0.013055, 0.017277 and 0.024256 for this height. The cumulative thresholds remain open. A [joint estimate in the same seven-step height](../../eight/joint.md) includes 0.35875 of the eighth term alongside all earlier returns at the 500-step threshold.

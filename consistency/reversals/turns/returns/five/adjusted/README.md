@@ -32,7 +32,7 @@ $$
  Rg/g\le y+Q^m(\eta D-y/Q).
  \tag{3}
 $$
-In particular for the seven-step weight a uniform upper bound of **0.01265** on $\sum_{l=8}^{500}R_lg/g$ would suffice for strong spatial mixing. Indeed this would give $y\le0.98645$ at $m=500$ and the right side of (3) would be strictly below one. [The extra inequality is false](../eight/README.md), already at length eight. The implication remains valid. It suffices to check unmarked starts. The [first-return criterion](../windows.md#discounted-sums-and-sufficient-tests) then applies.
+In particular for the seven-step weight a uniform upper bound of **0.01265** on $\sum_{l=8}^{500}R_lg/g$ would suffice for strong spatial mixing. Indeed this would give $y\le0.98645$ at $m=500$ and the right side of (3) would be strictly below one. [The extra inequality is false](../eight/README.md), already at length eight. The implication remains valid. A [joint bound](../eight/joint.md) charges part of the eighth step together with every earlier term. It suffices to check unmarked starts. The [first-return criterion](../windows.md#discounted-sums-and-sufficient-tests) then applies.
 
 Here are other cuts, with the corresponding necessary fraction of *marked pair completions* followed by a gap in the indicated range under any stationary law of score zero. The sufficient extra bound column is a sufficient target on the sum over that range in the indicated weight. **Every displayed numerical allowance has since been disproved** by one [induced box](../eight/README.md). The necessary fractions remain valid. The small fraction concerns frequencies along a stationary path, not the uniform mass to be bounded at every starting state.
 
