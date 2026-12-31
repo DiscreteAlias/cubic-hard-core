@@ -1,0 +1,5 @@
+25 full-parent cases and 150 entry masks
+edge 1 short 1 long False cap 43067/50000 rounded up in billionths 861333526
+edge 1 short 1 long True cap 92219/100000 rounded up in billionths 922178611
+edge 1 short 11/10 long True cap 9921/10000 rounded up in billionths 992082123
+edge 253/250 short 1 long True cap 497/500 rounded up in billionths 993869213
