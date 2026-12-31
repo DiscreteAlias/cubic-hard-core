@@ -1,5 +1,7 @@
 # A gap and two different runs in a bounded time window
 
+An [independent comparison](separated.md) sharpens all four bounds, restricts the triple span to 14,086 steps and separates the histories defining the three letters.
+
 Work at activity one. On a stationary physical path write three letters, all on steps **out of** the indicated sources.
 
 * $I$ is the first nonfull vertex after exactly one full vertex.
