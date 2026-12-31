@@ -1,5 +1,7 @@
 # Consecutive five-child sources
 
+[Adjusted heights](adjusted/README.md) give 0.9738 through seven steps, 0.9875 through eight and 0.9970 through nine. The [joint pattern condition](adjusted/patterns.md) forces a gap of 8 through 500 between marks in a window with two different run types at zero score.
+
 The [unrestricted pair estimate](budget.md) gives a factor of $25/24$ through 500 and at all lengths in a height with spread at most 1.462227.
 
 The [switching theorem](isolated.md) forces changes between isolated full vertices and runs of two through six at zero score. It also allows arbitrary direct nonfull steps between longer runs if isolated vertices are excluded.
@@ -20,7 +22,7 @@ $$
 $$
 Here $D_s\ge0$ charges displacements of the actual child occupations, including the side arms that cannot continue the run. Thus the **sum** over all uninterrupted $n$-edge runs of $55$, with path masses $\prod_{s\prec y}p_s$, terminal height $H_y$ and even the factor $\exp(\sum_{s\prec y}D_s)$, is at most $0.817765^n H_{\rm start}$. A separate [physical construction](tube.md) gives arbitrarily large products $G$ in the [complete-turn identity](../whole/README.md#a-weight-for-overlapping-pairs) before a first completion. Both estimates use actual induced regions.
 
-For unrestricted paths a second weight gives a frequency of $55$ below $0.749$ at score zero using just 50 cases. The [walk and occupation tests](pressure.md) tighten the frequency to $(0.0646,0.5)$ and show that runs of length at least two average fewer than six vertices when sampled at their starts. No estimate here controls the cost of switching into and out of a run sufficiently to prove mixing.
+For unrestricted paths a second weight gives a frequency of $55$ below $0.749$ at score zero using just 50 cases. The [walk and occupation tests](pressure.md) tighten the frequency to $(0.0646,0.5)$ and show that runs of length at least two average fewer than six vertices when sampled at their starts. Mixing remains open when isolated full vertices and longer runs interleave.
 
 ## All five arms see one exterior
 
