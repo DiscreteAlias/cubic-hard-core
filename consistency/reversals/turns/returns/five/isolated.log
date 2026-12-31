@@ -1,0 +1,10 @@
+359225 rows
+5 top 76299350 failing rows 314492 gap 11172238
+10 top 65296383 failing rows 351786 gap 2816672
+15 top 67434967 failing rows 304104 gap 546008
+20 top 67030098 failing rows 316875 gap 277021
+25 top 67066504 failing rows 194397 gap 274959
+30 top 67084260 failing rows 41293 gap 214182
+35 top 67084260 failing rows 88 gap 594
+37 top 67084260 failing rows 0 gap 0
+PASS 9996 4100
