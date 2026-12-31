@@ -92,3 +92,5 @@ The certified solution violates (2) by more than **0.092**. There is a boundary-
 ## Numerical scope
 
 All final decisions use integers. In the fixed-point test the largest rounded product uses fewer than 119 bits, with signed 128-bit intermediates. The two powers use downward rounding and their vectors are checked below $2H$ per coordinate. The transition averages are ratios of nonnegative sums using $d$ in units of $1/H$. With probabilities scaled by $10^{12}$ the numerators fit in 96 bits. The corner comparison uses signed 128 bits and its interval recurrence uses signed 64 bits. See the [replay](README.md#replay) and [recorded output](verified.log).
+
+The [independent block test](audit/README.md) places the infimum return factor between 1.00003985 and 1.00003986. Its [three-edge conflict](audit/README.md#a-physical-conflict-within-three-edges) has a physical prefix through the preceding two levels.

@@ -122,3 +122,5 @@ bash consistency/reversals/turns/returns/reference/replay.sh walk.txt
 ~~~
 
 The script checks [scalar constants](constants.py), certifies the [expanding walk](walk.cpp) and runs the [joint transition test](physical.cpp). It takes the memory-twelve compiler from the repository, omitting its standalone main function. It also checks the [signed test examples](shifts.py) and counts rows passing the degree inequality. Compare standard output with [the recorded log](verified.log). The compiler also reports trie sizes on standard error. The true-return bound (1) uses the earlier [five-site result](../../shell/full.md) in addition to the scalar comparisons.
+
+The [independent reconstruction](audit/README.md) bounds the optimal one-step factor on the full reachable joint graph at the reference occupations between 0.99744216872 and 0.99744245333. The upper bound applies to all physical paths with the reference occupations. It gives a first-return factor at most 0.9948914477049692280889 on those paths.
