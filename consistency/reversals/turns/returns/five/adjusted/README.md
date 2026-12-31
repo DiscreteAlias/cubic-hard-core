@@ -1,5 +1,7 @@
 # Adjusting the height at repeated pair completions
 
+The [direct check](audit/README.md) verifies all five heights, improves the marked-step costs and [tightens the joint pattern estimates](audit/README.md#combining-the-two-audits).
+
 Use the [pair rule](../windows.md#a-second-stopping-rule-with-a-larger-frequency) at unit activity. A marked source has five actual children, follows another such vertex and has occupation in $[0.115,0.335]$. Complete on the step out of the marked source. Carry the previous-full flag across this edge, so two completions can be consecutive. Let $R_l$ sum over first completions in exactly $l$ steps, multiplying by the occupations of all strict ancestors. Put $J=R_1$ and $R=\sum_{l\ge1}R_l$. Write $h$ for the first [pressure height](../pressure.md), which fails the [fixed-height test](../failure/README.md) at one step.
 
 **Theorem.** For each row separately there is a positive height $g$ with

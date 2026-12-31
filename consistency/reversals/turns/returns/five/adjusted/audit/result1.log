@@ -1,0 +1,6 @@
+horizon 1, eta 9400, grid 2048, mark 1404 through 4179
+spread 1947889 same-slope 1945699
+direct D 1637818 slack 9348920 at 12856/8
+depth 1 peak 98576104
+fresh 999778 maxdiff -1 at 92251/0 failed 0
+PASS 1
