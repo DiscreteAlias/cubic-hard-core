@@ -12,6 +12,8 @@ The first two conditions are exactly the [consecutive-turn jump](../jumps/README
 
 ## Results
 
+At zero score the [ten-path requirement](ten/README.md) forces frequency above $1/60127$ even with at least six distinct sites and ten or more paths at the source. The [complete-turn bound](returns/whole/README.md) uses simultaneous occupation constraints on two routes to the same corner. It gives an [additional necessary condition](returns/whole/excess.md) on the product of factors along returns.
+
 The [full five-site calculation](shell/full.md) requires at least six distinct visible sites for the event with frequency greater than $1/5258$. The [unrestricted pressure refit](shell/exceptions.md) exempts all 34 possible remote cutoffs. At those sources, the [entropy and joint odds estimate](shell/entropy.md) gives an explicit cost even when the later arm has zero response.
 
 The [next completion](returns/README.md) of this event gives an equivalent mixing criterion. A [degree bound](returns/degree.md) handles all first returns within 15 steps together. Accounting for [unequal child contributions](returns/curvature.md) passes 16. Each calculation has a certified obstruction at the next length within its own relaxation. Using [the same occupation in successive calculations](returns/coupled/README.md) reaches 29 edges with [factor 0.9963](returns/coupled/audit/README.md).
