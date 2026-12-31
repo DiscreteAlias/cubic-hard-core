@@ -16,6 +16,8 @@ The three rows are nested. The upper endpoint 40,000 is a convenient tail bound.
 
 There is also an exact criterion for strong spatial mixing using successive completions. It leaves open the value of the full return operator at one.
 
+The [all-length bounds](reference/README.md) give a weight with factor at most $1+\epsilon$ on physical regions for every $\epsilon>0$. A [full walk obstruction](reference/walk.md) and a [comparison on physical paths](reference/README.md#returning-to-actual-occupations) separate the effect of longer memory from changes of occupation.
+
 ## The first-completion operator
 
 Use actual finite recursion occurrences with at least five preceding steps, keeping the order, frame and walk row. Take all finite induced regions. This set is closed under passing to descendants. The depth restriction costs only a constant in uniform decay estimates. All operator bounds below are uniform over the entire set, even though any one finite tree terminates.
