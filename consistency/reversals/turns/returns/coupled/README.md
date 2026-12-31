@@ -96,3 +96,5 @@ python3 -IB consistency/reversals/turns/returns/coupled/tangent.py consistency/r
 Use `MESH=16` or `MESH=32` to run just one calculation. The [first log](mesh16.log), [second log](mesh32.log) and [gap check](gaps.log) record the comparisons. Slack is measured in units $1/(10000B)$ before normalizing the terminal weight. A calculation using the second proposal failed the sufficient test at 29 with an upper factor of 1.0024. It supplies no lower bound at 29.
 
 The [independent scalar check](tangent.py) uses an alternating exponential sum and an inverse hyperbolic tangent series. It [reproduces](tangent.log) all 336 directed endpoint pairs and checks 1,184 scaled slopes. It does not repeat the horizon sweep.
+
+The [independent integer sweep](audit/README.md) reconstructs all 13 margin minima for the second weight. At 29 steps the same sufficient test already has a negative margin at factor one.

@@ -1,0 +1,16 @@
+rejections 412340 obligations 6177646
+states 788226, terminal lines 22990400
+depth 16 rate 9462/10000 slack 3784778 row 264270 slope 32
+depth 17 rate 9495/10000 slack 14158690 row 264270 slope 33
+depth 18 rate 9527/10000 slack 8489042 row 264270 slope 33
+depth 19 rate 9558/10000 slack 9033864 row 264270 slope 34
+depth 20 rate 9589/10000 slack 14331102 row 264270 slope 34
+depth 21 rate 9617/10000 slack 14437506 row 264270 slope 34
+depth 22 rate 9645/10000 slack 11382590 row 264270 slope 34
+depth 23 rate 9672/10000 slack 3476928 row 264270 slope 34
+depth 24 rate 9701/10000 slack 17079291 row 264270 slope 32
+depth 25 rate 9731/10000 slack 2099805 row 264270 slope 32
+depth 26 rate 9761/10000 slack 20580159 row 264270 slope 32
+depth 27 rate 9795/10000 slack 3852925 row 264270 slope 14
+depth 28 rate 9893/10000 slack 732604 row 208544 slope 2
+depth 29 rate 10000/10000 slack -104190000 row 333073 slope 0
