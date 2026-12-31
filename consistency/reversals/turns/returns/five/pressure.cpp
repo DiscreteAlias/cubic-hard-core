@@ -84,7 +84,8 @@ int main(int argc,char**argv){
     assert(bonus==0 || (bonus>=10000 && bonus<=12500));
     assert(9700<=q && q<=13000 && alpha>=5000 && alpha<=15000);
     assert(band>=0 && band<=10000);
-    assert((alpha>=10000 && band==10000) || (alpha<=9000 && band<=2000));
+    assert((alpha>=10000 && band==10000) || (alpha<=9000 && band<=2000)
+        || (alpha==9600 && band==1100 && q==10000 && !turns && !bonus));
     cout<<"rate "<<q<<" base "<<alpha<<" radius "<<band<<" turns "<<turns<<" bonus "<<bonus<<endl;
     auto g=read_table(argv[1]);
     grid(argv[2]);

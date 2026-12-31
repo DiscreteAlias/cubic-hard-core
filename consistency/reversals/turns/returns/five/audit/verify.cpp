@@ -31,7 +31,7 @@ array<vector<Cell>,levels> cells;
 array<I,levels> calls;
 
 struct Test {
-    // The five rows in pressure.md. Parameters here use units of 1/10000.
+    // Five rows in pressure.md and the all-length row in budget.md. Parameters here use units of 1/10000.
     int q, alpha, radius;
     bool turn, start;
     int beta;
@@ -41,7 +41,8 @@ constexpr Test tests[] = {
     {9975, 8500, 1300, true,  false, 10000},
     {9925, 7700, 1300, false, true,  10000},
     {11268,12700,10000,false, false, 10000},
-    {9999, 7090, 1930, false, true,  10900}
+    {9999, 7090, 1930, false, true,  10900},
+    {10000,9600, 1100, false, false, 10000}
 };
 
 vector<Row> read_walk(const char *path) {
@@ -104,7 +105,7 @@ I multiplier(const Test& test, const Cell& c, I bound, int record, bool turn) {
     if (test.start && record==2) return test.beta*(ONE/10000);
     const I center=225000, radius=100LL*test.radius;
     if (c.lo<center-radius || c.hi>center+radius) {
-        assert(test.alpha<9000);
+        assert(test.alpha<9000 || (test.alpha==9600 && test.radius==1100));
         return ONE;
     }
     auto cost=[&](I x) {
@@ -185,7 +186,7 @@ void check(const vector<Row>& rows, const vector<I>& caps, int index, const char
 }
 
 int main(int argc, char** argv) {
-    assert(argc==8);
+    assert(argc==8 || argc==4);
     auto rows=read_walk(argv[1]);
     vector<I> caps(N);
     int full=0;
@@ -208,5 +209,6 @@ int main(int argc, char** argv) {
     assert(grid.eof());
     cout<<N<<" rows, "<<full<<" possible full, "<<cells[0].size()<<" initial cells, "
         <<(N+3*full)*cells[0].size()<<" initial cell tests per table"<<endl;
-    for (int i=0; i<5; ++i) check(rows,caps,i,argv[i+3]);
+    if (argc==4) check(rows,caps,5,argv[3]);
+    else for (int i=0; i<5; ++i) check(rows,caps,i,argv[i+3]);
 }

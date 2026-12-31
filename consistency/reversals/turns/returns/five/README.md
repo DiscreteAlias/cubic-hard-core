@@ -1,5 +1,7 @@
 # Consecutive five-child sources
 
+The [unrestricted pair estimate](budget.md) gives a factor of $25/24$ through 500 and at all lengths in a height with spread at most 1.462227.
+
 The [switching theorem](isolated.md) forces changes between isolated full vertices and runs of two through six at zero score. It also allows arbitrary direct nonfull steps between longer runs if isolated vertices are excluded.
 
 The [joint entry and exit bound](crossings.md) includes the preceding nonfull vertex and the first nonfull exit. The sum through runs of two to six full vertices has factor at most 0.86134, and the sum over all lengths from two onward has factor at most 0.92219.
