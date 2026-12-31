@@ -103,6 +103,7 @@ The [independent reconstruction](consistency/reversals/turns/returns/audit/READM
 bash consistency/reversals/turns/returns/coupled/replay.sh walk.txt
 EXPORT_PROPOSAL="$PWD/proposal.bin" bash consistency/reversals/turns/returns/coupled/audit/replay.sh walk.txt
 bash consistency/reversals/turns/returns/clip/replay.sh walk.txt five.bin proposal.bin
+bash consistency/reversals/turns/transfer/replay.sh walk.txt five.bin proposal.bin
 bash consistency/reversals/turns/returns/tangent/replay.sh walk.txt
 python3 -IB consistency/reversals/turns/returns/coupled/gaps.py
 python3 -IB consistency/reversals/turns/returns/coupled/tangent.py consistency/reversals/turns/returns/coupled
@@ -115,6 +116,7 @@ For the [complete-turn bound and the excess over a product threshold](consistenc
 ~~~sh
 whole=consistency/reversals/turns/returns/whole
 python3 -IB "$whole/planes/tangent.py"
+python3 -IB "$whole/planes/census.py"
 for script in corners example forward box; do python3 -IB "$whole/$script.py"; done
 python3 -IB consistency/reversals/turns/audit/grid.py > grid.txt
 python3 -IB "$whole/excess.py" walk.txt five.bin grid.txt
