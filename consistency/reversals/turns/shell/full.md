@@ -46,7 +46,7 @@ Each shared site adds one to $D-|M|$, and the sampled exit must be shared. Thus 
 | 8 | 9 | 2,441 | 2,101 | 201 | 2,735 |
 | 9 | 9 | 27 | 0 | 0 | 0 |
 
-There are **28,465 eligible source masks and 76,399 routes** in this slice. Some sources offer two different one-exit choices. Requiring at least ten paths in the frequency bound would require another argument. A separate degree-only search allowing nine paths in the old two-edge test did not converge in 36 passes. Failure of a search for sufficient inequalities cannot establish a physical obstruction.
+There are **28,465 eligible source masks and 76,399 routes** in this slice. Some sources offer two different one-exit choices. The [subsequent joint-mask calculation](../ten/README.md) covers all these sources and forces at least ten paths with frequency above $1/60127$. A separate degree-only search allowing nine paths in the old two-edge test did not converge in 36 passes. Failure of a search for sufficient inequalities cannot establish a physical obstruction.
 
 ## Replay
 

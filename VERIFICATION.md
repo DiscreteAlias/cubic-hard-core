@@ -86,6 +86,14 @@ The [signed pressure check](consistency/reversals/turns/shell/README.md) uses th
 
 The [complete five-site refit](consistency/reversals/turns/shell/full.md) uses `MODE=all bash consistency/reversals/turns/shell/replay.sh`. Its separate case counts use `python3 -IB consistency/reversals/turns/shell/frontier.py`.
 
+For the [ten-path frequency bound](consistency/reversals/turns/ten/README.md#replay), export the five-site table by setting `EXPORT_REFIT="$PWD/five.bin"` in the full five-site command above. Use the walk from the first-return calculation and, for the additional read-only comparison, the 32-mesh proposal generated below.
+
+~~~sh
+EXPORT_TEN="$PWD/ten.bin" bash consistency/reversals/turns/ten/replay.sh walk.txt five.bin
+python3 -IB consistency/reversals/turns/ten/rates.py
+bash consistency/reversals/turns/ten/repeat.sh walk.txt ten.bin proposal.bin
+~~~
+
 Run `bash consistency/reversals/turns/returns/replay.sh` for the [first-return computation](consistency/reversals/turns/returns/degree.md#replay). It generates the walk, verifies the scalar constants and compares two ways of maximizing over subsets at every step. It also accepts a single existing walk table with the pinned digest. The tail and frequency implications use the preceding complete five-site calculation.
 
 The [independent reconstruction](consistency/reversals/turns/returns/audit/README.md#replay) checks the ratios and the [endpoint sets](consistency/reversals/turns/returns/local.md#restricting-the-terminal-support). The [review of the tail](consistency/reversals/turns/returns/continuation/README.md#replay-and-scope) also needs the earlier five-site heights. The [28-step proof](consistency/reversals/turns/returns/coupled/README.md#replay) needs only the pinned walk for the short-return estimates.

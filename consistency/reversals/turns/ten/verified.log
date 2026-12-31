@@ -1,0 +1,20 @@
+0 full checked 0 instances 241181776 fails 22223 ord 0 pair 0 five 0 nine 22223 gaps -9223372036854775808 28259381560320
+1 cut checked 76024 instances 1758590 fails 44882 ord 43805 pair 48 five 0 nine 1128 gaps 14929410481280 1383406380120
+2 cut checked 150647 instances 2403087 fails 29515 ord 27669 pair 219 five 0 nine 1833 gaps 9472568283200 430858620580
+3 cut checked 93980 instances 1894026 fails 8888 ord 7370 pair 277 five 0 nine 1323 gaps 13734538148940 89650826380
+4 cut checked 35516 instances 834601 fails 7117 ord 6857 pair 3 five 0 nine 273 gaps 14110111677740 153897735680
+5 cut checked 24196 instances 721065 fails 3895 ord 3288 pair 10 five 0 nine 617 gaps 4027576717780 131260672840
+6 cut checked 13288 instances 235090 fails 1597 ord 1529 pair 0 five 0 nine 68 gaps 6030255904480 121964702400
+7 cut checked 4820 instances 119400 fails 438 ord 410 pair 0 five 0 nine 28 gaps 953954222840 8932759020
+8 cut checked 1512 instances 31013 fails 188 ord 183 pair 5 five 0 nine 3 gaps 68176295940 620728240
+9 cut checked 561 instances 15727 fails 80 ord 76 pair 0 five 0 nine 4 gaps 23156708200 1410782800
+10 cut checked 228 instances 6477 fails 36 ord 36 pair 0 five 0 nine 0 gaps 26280439540 -61400
+11 cut checked 586 instances 21425 fails 286 ord 234 pair 0 five 0 nine 52 gaps 31997200 15747000
+12 cut checked 855 instances 8822 fails 39 ord 39 pair 0 five 0 nine 0 gaps 15606320 -34540
+13 cut checked 144 instances 4368 fails 1 ord 1 pair 0 five 0 nine 0 gaps 2930280 -395040
+14 cut checked 2 instances 34 fails 1 ord 1 pair 0 five 0 nine 0 gaps 10196960 -13266340647800
+15 cut checked 2 instances 255 fails 0 ord 0 pair 0 five 0 nine 0 gaps -249340 -13266340647800
+16 full checked 359225 instances 241181776 fails 0 ord 0 pair 0 five 0 nine 0 gaps 0 -40
+22430 core rows, lower 208669504/1600000000, global cap 64574371/100000000
+166913 four-child candidates, slack 9662320/1600000000, line 32 cap 39278735/100000000
+PASS 999940 999850
