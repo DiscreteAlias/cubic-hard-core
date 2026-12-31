@@ -1,6 +1,6 @@
 # Consecutive five-child sources
 
-The [bounded run and pair-return estimates](windows.md) force short runs with both ends present. They give an open sufficient test on returns to a full pair through 500 steps.
+The [bounded run and pair-return estimates](windows.md) force short runs with both ends present. A [physical counterexample](failure/README.md) defeats the fixed-height test for full pairs, leaving an adjustable-height criterion open.
 
 Work at activity one in a [physical ordered recursion](../../../../physical/stationary.md). Call an occurrence full if it actually has five children. Write $55$ for an edge joining two full occurrences. The five available symbols in a walk row are only a necessary condition for fullness.
 

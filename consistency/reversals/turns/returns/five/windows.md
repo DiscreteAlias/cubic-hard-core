@@ -35,7 +35,7 @@ $$
 $$
 The heights are bounded uniformly above and away from zero. The rule uses only a finite run record and the ordered occupations. At an initial occurrence one can use a fresh count, which affects a bounded prefix compared with a stationary past.
 
-Iteration gives the assertion about avoiding completions. On a stationary path the log-sum inequality gives $\sigma+\Pr(B_K)\log\delta\le\log Q$. Equivalently apply it to (1) directly with the finite past in stationarity. The heights and the flag are measurable on limiting paths and the original pressure comparisons hold on those trees too. The frequency column follows from $Q^n<\delta$ for its displayed denominator $n$.
+Iteration gives the assertion about avoiding completions. On a stationary path the log-sum inequality gives $\sigma+\Pr(B_K)\log\delta\le\log Q$. Equivalently apply it to (1) directly with the finite past in stationarity. For a direct limit argument iterate the uniform path sum estimate on finite physical trees with a fresh record. At fixed depth the degrees stabilize. A run in the closed occupation interval receives a discount, so the limiting product is at most the lower limit of products. This passes the bound to the stationary space without identifying the memory-ten row from its shorter labels. At most the initial run can have a different charge from a stationary past. Apply path entropy as in the pressure proof and divide by the length. The frequency column follows from $Q^n<\delta$ for its displayed denominator $n$.
 
 ## A second stopping rule with a larger frequency
 
@@ -43,7 +43,7 @@ Use just the first pair test of [the pressure table](pressure.md#five-pressure-i
 
 ## Discounted sums and sufficient tests
 
-Take finite physical occurrences with the appropriate incoming record, including their descendants. Use the [first-completion operator](../README.md#the-first-completion-operator) for the chosen mark. Start the search with no event already counted at the current occurrence. A return ends on the child reached by the charged step. Write $R_k$ for the sum at length $k$ with plain path masses, the product of source occupations through that step. Use inherited records at both ends. In the bounded-run test a completion sends fresh records, so start that test fresh, as immediately after a nonfull vertex. For arbitrary pasts the initial wait up to the first reset has the same uniform bound by (1).
+Take finite physical occurrences with the appropriate incoming record, including their descendants. Use the [first-completion operator](../README.md#the-first-completion-operator) for the chosen mark. Start the search with no event already counted at the current occurrence. A return ends on the child reached by the charged step. Write $R_k$ for the sum at length $k$ with plain path masses, the product of source occupations through that step. Use inherited records at both ends. In the bounded-run test a completion sends fresh records, so start that test fresh, as immediately after a nonfull vertex. For arbitrary pasts the initial wait up to the first reset has the same uniform bound by (1), but a pending run can charge on the very first edge. The minimum length three below is for fresh starts only.
 
 Each first completion has exactly one charge and the paths are prefix-free. Normalize each edge by its factor $Dp_s h_i/(Qh_s)$, whose sum is at most one. Thus
 $$
@@ -57,7 +57,7 @@ $$
  \frac{Rg}{g}\le (1-Q^{n+1-j})y+A Q^{n+1}/\delta .
 $$
 
-**Open sufficient inequalities.** In any one row, a uniform upper bound on $y$ as displayed would imply strong spatial mixing at one. Each row uses its own event and height. The tail column is the proved estimate in the original height $h$.
+**Sufficient inequalities.** In any one row, a uniform upper bound on $y$ as displayed would imply strong spatial mixing at one. Each row uses its own event and height. The tail column is the proved estimate in the original height $h$.
 
 | Event | $A$ | $n$ | Sufficient $y$ | Tail in $h$ below |
 |---|---:|---:|---:|---:|
@@ -66,6 +66,6 @@ $$
 | Pair | 2 | 800 | 0.9970 | 0.0028 |
 | $B_8$ | 1 | 1,000 | 0.9921 | 0.0302 |
 
-For example the first inequality would give $Rg/g<0.99993542$. These short sums have not been proved. The earlier 29-step certificate stops at a different event and cannot be substituted here. A failed fit in any of the displayed heights would still leave open the general power criterion.
+For example the first inequality would give $Rg/g<0.99993542$. The [immediate-return construction](failure/README.md) disproves both pair rows with $A=1$, already at one step. The pair row with $A=2$ and the bounded-run test remain open. The earlier 29-step certificate stops at a different event and cannot be substituted here. A failed fit in any of the displayed heights would still leave open the general power criterion.
 
 Run `python3 -IB windows.py` after the [pressure replay](pressure.md#replay). The [rational test](windows.py) raises the Hölder comparisons to integer powers and checks the [rates and thresholds](windows.log).

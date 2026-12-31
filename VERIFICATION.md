@@ -126,7 +126,15 @@ python3 -IB "$whole/excess.py" walk.txt five.bin grid.txt
 
 For the [five-child frequencies and run lengths](consistency/reversals/turns/returns/five/pressure.md), run `bash consistency/reversals/turns/returns/five/replay.sh walk.txt`. This uses the canonical walk alone, recomputes five integer fits and checks the scalar implications. The two small Python commands above check the uninterrupted-run estimate and the induced tube independently of the walk table.
 
-Run `python3 -IB consistency/reversals/turns/returns/five/windows.py` for the [bounded-run frequencies and first-return thresholds](consistency/reversals/turns/returns/five/windows.md) derived from these five tests.
+Run `python3 -IB consistency/reversals/turns/returns/five/windows.py` for the [bounded-run frequencies and first-return thresholds](consistency/reversals/turns/returns/five/windows.md) derived from these five tests. To check the [counterexamples in the first height](consistency/reversals/turns/returns/five/failure/README.md#replay), use the export option of the same replay.
+
+~~~sh
+five=consistency/reversals/turns/returns/five
+EXPORT_PRICES="$PWD/prices" bash "$five/replay.sh" walk.txt
+bash "$five/audit/replay.sh" walk.txt prices/p{1..5}.bin
+python3 -IB "$five/failure/witness.py" walk.txt prices/p1.bin
+python3 -IB "$five/failure/continuation.py" walk.txt prices/p1.bin
+~~~
 
 Use the same table for the [all-length comparisons](consistency/reversals/turns/returns/reference/README.md#replay). This checks the exact-message walk and the inequality at reference occupations on 16,056,464 reachable states.
 
