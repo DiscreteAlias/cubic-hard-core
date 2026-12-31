@@ -12,6 +12,8 @@ Independent choices of exit occupations can violate (1). Exactly 25 labeled geom
 
 A [comparison with the five-site height](excess.md) shows that at zero score, more than $1/1246$ of completions would have to be followed by another one within 20,000 steps on a return with $5F>7L+2$. It also gives a sufficient test that charges only the excess over a product threshold.
 
+A [shorter proof by supporting planes](planes/README.md) allows every shared exit of a turning arm with at most three exits at a four-child source. It removes the conditions on shell size and incoming symbol and needs no history census. The narrower event remains the one used in the return estimates below.
+
 ## Separate arms
 
 At an arm with $d>0$ exits put $x_j=p_{ij}$, and take $c_j=\gamma$ on the $r$ marked exits and 1 otherwise. Its contribution is
@@ -95,7 +97,7 @@ $$
  \log C_s=2\log c+A_s-L_s+
  2\log\frac{\sum_i Q^H_s(i)\gamma^{I(u,s,i)/2}f(i;s)}{f(s;u)} .
 $$
-The correction is bounded above and away from zero. It can be evaluated directly from the physical occupations by (3) without using a reference walk. This identity retains the cost terms and changes the endpoint weight. The extra factor in $C_s/B_s$ measures the disagreement between the incoming and outgoing distributions on arms.
+The positive ratio inside the logarithm is bounded above and away from zero. It can be evaluated directly from the physical occupations by (3) without using a reference walk. This identity retains the cost terms and changes the endpoint weight. The extra factor in $C_s/B_s$ measures the disagreement between the incoming and outgoing distributions on arms.
 
 ## First returns without a horizon
 
