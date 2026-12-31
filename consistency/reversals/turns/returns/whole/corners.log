@@ -1,0 +1,22 @@
+Maximal masks with past and continuation checked 21
+Sources by path count [(9, 28465), (10, 27726), (11, 23121), (12, 16848), (13, 10577), (14, 5432), (15, 2126), (16, 578), (17, 91), (18, 5)]
+Total 114969 profiles 547 cuts [(0, 20), (1, 2), (2, 3)]
+Arm 0 0 31250
+Arm 1 0 171573
+Arm 1 1 191356
+Arm 2 0 211786
+Arm 2 1 224487
+Arm 2 2 236204
+Arm 3 0 229981
+Arm 3 1 239541
+Arm 3 2 248389
+Arm 3 3 256498
+Arm 4 0 240369
+Arm 5 0 247088
+Other profiles, millionths 999063
+Cut 0 leaves 198 172 total in millionths 998684
+Cut 1 leaves 211 197 total in millionths 999791
+Cut 2 leaves 194 189 total in millionths 999982
+Independent sample exceeds one by 332 millionths rounded down
+Complete-turn inequalities PASS
+Degree-count and first-return factors PASS
