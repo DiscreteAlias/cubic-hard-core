@@ -148,6 +148,15 @@ int main(int argc,char**argv){
         if(iter%5==0 || !fail)cout<<iter<<" top "<<best<<" failing rows "<<fail<<" gap "<<gap<<endl;
         if(!fail){
             assert(gap<=0);
+            if(const char* dst=getenv("EXPORT_PRICE")){
+                static_assert(sizeof(Heights)==3*16*4);
+                ifstream existing(dst);
+                assert(!existing);
+                ofstream fp(dst,ios::binary);
+                fp.write(reinterpret_cast<const char*>(w.data()), w.size()*sizeof(Heights));
+                fp.close();
+                assert(fp);
+            }
             cout<<"PASS "<<q<<" "<<alpha<<endl;
             return 0;
         }

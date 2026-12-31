@@ -1,5 +1,7 @@
 # How often must a run of full vertices begin?
 
+The [second numerical verifier](audit/README.md) tests all five final tables with an independent grid and adaptive chord bounds.
+
 The [short-run theorem](windows.md) forces runs of two through six full vertices at frequency above $1/166$ per step. It also gives a separate first-return test at full pairs.
 
 On a [stationary physical path](../../../../physical/stationary.md) at activity one call the vertex at time $t$ full when its actual number $d_t$ of children is five. Write $p_t$ for its true occupation. A **pair** ends at $t$ if $d_{t-1}=d_t=5$. A **start** is a pair with $d_{t-2}<5$. A **continuation** is a pair with $d_{t-2}=5$. Thus even a run of two full vertices has one start. A turn means the edge into the second vertex has nonzero symbol. The following are frequencies per step.
@@ -119,6 +121,8 @@ Use Bash, GNU C++17, OpenMP, GNU core utilities and Python 3.11 or later. From t
 ~~~sh
 bash replay.sh walk.txt
 ~~~
+
+With `EXPORT_PRICES="$PWD/prices" bash replay.sh walk.txt` the same script creates a new directory with the five accepted input tables in table order. Allow 330 MiB of additional space. Each file contains 359,225 rows, flags zero through two, and 16 intercepts per flag as native 32-bit signed integers, with the slope index varying fastest. The [hashes](prices.sha256) apply on little-endian machines. The [physical pair tests](failure/README.md) use the first table.
 
 The [script](replay.sh) reconstructs the weights without a floating optimizer or a saved binary table and checks the [recorded output](verified.log). It depends on the earlier walk inclusion proof and the dyadic grid bounds. It does not require any of the nine-path fit data.
 
