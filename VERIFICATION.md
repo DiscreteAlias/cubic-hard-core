@@ -117,6 +117,8 @@ For the [complete-turn bound and the excess over a product threshold](consistenc
 whole=consistency/reversals/turns/returns/whole
 python3 -IB "$whole/planes/tangent.py"
 python3 -IB "$whole/planes/census.py"
+python3 -IB "$whole/../five/runs.py"
+python3 -IB "$whole/../five/tube.py"
 for script in corners example forward box; do python3 -IB "$whole/$script.py"; done
 python3 -IB consistency/reversals/turns/audit/grid.py > grid.txt
 python3 -IB "$whole/excess.py" walk.txt five.bin grid.txt

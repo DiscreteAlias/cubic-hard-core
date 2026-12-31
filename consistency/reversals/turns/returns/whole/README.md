@@ -1,5 +1,7 @@
 # A complete turn with both routes to each corner
 
+For five-child sources, the [consecutive-step estimates](../five/README.md) give contraction on uninterrupted runs. The [induced tube](../five/tube.md) shows why the unrestricted estimate cannot rely on a uniform upper bound on each product $G$.
+
 At activity one use the [specified orders](../../../../../mixing/README.md#which-branches-are-impossible) on physical recursions with at least five preceding edges. Write $i$ for an arm of the source $s$ and $x$ for an exit of the arm. Each occupation is in its actual ordered graph. Write $I(s,i,x)$ for the indicator of the [shared turn $E_{9,6}$](../../shell/full.md).
 
 **Theorem.** Put $\gamma=1.1153$. At every four-child source,
