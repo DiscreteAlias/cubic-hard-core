@@ -10,6 +10,8 @@ An empty inner sum may be replaced by $1/16$. This is a bound on the **entire** 
 
 Independent choices of exit occupations can violate (1). Exactly 25 labeled geometries need more than the separate arm bounds below. A [weight for overlapping pairs](#a-weight-for-overlapping-pairs) uses this result to account for the signed occupation costs in a [first-return estimate without a cutoff](#first-returns-without-a-horizon). Five-child sources can still give expansion.
 
+A [comparison with the five-site height](excess.md) shows that at zero score, more than $1/1246$ of completions would have to be followed by another one within 20,000 steps on a return with $5F>7L+2$. It also gives a sufficient test that charges only the excess over a product threshold.
+
 ## Separate arms
 
 At an arm with $d>0$ exits put $x_j=p_{ij}$, and take $c_j=\gamma$ on the $r$ marked exits and 1 otherwise. Its contribution is

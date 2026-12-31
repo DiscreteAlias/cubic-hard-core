@@ -101,6 +101,15 @@ python3 -IB consistency/reversals/turns/returns/coupled/tangent.py consistency/r
 
 The [clipped terminal weight](consistency/reversals/turns/returns/clip/README.md) needs the saved mesh-32 proposal and the earlier five-site heights. The [tangent check](consistency/reversals/turns/returns/tangent/README.md) uses only the walk.
 
+For the [complete-turn bound and the excess over a product threshold](consistency/reversals/turns/returns/whole/excess.md), run
+
+~~~sh
+whole=consistency/reversals/turns/returns/whole
+for script in corners example forward box; do python3 -IB "$whole/$script.py"; done
+python3 -IB consistency/reversals/turns/audit/grid.py > grid.txt
+python3 -IB "$whole/excess.py" walk.txt five.bin grid.txt
+~~~
+
 Use the same table for the [all-length comparisons](consistency/reversals/turns/returns/reference/README.md#replay). This checks the exact-message walk and the inequality at reference occupations on 16,056,464 reachable states.
 
 ~~~sh
