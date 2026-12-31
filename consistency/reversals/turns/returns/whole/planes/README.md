@@ -92,3 +92,26 @@ $$
 First completions are prefix-free, including paths ending at a leaf. For $F$ five-child and $L$ at most three-child strict ancestors, $5F\le7L+2$ gives a factor below $0.9878$. Indeed for $a=1.235440$ and $l=0.741264$ we have $a^7l^5<1$ and $a^2<(g\cdot0.9878^2)^5$. This bounds the restricted sum over every length. The unrestricted contribution from the other paths remains open.
 
 Run `python3 -IB tangent.py` in this directory. The [rational check](tangent.py) also verifies the two first-position rows of the [original complete-turn table](../README.md#conditional-inequalities-on-a-shared-corner). See the [recorded output](tangent.log).
+
+## Optional census for the original event
+
+The bound above needs no count. To check the count separately, take at least five preceding edges. Index a source by its last symbol $l\ne0$ and missing arm $h$. Write $e=(X,Y,-Y,Z,-Z)$ and $R_j=-X+e_j$ for $j=1,2,3,4$. Start with the ambient second shell touching the four present arms. Apply the exclusions below to that set. Each row supplies a maximal allowed set and a witness word after an initial root edge with symbol record zero.
+
+| Index | Exclude | Word |
+|---|---|---|
+| $l=1$ | All $R_j$ | `00001` |
+| $l=2$, $h\ne2$ | $R_1,R_2,R_3$ | `00002` |
+| $l=h=2$ | $X-Y$ | `00022` |
+| $l=h=2$ | $R_1$ | `02212` |
+| $l=3$ | $R_1,R_2$ | `00033` |
+| $l=4$ | $R_1,R_2$ | `00004` |
+
+For necessity the last two predecessors are $v=-X$ and $w=-X-Y$, so $R_2$ is absent. Symbol 1 at $v$ comes last, deleting every $R_j$. Symbols 3 and 4 come after the straight step, deleting $R_1$.
+
+Suppose $l=2$ and the incoming symbol at $v$ is $i$. The frame at $v$ has first axes $Y,-X$. For $i=0,3,4$ the order at $v$ deletes $R_1,R_3$ before the last step. In detail, the old negative third direction precedes 2 for $i=0$, the positive third direction for $i=3$, and both for $i=4$. The sign bit reverses the third axis for $i=0$ and preserves it for $i=3$.
+
+For $i=1,2$ the first axis at $w$ is $-X$. Hence the predecessor of $w$ is $t=-Y$ and $h=2$. If $i=1$, the straight step at $v$ precedes the last step, deleting $R_1$. If $i=2$, the second axis at $w$ is $-Y$. A turn from $t$ to $w$ would force the first axis at $t$ to be $-Y$, making the predecessor of $t$ the source itself. Thus the step from $t$ to $w$ is straight and the predecessor of $t$ is $X-Y$. This proves the exclusions.
+
+For sufficiency the [census](census.py) follows the six words and checks the deleted sites in the final frame. Keep the prescribed path, available arms and any subset of the surviving visible set as an induced graph. The root takes its specified edge first. No extra deleted sites become visible, and the desired steps survive because the checker even counted absent earlier neighbors as deleted.
+
+Run `python3 -IB census.py` to reproduce the [counts](census.log). The check enumerates all subsets, deduplicating within each $(l,h)$. It counts one extra path for each shared site and applies both degree-three exceptions using the destination symbols. It finds 21 maximal sets, 204800 labeled masks, 114969 marked masks and 547 sorted arm lists. For the 25 exceptional cases the two first-position rows cover 20 and 2 masks respectively, and the two-corner row covers the other 3.

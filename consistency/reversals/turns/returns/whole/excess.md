@@ -1,5 +1,7 @@
 # How much of a return can still cause expansion?
 
+The [endpoint comparison](../../transfer/README.md) sharpens the coefficient below to 498 for returns between retained endpoints, and gives shorter intervals for the excess tests.
+
 Consider the [complete-turn weight](README.md#a-weight-for-overlapping-pairs) at activity one with $\gamma=1.1153$. Use the first returns of $E_{9,6}$, retaining endpoints with a two-edge continuation as in the [restricted operator](../continuation/README.md). Write $h=h_0$ for the fresh weight. For a first return $\xi$ to $y$ let
 $$
 G(\xi)=\prod_{z\prec y} C_z,\qquad

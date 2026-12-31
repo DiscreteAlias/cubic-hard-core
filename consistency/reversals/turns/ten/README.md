@@ -1,5 +1,7 @@
 # A compulsory shared turn with ten or more paths
 
+A [sharper frequency and return estimate](../transfer/README.md) uses this certificate and also rewards sampled pairs with exactly nine paths. It gives a frequency above $1/60122$.
+
 At activity one use the [prescribed orders](../../../../mixing/README.md#which-branches-are-impossible) and the [stationary physical problem](../../../physical/stationary.md). A source has four children and nonzero incoming symbol. Let $D$ count all two-edge paths from the source, and let $M$ be their set of destinations in lattice coordinates.
 
 Let $E_{10,6}$ be the following event on a sampled pair of steps.
