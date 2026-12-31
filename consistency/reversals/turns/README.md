@@ -14,6 +14,8 @@ The first two conditions are exactly the [consecutive-turn jump](../jumps/README
 
 The [full five-site calculation](shell/full.md) requires at least six distinct visible sites for the event with frequency greater than $1/5258$. The [unrestricted pressure refit](shell/exceptions.md) exempts all 34 possible remote cutoffs. At those sources, the [entropy and joint odds estimate](shell/entropy.md) gives an explicit cost even when the later arm has zero response.
 
+The [next completion](returns/README.md) of this event gives an equivalent mixing criterion. A [degree bound](returns/degree.md) handles all first returns within 15 steps together. Accounting for [unequal child contributions](returns/curvature.md) passes 16. Each calculation has a certified obstruction at the next length within its own relaxation.
+
 **Improved interpolation.** The [forward walk check and sharper chord estimate](paths/review/README.md) give frequency above **$1/5258$** for the event at sources with at least nine two-step paths.
 
 **At least five visible sites.** The [two-edge estimate](paths/README.md) forces a frequency above **$1/5268$** at zero score even when counting only $E$ at sources with at least nine two-step paths. On an ordinary lift each counted rise is at least 184,600. All sources with just two visible sites can be left unpenalized, including one-exit turns to a shared corner. At five visible sites, [the 366 one-exit choices](signed/five.md) split into 332 with forced response from the specified competing arm and 34 allowing a local cutoff under a remote perturbation.

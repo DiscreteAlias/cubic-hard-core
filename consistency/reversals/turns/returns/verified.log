@@ -1,0 +1,26 @@
+All five degree inequalities PASS
+All four curvature coefficients PASS
+Cutoff 12 penalized factor 9160 / 10000, frequency > 1 / 1577400
+Cutoff 15 penalized factor 9930 / 10000, frequency > 1 / 21032000
+Cutoff 16 penalized factor 9976 / 10000, frequency > 1 / 65725000
+305910 reachable of 359225 rows, 1162698 transitions, 366852 rejected steps, 7913932 forward absence marks
+Corner flags 26x16 24x16 18x16 10x16 PASS
+degree horizon 12 pass 1 maximum 1386190510 upper 1386191/1000000
+degree horizon 12 pass 2 maximum 1151968109 upper 865484/1000000
+degree horizon 12 pass 3 maximum 951236064 upper 831019/1000000
+degree horizon 12 pass 4 maximum 785090905 upper 825719/1000000
+degree horizon 15 pass 1 maximum 1683950313 upper 1683951/1000000
+degree horizon 15 pass 2 maximum 1661474831 upper 1020244/1000000
+degree horizon 15 pass 3 maximum 1633424612 upper 986895/1000000
+degree horizon 15 pass 4 maximum 1605644685 upper 983085/1000000
+degree horizon 16 pass 1 maximum 1791550852 lower 0/1000000
+degree horizon 16 pass 2 maximum 1871965677 lower 838947/1000000
+degree horizon 16 pass 3 maximum 1948461831 lower 1036965/1000000
+curvature horizon 16 pass 1 maximum 1726068550 upper 1726069/1000000
+curvature horizon 16 pass 2 maximum 1722910663 upper 1023223/1000000
+curvature horizon 16 pass 3 maximum 1713008543 upper 997808/1000000
+curvature horizon 16 pass 4 maximum 1702987175 upper 994263/1000000
+curvature horizon 17 pass 1 maximum 1830528121 lower 0/1000000
+curvature horizon 17 pass 2 maximum 1929484840 lower 835710/1000000
+curvature horizon 17 pass 3 maximum 2024947841 lower 1045162/1000000
+Both maxima agree on every row, flag, step and pass
