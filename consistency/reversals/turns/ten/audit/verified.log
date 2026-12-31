@@ -1,0 +1,13 @@
+arm profiles 3606164
+start 161 instances 37668598 groups 156800
+start 175 instances 113528572 groups 165552
+start 189 instances 57203305 groups 165764
+start 205 instances 20301990 groups 165167
+start 222 instances 12479311 groups 163090
+rows 166627 instances 241181776 cells 297476004
+least slack 412789436/160000000000000000 row 32154 start 175 cell 357
+largest passing parent reserve 700/100000000
+PASS nine paths at 99985000/100000000
+integer check at slope 0/16 margin 412789436
+parent reserve 700 margin 412789436
+parent reserve 701 margin -1187210564
