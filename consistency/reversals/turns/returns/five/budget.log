@@ -1,0 +1,16 @@
+rate 10000 base 9600 radius 1100 turns 0 bonus 0
+359225 rows, 115654 possible five-child rows
+5 top 76465289 failing rows 295578 gap 13947861
+10 top 66396075 failing rows 320842 gap 2110034
+15 top 67207203 failing rows 273950 gap 430351
+20 top 67106536 failing rows 265942 gap 295533
+25 top 67108019 failing rows 179668 gap 390824
+30 top 67108965 failing rows 33667 gap 201320
+35 top 67108965 failing rows 537 gap 155486
+40 top 67108965 failing rows 28 gap 339
+41 top 67108965 failing rows 0 gap 0
+PASS 10000 9600
+new/old and old/new upper bounds in millionths 1065082 1372877
+spread upper bound in millionths 1462227
+359225 rows, 115654 possible full, 112 initial cells, 79092944 initial cell tests per table
+test 6 q 10000 alpha 9600 PASS 79092944 85678 11762 806 44 4
