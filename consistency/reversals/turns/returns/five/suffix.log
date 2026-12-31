@@ -1,0 +1,5 @@
+Depth 2 tilt False rows 25 rate 163553/200000 minimum scaled slack in trillionths 260671
+Possible full arms [(1, 6), (2, 8), (3, 5), (4, 2), (5, 4)]
+Depth 2 tilt True rows 50 rate 27093/20000 minimum scaled slack in trillionths 11938004
+Depth 4 tilt False rows 344 rate 19959/25000 minimum scaled slack in trillionths 11700650
+Possible full arms [(1, 32), (2, 134), (3, 46), (4, 65), (5, 67)]

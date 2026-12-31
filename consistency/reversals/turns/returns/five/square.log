@@ -1,0 +1,7 @@
+Square turn (0, 0, -1) marks [(2, 3), (2, 4), (4, 3), (4, 4)] endpoint (1, 1, -1)
+Square center C in billionths 1167529860 1167562788 upper p in billionths 242583602
+Square turn C in billionths 935896074 935915298 upper p in billionths 218865801
+Square arm C in billionths 683582734 683597762 upper p in billionths 293035694
+22 edges, G above 14.137, path mass below 13/10^14
+Cross center C in billionths 1074587371 1074588115 upper p in billionths 187503111
+Cross turn (1, 1, -1) marks [(1, 1), (1, 3), (3, 4), (4, 1)] endpoint (0, 1, -2)

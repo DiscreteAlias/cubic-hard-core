@@ -1,5 +1,7 @@
 # An unbounded complete-turn product on induced regions
 
+A [rectangular box](square.md) reaches a product above 14 in just 22 edges and gives a second check of the tube estimates below.
+
 Use the [previous-edge weights](../whole/README.md#a-weight-for-overlapping-pairs) at activity one. On a path to the first completion of $E_{9,6}$ write $G=\prod_{s\prec y} C_s$, starting with fresh weight and omitting the endpoint $y$.
 
 **Proposition.** For every $n\ge1$ there is a physical first completion in $n+32$ steps with at least two further steps available and
