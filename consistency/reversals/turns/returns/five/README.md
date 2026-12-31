@@ -1,5 +1,7 @@
 # Consecutive five-child sources
 
+The [switching theorem](isolated.md) forces changes between isolated full vertices and runs of two through six at zero score. It also allows arbitrary direct nonfull steps between longer runs if isolated vertices are excluded.
+
 The [joint entry and exit bound](crossings.md) includes the preceding nonfull vertex and the first nonfull exit. The sum through runs of two to six full vertices has factor at most 0.86134, and the sum over all lengths from two onward has factor at most 0.92219.
 
 The [independent suffix check](suffix.md) sharpens the run rate to 0.79836 and explains the initialization at a child of the graph root. The [length estimate](lengths.md) gives an exponential tail and mean below 5.98 at zero score. A [rectangular box](square.md) gives a large single-path product within 22 edges.
