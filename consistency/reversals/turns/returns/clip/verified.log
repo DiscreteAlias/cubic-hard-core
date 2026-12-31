@@ -1,0 +1,20 @@
+Support constants and tail beyond 20000 PASS
+gaps 17 to 20000: fraction > 1/198, frequency > 1/1041084
+gaps 18 to 20000: fraction > 1/213, frequency > 1/1119954
+gaps 19 to 20000: fraction > 1/229, frequency > 1/1204082
+gaps 20 to 20000: fraction > 1/247, frequency > 1/1298726
+gaps 21 to 20000: fraction > 1/268, frequency > 1/1409144
+gaps 22 to 20000: fraction > 1/290, frequency > 1/1524820
+gaps 23 to 20000: fraction > 1/315, frequency > 1/1656270
+gaps 24 to 20000: fraction > 1/344, frequency > 1/1808752
+gaps 25 to 20000: fraction > 1/381, frequency > 1/2003298
+gaps 26 to 20000: fraction > 1/429, frequency > 1/2255682
+gaps 27 to 20000: fraction > 1/488, frequency > 1/2565904
+gaps 28 to 20000: fraction > 1/578, frequency > 1/3039124
+gaps 29 to 20000: fraction > 1/791, frequency > 1/4159078
+gaps 30 to 20000: fraction > 1/3726, frequency > 1/19591308
+Cubic volume constants PASS
+retained rows 359219
+U/h ppm 45782 at row 273117 t=34405456/100000000
+low t ppm 45952488 at row 340042 t=5500000/100000000
+remaining t ppm 54561973 at row 253715 t=265243314/486539264

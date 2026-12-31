@@ -1,0 +1,20 @@
+Reference, inverse, walk growth and stationary gain constants PASS
+active 359219 residual units 7
+step 10 anchor mass at least 1594599319/1000000000000
+step 11 anchor mass at least 1671498077/1000000000000
+joint raw 20376419
+joint reachable 16056464
+4 100000062 top 281475661130438
+8 100000061 top 281476345092887
+12 100000061 top 281477029064792
+16 100000061 top 278705039150943
+20 99751734 top 275885664638368
+24 99745396 top 273076390279288
+28 99744352 top 270293208207287
+degree 0 old 62868 remaining 0 tangent 62868 new 0 union 62868
+degree 1 old 792 remaining 560376 tangent 792 new 0 union 792
+degree 2 old 231 remaining 2151368 tangent 339 new 108 union 339
+degree 3 old 721 remaining 4528316 tangent 1572 new 851 union 1572
+degree 4 old 11922 remaining 4931511 tangent 22069 new 10147 union 22069
+degree 5 old 22318 remaining 3786041 tangent 69976 new 47658 union 69976
+32 99744247 top 267538528332536
