@@ -1,23 +1,24 @@
 rate 9925 base 8900 radius 1100 turns 0 bonus 0
 359225 rows, 115654 possible five-child rows
 5 top 76852225 failing rows 292789 gap 15011019
-10 top 68036759 failing rows 242387 gap 1872970
-15 top 66969147 failing rows 241080 gap 315999
-20 top 67045188 failing rows 81750 gap 260447
-25 top 67070786 failing rows 54739 gap 250505
-30 top 67070786 failing rows 2 gap 1886
-31 top 67070786 failing rows 0 gap 0
+10 top 68036755 failing rows 242388 gap 1872962
+15 top 66969161 failing rows 240997 gap 315999
+20 top 67045275 failing rows 82530 gap 260428
+25 top 67069522 failing rows 54477 gap 258193
+30 top 67069522 failing rows 1 gap 664
+31 top 67069522 failing rows 0 gap 0
 PASS 9925 8900
+checked 115654 full rows, 1763 profiles and 219 distinct positive caps
 rate 9975 base 8500 radius 1300 turns 1 bonus 0
 359225 rows, 115654 possible five-child rows
-5 top 73861674 failing rows 289973 gap 13146789
-10 top 67719095 failing rows 299653 gap 1548117
-15 top 66986620 failing rows 248657 gap 325169
-20 top 67103800 failing rows 196493 gap 432401
-25 top 67031748 failing rows 179570 gap 277195
-30 top 67031748 failing rows 9581 gap 253008
-35 top 67031748 failing rows 13 gap 366
-38 top 67031748 failing rows 0 gap 0
+5 top 73861684 failing rows 289973 gap 13146789
+10 top 67719096 failing rows 299653 gap 1548119
+15 top 66986620 failing rows 248655 gap 325169
+20 top 67103799 failing rows 196433 gap 432401
+25 top 67031735 failing rows 179604 gap 277195
+30 top 67031735 failing rows 9584 gap 252992
+35 top 67031735 failing rows 12 gap 136
+38 top 67031735 failing rows 0 gap 0
 PASS 9975 8500
 rate 9925 base 7700 radius 1300 turns 0 bonus 10000
 359225 rows, 115654 possible five-child rows
@@ -30,23 +31,23 @@ rate 9925 base 7700 radius 1300 turns 0 bonus 10000
 PASS 9925 7700
 rate 11268 base 12700 radius 10000 turns 0 bonus 0
 359225 rows, 115654 possible five-child rows
-5 top 75789202 failing rows 295027 gap 11547957
-10 top 66676071 failing rows 278466 gap 1136638
-15 top 67055587 failing rows 31678 gap 207721
-20 top 66918292 failing rows 17478 gap 195359
-25 top 66939579 failing rows 10097 gap 207384
-29 top 66939579 failing rows 0 gap -1
+5 top 75789230 failing rows 295028 gap 11548010
+10 top 66676161 failing rows 278480 gap 1136661
+15 top 67055709 failing rows 31662 gap 207718
+20 top 66917712 failing rows 17464 gap 195363
+25 top 66941427 failing rows 10068 gap 207396
+29 top 66941427 failing rows 0 gap -1
 PASS 11268 12700
 rate 9999 base 7090 radius 1930 turns 0 bonus 10900
 359225 rows, 115654 possible five-child rows
 5 top 70307078 failing rows 283861 gap 15463258
-10 top 68308155 failing rows 236482 gap 2617004
-15 top 67071840 failing rows 254446 gap 363053
-20 top 67076415 failing rows 214115 gap 427153
-25 top 67090308 failing rows 189656 gap 413998
-30 top 67090613 failing rows 25014 gap 195071
-35 top 67090613 failing rows 381 gap 116312
-40 top 67090613 failing rows 0 gap 0
+10 top 68308159 failing rows 236482 gap 2617006
+15 top 67071810 failing rows 254457 gap 363055
+20 top 67076623 failing rows 213999 gap 427229
+25 top 67101929 failing rows 193555 gap 413997
+30 top 67102407 failing rows 30679 gap 194869
+35 top 67102735 failing rows 256 gap 39945
+37 top 67102735 failing rows 0 gap 0
 PASS 9999 7090
 base 8900 frequency above 323/5000
 base 8500 frequency above 1/65

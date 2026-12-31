@@ -119,3 +119,9 @@ bash replay.sh walk.txt
 ~~~
 
 The [script](replay.sh) reconstructs the weights without a floating optimizer or a saved binary table and checks the [recorded output](verified.log). It depends on the earlier walk inclusion proof and the dyadic grid bounds. It does not require any of the nine-path fit data.
+
+## Rounding check and correction
+
+In the first version of this verifier the numerator for rounding the legal occupation cap used an offset of $z$ instead of $u+z-1$, where $u=2^n$ and $z$ is the vacant count. This could underestimate the cap by one unit of $1/1000$. It affected 46,211 rows. For example zero-based row 9 needs 427, while the original code gave 426. The corrected expression is $\lfloor(1000u+u+z-1)/(u+z)\rfloor$. All five tests have been regenerated with that expression.
+
+The [second implementation](caps.py) places each legal destination in physical coordinates. It sums over occupied shell subsets by tracking their sets of blocked arms. A subset blocking $j$ arms contributes one configuration when the source is occupied and $2^{5-j}$ configurations when vacant. It uses negative floor division for the ceiling and compares every cap with the C++ output. This check is included in the replay.
