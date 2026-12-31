@@ -88,6 +88,13 @@ The [complete five-site refit](consistency/reversals/turns/shell/full.md) uses `
 
 Run `bash consistency/reversals/turns/returns/replay.sh` for the [first-return computation](consistency/reversals/turns/returns/degree.md#replay). It generates the walk, verifies the scalar constants and compares two ways of maximizing over subsets at every step. It also accepts a single existing walk table with the pinned digest. The tail and frequency implications use the preceding complete five-site calculation.
 
+The [independent reconstruction](consistency/reversals/turns/returns/audit/README.md#replay) checks the ratios and the [endpoint sets](consistency/reversals/turns/returns/local.md#restricting-the-terminal-support). The [review of the tail](consistency/reversals/turns/returns/continuation/README.md#replay-and-scope) also needs the earlier five-site heights. The [28-step proof](consistency/reversals/turns/returns/coupled/README.md#replay) needs only the pinned walk for the short-return estimates.
+
+~~~sh
+bash consistency/reversals/turns/returns/coupled/replay.sh walk.txt
+python3 -IB consistency/reversals/turns/returns/coupled/gaps.py
+~~~
+
 For the [unrestricted 34-case refit](consistency/reversals/turns/shell/exceptions.md), run `MODE=exceptions bash consistency/reversals/turns/shell/replay.sh`. This also accepts the previous two inputs. Use `PREPARED=1` only when supplying an already refitted table in place of the eight-path table.
 
 For the [sharper interpolation proof](consistency/reversals/turns/paths/review/README.md) run `python3 -IB consistency/reversals/turns/paths/review/scalar.py`. The linked note includes an alternative grid calculation and the independent forward check of the walk.
